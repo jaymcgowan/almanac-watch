@@ -1,6 +1,17 @@
 {
-  "updated": "2026-11-28T11:08:31+00:00",
+  "updated": "2026-11-28T18:58:06+00:00",
   "items": [
+    {
+      "id": "news-235f649a04d7741d",
+      "time": "2026-11-28T18:58:05+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang Puts Dario Amodei in a Tough Spot",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3pXMGtHNVV5WVFvZHFSNWx0QWVBYmlCRjdMZF9NRktsbmNKQW52cC1ieDhIaHJIMHFfbVY2VTIycW9Jc0NYa1pHLXFaRlZ5NUp3YXRJMjllRi1WZlp5OWJTaU9EYnVoX0Z0NDhqcHk0WTZ0OXZuOVNhQV9ZV011aEFENUxUeVBVMkczNXNEODF6SWdERXZIMnZmNFlyZW1RdVJJS1FQcjduMzJNYmtqTUc2d2E3cVc5MkpqWmJBc1pDZw?oc=5",
+      "priority": 2
+    },
     {
       "id": "ant-first-trade",
       "time": "2026-11-28T11:08:31+00:00",
@@ -2188,17 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcW8tQnJ5WUpvN2FUZ2N2SVVmM3lqaDFGVkw4UnBLaGFKQ0lISDhLeXk2VWhHbXZROWRrSWJVdTdPVjVKd1JkYnMtNnFrN1BmRGlmMVotYlNPc2VSUFNMZ3hDOWE4Q0tjdW5JWGpFTUVYZi1RbnpFc242dFhBdk1xTTB4c2pRVnlQVGllTHlmdWZPdTNyMGNuRVVhX2VZUGF2VE4zQjRxZWtvTW85VFlZR29n?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-34cb14f852077cf3",
-      "time": "2026-11-19T23:55:22+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch Anthropic Shares Jump 17% After $107.3 Billion IPO Breaks Record",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3k2NDVYclBNRERCTnNIaktpQmJWZXRtN1gzV0N1cnc4Vy04MzI0eGZVRGlBck1XQWFCcXFqRHY3SjcxY0trVmdUSjVkMXU3c2dxaF9hem14d3dCdFN6Qk9mMVpsTFhab2tMdGdyWV9DeS02eDBvdGVFeXBpWTRpbTZha3NGTVdQdXc?oc=5",
       "priority": 2
     }
   ]
