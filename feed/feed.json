@@ -1,6 +1,61 @@
 {
-  "updated": "2026-11-29T16:49:31+00:00",
+  "updated": "2026-11-29T22:57:32+00:00",
   "items": [
+    {
+      "id": "news-4616b9b9513e8922",
+      "time": "2026-11-29T22:57:32+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHAzRTZWNDduNTh0MHlaRU5RMXREdkFmdEdEc2lDczhnaGtQOGNXN2w0U1M2ck1MSm1iODhWTE5keC13M0FDNWZxY29LbnZrZDRXbUlOZEhaM0tMTHR3UmxtTG1SU29xUHZ0ZnBLUmx5amZEUnVSb0J0QW9LV2JLWnc0Y0dGZHFoaDVNc3ZYckNaNms?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-342100082292d509",
+      "time": "2026-11-29T22:57:32+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b78b01b8343789fb",
+      "time": "2026-11-29T22:57:32+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhqaUJnZndNRG1SaUFjdVRhTEgyU2ZZampZZEU2Smc1RkIxMnVwQk4xRGJsMEhZck54VWtjOXR1VEdwZGp1MlpJbHlnTi1PUTh3NmVHZkFxeG0yaEhfaWtNX0xrdF9KZlpqS00xMXJYVUUyU0lyREpRcGo4ZGhCTi1COXhTZVVFWURTaUtTSEFKZmlfYUc4Q2Q4UDNadzV0bU84TWktc1h5NG1TZkoyRkpTT2xnd3VNQ0Q4anJR?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b45aa917455ac97f",
+      "time": "2026-11-29T22:57:32+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s governance back in spotlight as Jensen Huang heads to Washington",
+      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJmQXRVTGJBVDg0ZTA2S3hOcFBtNG5kZ0VNWFFBQ3Z3Ti13Wi0yME1TNDlpVE45N09aT3liTmRwck03TlVYUld2UGtPWGQwRk90WTF3QlVid094R0IyLTRoSzRGVldaNldlemRQMlRhQ2laWDZJV1h1dlpFMEJKaFpmem8?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-9f27da9f038ecd19",
+      "time": "2026-11-29T22:57:32+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdnhTd19fendIdGE1RjNTeVpWaVFZUUJPWHYtbnB6WFg2TV9DQTcweTd1a2ZhSWhvb2R2blp3R1NhWWViWS04ZFVvVDJyeEpZdk51anBqT2U4VDd2aXA0S0N5TThEOFVMZlN0MFlEWWlpa0ZhbjA0bU4xVl9aeHY4cGE1TWx6Nms0UVE?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-79a49cbb624a2457",
       "time": "2026-11-29T16:49:30+00:00",
@@ -2144,61 +2199,6 @@
       "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZOEFpTi1iUmxaWVoyVm5zUWNuRm14dXA2MUozdFNBNy1BSDlWY0tDekwzUE96MFJTUHd5RHBmNGM1b29fc3J3VkxqbDhQVGNnaXA1bkhOZTI1b1h4ckhhM2JIZTRkRDBwaFpQdTg5NkJaZ9IBd0FVX3lxTFA2cTBDSlRPdGV5ekoyRElpLUV1TDRiMWtGUy04NmgxdXRFc0xqWGhjcl8wYS01ekVheGk1Tzg1blF1RUlDNzdyeWJUSjFhRjNSMkhPcmFXNDJVOUFpNWxNazV4VXRxeTQ4Y3V6TUtERHgyakZuUEFr?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-2470605644e21284",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Tech stocks fall after Anthropic IPO",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFI2NEJCRHRJS3oxQnpSc2hUclVhRzQ4TGQxRVFYbEhRWS1tdGdHMlUtR1JtWDRtdERaTEo4M1F5c2kxOUZQODJMUHdUbVNIV2wxX0ZHR2ltVkVRcW83MVVzSXpoYV9wS3I2RkdUOGtITm9lNDBjRkJlakZ0ektISDNHZzY?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-382af12a22df67df",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Forget Anthropic: In Europe, the IPO hype is about a blue lagoon",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lbzAxN3Zrd0FxN0R5N0ZrQ29JQXF4cHFoMzNVX1pwUVRTZGtxVlY1T2VxUDZKZVN5b3R6ekYwZDg0aDFZUWp2S3F0dzBUWW9NbjBQazlvWEFHUnU5WGhjd1NlbEs1d0dBMmdUeTN2UVVmMGpIa1lGLU9B?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-60fca89547825e2b",
-      "time": "2026-11-19T23:55:22+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang’s Charity Committed $350 Million to CoreWeave",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk9WNW4yLWRHRTg0VWJqRGxvcVRWcTlCdGtBZXJMSVlDaWxHVlZTTVA0OXU1cWI2NXpqLUpYMk5lTktSdFBiWW5DalRTQ21uU08zdUtNMU5jQVJENk0weGlfQ2xGOEI2YjNiWndxLTdwYTllRGRVVUgwTl9rNUx2SXdHNFRmOGRaUUlXTFM2QTRJZUNsZW9xOVVtX1ZJcVZENGZZUlBYekRCS2t2?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-864d6842dc73aad4",
-      "time": "2026-11-19T23:55:22+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "California Probing If Nvidia Misled Investors on China Risks",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUg3UnVfai1kekpndDVTelRpel96Q093cGxDaVZGTl9LY0JuR2VfTkVwVGhySnR3akdYLWw3UzlhZkFuYlF1Q0c3VV9WemlGckRLdlRQR0U4Y0dMak9mbHdUaFRqOTZ3OW1UNHIwbG9lOHFIRUFUWEhBU3hFbDJ1azlJLU9XbDNfOC1LVHZka0JTUEN4aWVRUWt3aDlveG91TDk5RDQxSHd1RUZaWHhsVHJ2TQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-1dd69f41d0f1b6c9",
-      "time": "2026-11-19T23:55:22+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "California probing whether China improperly acquired Nvidia technology",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FNjJrMVBpNF9mZVB3SXVpRUFFYkY5RFdUQ1k2cWduWWlDcWxXMnlzVnhnczNoLWYwUDU4UnZtSlJpd2hQNFprNjBSZGRaWERaaUdSZWctUURJNjVDNUE?oc=5",
       "priority": 2
     }
   ]
