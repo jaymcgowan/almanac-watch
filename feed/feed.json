@@ -1,6 +1,61 @@
 {
-  "updated": "2026-11-30T15:26:36+00:00",
+  "updated": "2026-12-01T06:02:30+00:00",
   "items": [
+    {
+      "id": "news-8d85a9c66ea2ad05",
+      "time": "2026-12-01T06:02:29+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2FYMS1ZaVlMT19lYWdnQ3dzNkVvSnVPb1d0dE1EWmRwVUJrR0JKd2pZRmItMl9qQXpIcUhZMGdfN3I1bUlfY3ZzNnhORFUxQTBXSDJJYVpiZnJiWFMwZ1dVckxWSjg5SkVub3d6aUxMRktRR1A2TmRpRFBaVXE1am11aDdweVZVSVR1NXhzSnVOcndfVkhObm5B?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-d8cc68ec0ebd5869",
+      "time": "2026-12-01T06:02:29+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang to Avoid Intelligence Committee Scrutiny in Hearing",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-dbfb73ef56abb057",
+      "time": "2026-12-01T06:02:29+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNHhXZXU0SUE1cWgxNVdSRlA0MW1wa2F6SVBtN0I2QVVxallBeG1WaTNYR2RYcWpKWElqUExMREdxWGVLUnZWU25wbWl6LWxhNTIxSS1FZlpsN2pHOUE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-86701ea6f24149e8",
+      "time": "2026-12-01T06:02:29+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-62a40247622815ee",
+      "time": "2026-12-01T06:02:29+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-12a927af2aa9c64f",
       "time": "2026-11-30T15:26:36+00:00",
@@ -2144,61 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU05IcE5RazNyajNodmVGbEJxU0g5U3FPc2IzMFlfdVdSbkxsUWRFYkxpc0JpOWxQNnVZSGlEVWpHSklHMGwyRzRmdjZXUFVYWDdxdTIwbmRGUVk0WGZ6RnB3MHFhSS1YR3VJSVUxeUtlcktQY1NDbUVWNXpfOVpXREFYY3k5bXpnMjEwM2drWTdMQldwWEFFVG9BX2cySUdmUUNOcFFURVNIa2dZal84?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-d7023153afb5f506",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch Minotaur's Rosenberg: Anthropic IPO Fuels Wider AI Trade",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGQ4SHJzTlhEbnA2YkVvejU2LTJNeTlBQUFJTXlQdmU5TFB2dXJzLTk5MUQ2X2tCMm1XSEZMWmxRN1owaC1ad0pnbUdwNzgzeW9GeG1ndnBzYWF6QkluMnpJbkJ3c0dabHd6ektoV2ZMVDJtRXpEeW50MjBiLWJrSG9VX0ZHSm8zZGdobmJKbzZwT01aZG9wMGxFbkExMGxVY0E0T0hXb1BVaXFTcjlz?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-74ab8df24c27f27b",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic Turned AI Fears, Safety Warnings Into Biggest IPO Ever",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHJnNFFXRGRvTUtpTTZBNUR3aWZxNG5QamlhVXlvcW9RRk8wd0dtTzFQSUxJTnc3amoyajhSRlRLWGxvV0xnVGFBbTBaSFF3WWdhYWw4OXZnM09HaWRvRGZrZGZiTzM5MWNvb3RnaWNmbmRvSHNmM1pnV1FKOV9CX0NSV2E0VVRLWjhlTVdleVlzbTA5YU1oYUtodHJnLUsyNWFOdFJra3NGSXNYbGc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-cd4bdec941067174",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Asian Equities Tumble as AI Stock Selloff Deepens",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2NVdm13RVFPZ25MNXZJanhhZU43eGlMQWRjLTB2WkgwWVhJR0tpM0l5aGljbTBvZTVZdVpkUkVBRGJETWhqYnhvS2tYWDA5UlFVOW9GdHhMVWpaTnhWUks5bnUyTm1QeUVSdl9tcHVGdm5EUkFCUE5pbGdTaTVZZXFuOVVZMGNqWkRaSWpSa1B5ZFZGZmNSTU50dzZtcXJZRGRXWFA0SDJRWHFDbU4yQ0V1OXhPelNnaWc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-189e0a5760832515",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic IPO Raises Only $110 Million From Australian Investors",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOUpkaWZFNUlDZVVoNnhoNk1jN0lWb3RwMlMzSmVHVmxrYUpXdW1PTjhwRHVrTGY1QnhacWo0OTF1NFY4UVpKQnFoUlJJSWNhcmU2TUUxaVFGRUlzeXJJcFp4eGVfa3Q2QWlxejAwUTdya1VkRmlPV3lGRkJjYVk4Tjh5NlBHb0x2VGJwSWxSdG9KajgtMXRWdkR6TlJJMzZEa1VmU0hUTGFCY25POG5QNVJtUmk?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-c9c5c0053f88879d",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Asian Chip Stocks Slide as Anthropic IPO Fails to Dispel AI Woes",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFc2aVFVeVA4TFl6NmFpVE5ZakdYNlpvbXFSUFR2bE5wNTVUSWdNa2FabzNTM3M0cXQ2ME5vcDgtYU1KV3VQSEZIaTlLM2NLWFJZU243NHBYNXNGMnBGcjVhMjZ1MFd6a2hmejBRVmpmSWd6TndFUnNHeEtuUWQ5Skx4aGJHdDUySjhwYWxmdzhqWWlZTkZNRkNyYUJ0T2c1U0laTWtIZXJiSzZkem96QWNOZUlCUQ?oc=5",
       "priority": 2
     }
   ]
