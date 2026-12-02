@@ -1,6 +1,160 @@
 {
-  "updated": "2026-12-01T06:02:30+00:00",
+  "updated": "2026-12-02T02:07:58+00:00",
   "items": [
+    {
+      "id": "news-76c1cddb5413138e",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOElDbXlWQW5HYWxLQlhYXy1XZENLU2pBb20zODhyb2hUSHAtcFF4SUY4Y0JlYnduMmR3RXBzTTRNVkhXZ2NVZWttSTJYdnVsWVlOR2tka3phaC1NV0p1a2dZX0duUE5mYnU2VXVWekxoTXRzRmRxb19pRnkzN0hwQ3V0MGU1MG5VZDFaSWFvbWhiNHQ2Z3l3VHhWVC1pRmlXeEFhdzZwcWV4WUx0aU91TlQ2MENFU3Q2VUluLVZUdkotVFR4UHUtMmpqOTY3cHc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-70c194b6bc9b7a20",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdHZ5MG1fWGszcmtBWUNxNEFCRVJlaGZHWlF5SDduOEFfQktxRGlGTHd4LUtUT2NnRkh0b09tN2xPMURfQUUtd2RRV3laN3pqREpuZkZOaElOV256aFE1RWR2ZkZ6ZEpLT1JKZkNuR21DcXdTS2NleHlRMDdEQThpWXZvZUkxc0M2bGVfVVExOTFPTWRRTGliVjdnVV9OSXlwbFpvTGlxTjZCXzc4UVlVSkt2cFAwTGpwRHVqUlgyOWN6cVliVDRuS0ZIWlBaZ0t2M0RtaFprRElYcDlwUFA2NzdoV3NYcWdXemlXZ0U5ei1FZGphLU5Wd1UxcUdfcG5xLUlNVnlzVzFabVRVX3RFcF82X2lpcDZ2X0txRW9QVGMtQkpm?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b2017e0fd94e0a56",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYms5eFRIY05JNTJId1hhdWszRnBKcm9GdExpazZhWFgyMXh3VlZUeHhXM25LbFExYzExWEJHNDIxOWU2aDRPSzU2d2ZZLXN6TXliaTZjRXB1MXNDakZ1UUJXZUFpbnBZY0tHOGZ2dWV5NThaVU4tRy1UU3dWejBEdWdidERhYlNiUDdKYnJseUpMNGxEbmw1VVpUR3BaOUhiQU5IM0Z4U0V6QzJ3RUJqRmhXYkpwUUZUTFV2emlSTFZQUVBYVVNQTHZyU0F2YThvMThiZ3pJTmpVUQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b22c7320592ea37f",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-f3a05b23dae7c5cd",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Watch Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMDFkVGdXeWs2bkNPeHZ1N002ZU9SVW9IeG5tQV9wa0ZZVjJwNV9DUWdMaWdPX1hGWVhzX29EWnM5VzZWSzRXN2R4LTV0VFhtbXlTOFZuQjAyVlNOR25DQkdCejdkQWdsLTlPdmh6MmQ1WTdXWVhWU3FzRTZpbTg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-25b7df93dc063702",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia VP Who Is Said to Have Had Affair With Huang Is on Leave",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0NoLXRVTnd3azBUaEFYN0lrSFJXd2xFMER5RlE0TGQ0ODdsZWtZQ0Nrb3U0Q0E2RDY2Z2hRSVUyV0ZVZnBMTDZBem96U3JoOHlnSDlvRkZCQnBLNThjOXJiMUZIVnlpTDRxbF93YzFKbnZHMWEyeVZqaVpEeVZOVzZrWGNndXRZVXh2N2NfbDdLNmJEMlBObzBDcWtQMWlNbnBmV0FhODl2UktoRURvem9WU0E?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-c4daa6257e803e03",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-0556ccca084d9685",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-f23643e3f5827f8f",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40enU1MGdKTVZPc0ZhNGlfbk5WMlYydWpKci1YRVRQTDhMS1QtbjlqXzQyZ2V2cldlcDJDOUxnTFU4eElDOGVGekJkWEdjSDZqbTk1eDdoeV9oTVE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-cce19e0c2ef4cde5",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPal84dXhDRnJpMndkVldUMzl4ck5RS01tSTJKOVFrVWtWbUhUSG1fVFRDSmVKVDdZYTlqQ0FqNlI3MXNMSEFxblNCX1ZKdmVOQWxBV2RWeG5ZOEhkV3V0dnR2V1VDaDdtLWFNbXFubkhxelRUSUxEY211QWZ5eHRVd0lDdEhwWDdkeDVnTVRNUGV4dGRIZ3NqZUZyY19CNUR6RjVUa0tkcWIzY090R2lxaW5Ia0plcno3RnAwMW1hQ0dJaUU?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-e91d17c17e95ff61",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-41202f3fc7b69819",
+      "time": "2026-12-02T02:07:57+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612020207",
+      "time": "2026-12-02T02:07:55+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (41%). March 31, 2027: 24% → 16%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
+    {
+      "id": "edgar-0002158002-26-000003",
+      "time": "2026-12-02T02:07:52+00:00",
+      "kind": "filing",
+      "badge": "Filed",
+      "title": "Anthropic filed 4",
+      "body": "New filing. Filed 2026-12-01. Open it to see what changed.",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
+      "priority": 3
+    },
     {
       "id": "news-8d85a9c66ea2ad05",
       "time": "2026-12-01T06:02:29+00:00",
@@ -2045,160 +2199,6 @@
       "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObW5FRmZabmpDZzNyS1BwaUNycnNRXzBhVHlURXQxTk9ocEZ6bnZPRGJuWGdYZTlLWlhHd2JrNU5vandDSF9ZdGpMZG0zWmxYcWJsSWlOQmVoQVZRX2dkNWVQWWUtZldyclZOTHBQZWUwaDNGOGFDNFdSSnpaaDgtTGxvVlZ2WW1WWjVORkl6OFRzNHpUZDY1WGQ2Nm5jUmVzUHh0RDlPQ2tud19CcjdmZDRRMA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-1f2c4cef9d591276",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "'Investors' biggest questions are not answered' after Anthropic IPO | Market Talk",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TU1QxQVNxaTVBc2NrdW55ZFBYVjJlUTRiNGh4NjQwRVpRQWRWSHVJSXQtU2hsZnpoVFZkSGROZEdLa1kxbDdLOGVjRVpBaGF6MnZiVVFlS1RoTFV0N2pxSGtROHo5a0k?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-dccfb924067282e5",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTVBJTG4td0xyYWJNdUpwM2hqSzNKMVdWZG5QMGxGN184UXU0SXdqY1pORWk1Q2J6YVdRM3dncVRneldLSXhzZ0p0azF2QmsxNGM0YzZxcFBSZ282UGh0MXVPX1dUckI4cWxWNtIBckFVX3lxTFAtcXZnZF9OcHBTcTNMVWVGN1lrVVRORHZCMVFDWFZyQk5PY1ppQVRJajByR0JMT1R4d2hlUURiNUdqZk9mb3EtUzVDSWM1SllIbFg4NmJTTEFUX3hocFMweWFKZW9odmNkaWptOUtabzl1dw?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-0180a1b56a6c3eec",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "US Stock Futures Dip as Anthropic Premiere Disappoints Investors",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnpNdWkxZGxrTWo0cjVOSUZNOHVscTlNcG5FdEdpZElURkFoUkRJcFp5VjB6NklrbG1NcjVjNmlEOG5yMlRpU2RJbGViSHVBZUIwZlgwcHp2eGQyVjhhRWtoRk1UWU5sOUM2cW5iZloyOVhtNHFBNi1DTmpYRE1KMGtPb0dDVVgyX1ZXT0VzcHFsa25YSE5xNFNmc2tPZzBCVVc1aHc3c2pjUG1DOE15MktCVV80dw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-004a44ca911da0d9",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Bitcoin suffered identical sell-off pattern ahead of Anthropic, SpaceX IPOs — what happens next?",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2FuMGhEMVZaUk5BU2VZWFN0MFJ2WjM0anVIUlpyOG5wdjlnQVhJRWdJY1MzZkN6TG5nTnNJemlQNGxSazNQWlZNMk55MkltOHF0WWM5V05ZN0RYMzF6SmZZb0ZzT0Jsc0c4MGQ4WnNmdTJrblE3Wi1JWlFfV2diM21IVGRvTjFiTy1CUGl30gGTAUFVX3lxTE9IeHRGYTVZU3lFdXZOMWQxTVlLU19NU3Q1a29aaVRCTTcwRkpCMm9sYzYwTVlYUmlGYmE3S1MxT3pjYVpINFdmZG5xc0ZIWWp0LXVNcTFwdnQ3MGFmNl82ck1IOHVYMmotYWZwQ2hiZ2VDb0lFRzl4SGx0d2R5WU5pZGRsNl8tSTlQYVVIeG0yZjNxWQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-5a81f5f1aab3c6dd",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nasdaq falls 1% at open as Anthropic fails to steady AI trade",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0VmbDFSZy1pMm1jZlE3SG1PMDdjcHdmZnp3WWFQbTBSSHBndDktSEhpRFB4MkRYZUhTQXFhNm9YY0pwNlczMkxtOF9ZMVA2R1VHN2k1MmE3VkN6d292amFiX1JKUUxVcmN4NmxFTGYwbkhlakpkeTZ4eE5yRkxxTTlubE9PUU1jWmtrZVF6RjhiMWhhYmp2Q29Ucy1aMm13T0F0WTMwSGRBZWdQV3pyRjlZRm9pUEVnV0EzQQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-2f8445e8c04c3846",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s Record IPO Isn’t Enough to Save the AI Trade",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU81eVlEUTdZckplaVIzYUNtRU5ZUFZKU2M5XzBlQ3hxa0dmUVYzLUQyUEY1MG9wQlVJM050Q09yd0FqSlF4T2RLUmtBTjBpeEJWMVp6ZEVGc3hGa3NnSHpXdGk0QkFyUGxKRWt0SnAwOVI4UXhYUVFTdFp5ZFRuVEczZXBmYzI2ZnJFdVY2MDd5WTZZZzJWZEpHQWJZMFVRRDdINW1IeFVXdEdhNDlZ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-db2c3ff004ddbb6f",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic Share Slump Nearly Erases IPO Pop as AI Trade Unravels",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSWx3SUw5VXNrMldJUzZ3UnQ4SGxJWXBHNTEwcWViWlJhMC1GaVJQZ3ZWNXdmajdFR3N6SHJaYlU2c0ZJcTFaOGpRdndOU0d0enNJdzdMY1NYdWt3Vk1QMnNSTFZUcHp4dXJCOUItQzJFck5GZDlkNXppT2lCRmJhcGl0bW80cEs2VVhTd240Q0pWRFFEUUxFTHo0VVVjaDVCc3hqVnJMSnp5Mm9UOHVObk9EakYxdw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b8f4f9aa8b927055",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic defies the odds, holding record IPO despite ‘massively disruptive’ market",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUpWcDZJUW91SFhYbmw0RkdGcnV2dlZ1c1Z1U0FEa3V2YkNJQWUxaTZrczJiSHpIekswcWZsRFFrNE51dF92VUlEamNiZVU3ZkhKcW13cC1kRnZ0N2RxblJ4NGpUOUdhYVFlTlZPbmZEaHRtVzdkZkFqdmFlYzdMeGZPb1JsZFVQZUQxOFlpdXZvbnVOazZCU2NnSms1VmFlcTluR1NpTXBrZ9IBrwFBVV95cUxNTDVvV3o1REFNcEl1LW5pTFptUmVWaFppS3V5RWp4MnlDSkpwSjhWNm5vRWxpbmZhbG9XSGc1YXNiYzhCUTNmaUJoZkJSdElKX29ycFpvcDY0bnlKYTIzTl9CZVlpdm5NWmszSHdSbHdyOUl3czl2VmdOM1FxcFNwYnBZOHRIbWRVYUppLUxFZlJlQmhiV1Uwa2ZuU1YzNHo4ei1rWUwwOG9mai1GTUVZ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-d72e960722e91ccb",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s stock slides closer to IPO price and drags down the AI trade",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2ZHdUVSUExQTTh1QktRTS13QzBkXzB6Z01QUU5wc2hZb2lPTUxydXpjQlNhMUhQOENVaHVyNUZqOGZqSFMtYXdJN052Sy0tTGVGMjV2TlZMaUhvaDVMbGUxc1hjMVFmcXlmcmFvUGtpS2I0YjFwXzEySVAxWm5JeXQ4MFJyallFWk1IZnd1NE9rY2dUMlZIN2pQR1lZTzZfTWhLUjZybFdNZGs0M09id3RIa2o?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-70b2c3ee2c991a7b",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "First Thing: Blockbuster Anthropic IPO fails to halt global slide in AI stocks",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0NjN1Q3bjR5YVhoUWJDX1dmOEU4QkI4SGM5ckdzWmdnYnR2Q3RoMHViN3hrUGF3aVA2a0lVakFhM3lhRkk0VS14X0RpS0lTa2laLV85ZWVmVjNBRVhJQTdkNzZIR1lXMUFfSFpyeDl3bkFHQmZmSTBLVjVJVHNwYTJEbmZNVFFGelY3UUxXa21XaWZTYXBMWUZNUVhvMzBkNVo1V0dxckNmZl9kTGVwazhYcF9aamQxVDhNbElSMmcwNkU?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-7f945f288edf2ac9",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Global stock markets slump as Anthropic’s record IPO fails to stem AI sell-off",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam9yUlhjeXdQYldnSlpuMlRsWjJsLXFYUGxaM3ZVc21qbTEyUG9Ja2x1aVpZRDU4amVMaTFsZVh0dWlYLXRWV1BJbGtoTkdfUjFkVlhvTnduWGFIY1VKcGNTRWRjTTNlQ1c5Z0FrazRudjFKOFVMYXVhMGNjYmVrMEpFSnpJa09jTHNDX0xrdG95NHl3ckRDc0RLZW9SQXNnSWdF?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-c4428816245d0b5b",
-      "time": "2026-11-20T15:59:15+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic shares fall a day after blockbuster opening",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvWXdRRmxWOFNxR2NhcHRNVlFLaXJGVGtlY1dQcWs3U1M1dHNKVGxLbEJ5RGRvT0Q4WjB2c2FjeldhcVlWMGNqYTNJLXFXRXU5bVB4NTRlZUVlNnc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "nasdaq-priced-83.00-11/19/2026",
-      "time": "2026-11-20T15:59:09+00:00",
-      "kind": "exchange",
-      "badge": "Exchange",
-      "title": "ANT has priced at $83.00",
-      "body": "section: upcoming → priced",
-      "source": "Nasdaq IPO calendar",
-      "url": "https://www.nasdaq.com/market-activity/ipos",
-      "priority": 5
-    },
-    {
-      "id": "news-c6d6506105950e63",
-      "time": "2026-11-20T06:54:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic Slumps 5% Post-Market After Record $107.3 Billion IPO",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU05IcE5RazNyajNodmVGbEJxU0g5U3FPc2IzMFlfdVdSbkxsUWRFYkxpc0JpOWxQNnVZSGlEVWpHSklHMGwyRzRmdjZXUFVYWDdxdTIwbmRGUVk0WGZ6RnB3MHFhSS1YR3VJSVUxeUtlcktQY1NDbUVWNXpfOVpXREFYY3k5bXpnMjEwM2drWTdMQldwWEFFVG9BX2cySUdmUUNOcFFURVNIa2dZal84?oc=5",
       "priority": 2
     }
   ]
