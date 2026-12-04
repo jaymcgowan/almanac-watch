@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-04T01:26:24+00:00",
+  "updated": "2026-12-04T13:35:51+00:00",
   "items": [
+    {
+      "id": "news-f130390c45701fb0",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzMxcThkQVhOenBoV0Z4Qi04NUQwVHBKUnZYbEJmMnA3OG9pRVJ5WDZiTEMtazd4UGstWGlJN2JJTDZhc1QzS2U2N1Jsb2tYTVltdG9FVnpySDJWbzMyOXU0eUdDdGM4VzJNT0taUUl1WWVqa0tsSlJLSXBDS2hMd2d1dF_SAYoBQVVfeXFMUDlhUnVrX1pxbWNpS2RKQl9zMGd0czlDbndKX1BsSWd1Q056TUJoZUNDMnNBM0F6R0hReER2UllUWEpYN3g1S0JrRDlsUUpzN2R4RFQybHc3Y092M01PWWppeGsyUkJLN1FDRjhVdUl3ckM0cGN5VkM5QjVLQjFvR0YyaVRiUVBfMXlB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-27f98112ebe75deb",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-acc79e86ab1da9fb",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjdpMGtzYzQzZzJRR2lYa0hGNHpwRGktN2hkZElXVTU5WVBsWWdzOVc2N3M0M2J2WmgzbDRzS3lKOG40MEFGb2x5UzRDek1idUZfSjVmYmxGcldnYUVMMjh4eTd1Qnl6ZDRPX3dwNkd0LU42aTJvN0RacTlyNmdDNDBTN19Mc1JwaWZacWpZUzZrMTVCdnlPMUlWcExnZllpb0lNcGpYc1lGMTJEY0hDXzctSG5Pdw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-ca31a15656dbfc43",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "First Thing: Leading Democrats threaten more action over Nvidia after contentious Huang hearing",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRXNlZXh3bGhZeGtWTXNVdmVDc0lCSjE4alJocmhWd3JvYUZrQWJfa21yYXNnczEzMXlPcHByLW1ES0FqbE9nTG5FM0g2ZklXcjZLWl8yUlVuOUFCLTdOR3VTdk9XbFNHNHNsMnhxMzZrS1VzQm04SHc4eDhJdUlBZXlXY3dIWnl0NWJtdnMtT3RPZkNmTm9kbEZyNmRUS1lMUzNIMTBRa3BHejRXSmh2V2hadVNxX1dZWmUxanR5bFdMc1lkTE90Y0xDalJYTHh2MWVKR3pxYlZTdw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-67c3daf0ece86ebf",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang’s Public Flogging From Congress Is Just Beginning",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMWpqSUdDRlhWaWs3eHg2T0FER29QNlIzbkpVbzROVi1ZQkVuXzJfYUVKa0YyOHhBVjR1Z0N4SndOMy1qRWRVMGwtaHB5ODhaSXNSTl9lWjQxdE90UkxaLVl3ZE5UeVFrYVc1VkFQd1hfS195NDF5ZEEwcEMza0xVbkZFTlpWTkZwTEo4UUQ3SVdwLWNvM1haOUs1RjRJUlNkUkQ1M3cwbVBUZExqRVlDQ2VQWGR5OU1XTXBtc09NNHc4SFNDWUxJU3doOW5oZw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-9e5cabd59c7dfe6d",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1hqWGR2ODdHRXh6YXpWMW9LemMxa1JDOWo5VmtQeXZnb21HV016QnQxaVkzRWQtUzhySW5ZTnd4OTlmeUZpQUIzWWpCME5kQzd6ejRQYUpBSWExTlZtdVZjMER3UHlROG14OHhYNFR1SzFXZXNZVjJnOWd5Z1FfWFd0WFJHaHo3dS1rbnFfY1BGOGxobVpURFJJQWo?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-7632045b3f4e9b1c",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GdnBkdE9Lb2ZkVXRtRG5LYkxKSHgyMmxGQjhfNGhVempldjJMYWJTc0xjOGFZQ29YVTc1NGZKaGtSUEVmSmFzUG9jeWlrdlRSdk1HRElvdXRkX3lZMEN0OTRUY3Q1WmZyZm5saDRXOEh2ZkxlX1RFdURR?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-069ac676dbbd4eb7",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1uLXV3dEtJUG5VRk1waHVKcEFvNVprUmtoQUZfdjZjSUJTVE9QXzkybU9nT3BlWjA0cVhLWTh4bHFES3JRdmx5SXFNdVJXcmdZX1JFOW45aDNsN0UtMmhibkg1VGtyZno3TkZSckVMTXdIcmEyT25lcFdyaXVIbGRSbUHSAYoBQVVfeXFMTmhPWGkzNHVOU0RhOUROOV9ZLWRVSVhwa1VsbFg2S3JMS2RadDJWaXczZERiNndody1BVnNxZnVUdG8tM3NaTXlSNmdyb0s0UlN0dmdITmlBdmVLRnBTS3VJYnBKUVR2Nl9BbHJTZDRxdlY4bmVLS3NIVnU0MjNxU0FHdGpqd3h3NWFR?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-0fd12b51f4d79ea6",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang Senate hearing exposes Republicans’ growing rift with Trump",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcTBFb2pad1pNTlRWMWY1SDZpUWNjRFQyeGpUZENvYnNuV0xfWm1DYTVRVnhPRDRodWp4SzBPUWpJVF8zVnNMdHJzWWJvZllqcHh6NUVYV1dzT1VuX0gwRkdwZDJ5RHllUnhfRC1wV3JuNmItOURiblVpd1AwZmtCNEVubWNJaDFFeUJvaFd3R1pUMlU?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-272c6eb8ba3d5554",
+      "time": "2026-12-04T13:35:51+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Coatue Slashed Stock Bets to Come Out on Top After Tech Rout",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenZsNzBza1FxbDNWMzBFanhVSEZucmZxWjlJYWhqcEI1Tml2RTFIc3I0emVUaGktbVJOM2FCM1FuU0wxbWNHMTM5WExjaFBKdGNFNG9hQTBBZVVkZlBCZmlLZlhmaXZBTEtCbWNHNF9BMmJZWnFMSDlRaHNPeWFQaGRHVzRtdkFjR0ZIRnlsOHMzbldQLVFKU2xMZ2NYWXpBU2c2N1VCZlVOUFgxeVBBUA?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-3fd51e495b168b5a",
       "time": "2026-12-04T01:26:24+00:00",
@@ -2089,116 +2199,6 @@
       "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSERNWnNEZmRfX1pfRGR6ZEdoclc3YzRNTkxrS0xhUGdqUG9sd1ROYlFDVXhjVk9oY2Fhc2JWdEdtSmxoZXlyX29CR3hiUW9LM2lLOE5vRk9NLWVDazd0Y2hncnJDYWRxYW5kempscjA5QVlkQXZla3FMeVBXVUprdnd0dU4?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-9c2a4ab9eed1609a",
-      "time": "2026-11-22T19:26:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s Record-Breaking IPO",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONnh3WGRjNjVrb1Y1OUZyUk96TTV3M2c1SXMwY0twWjNsWVpPSGRzSmlYdzVmU25ZUFl5OHlVUnVrN2d2Z0FzZlVPSTdveHRrVzdBM2pMUGNNY252UENuVFI0Vmw1aGZvTUZvSjVQSGtmVGx2UnMxckFXUlhlN3BUOHJnRzVpRHF2SUM1ZVJsU0pEVDJkX1A3NmhvTC1ZcHJvSE5SM1pLN1BKVWl2U2MxSlpZTGo0dXlmcHVTdUlCNmJjWXRVcWpxOGdCVFIteHJHME9N?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f611fc3bb2dfc725",
-      "time": "2026-11-22T19:26:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "What Comes Next After Anthropic’s Historic IPO",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMGhQYy1TNTdJcnJDbUg5RFFZRl91OE1OZHNvdTFfYm81NTFTR1JGLXRsR1RFTnhnajZMT1ZjNEFIMjlJX2pfS092R2JGLUFZb2ZhVE5fRU5DUHhub1ZKb3VQUkJUSUpuX2wwZ2ZpdmR1M1BNcTVYb0pBQXlZMVFmNkNVbElaUEg0a2c?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-3fc6f943e07f10c2",
-      "time": "2026-11-22T11:55:18+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia and Anthropic Will Really Test the Stock Market. Only One Thing Is Certain.",
-      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHNBeWZmdmgyeDJLV2FtWXRCNkdid0pVVE9ncnl5MHZfb1NBOFI1Rks2V1V3Mm53OGpJbERpa0pYcFVMSlJUSHc3VmhXdXh5V25tcUNhR2pxdGVZZlV0d0pYRmtXR050Rl9hbnNhcmNHLWFjNWpoN0V6a3BDMURacA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-1e5cbe2ba3adc982",
-      "time": "2026-11-22T11:55:18+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "EXCLUSIVE: Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1RsTFBlMWZGejNqWjVvdVlYX2lRTGpZZXhoYXFXN2RuV3lHZ09ra0ctdnZqc3hiVENXSlc2ZTBIbDRyTmpTS1Nhdk1kdU5HLW5FNGdNRTNoeXVBeEc5cDl5VGx3c3dUSzNDYkVVTHVfenVQbHFUQ0hQS2NfalhuNDczWFdUS0FWQS1iZ1ZhVnNYMy1FOHVSUmlBMmI3NTdVTGY1X0JxTFRmYnptV3huQQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-995be3b86a1aef52",
-      "time": "2026-11-22T03:27:20+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Exclusive | The Alice Huang Associate Accused of Funneling Nvidia Chips to China",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94MVRKSkVSTXVkZmRDTWYtakd3VFYtQ0VIWUhWRjVzTmlEUE9HbHh5QTZZU1pQMHRaNEpacHRjZWxad1c4VlJOdktDcFQ1c1lqRmdBR2hkZmFFVlAwNXdOamUtYVVmS3pJeFdpbVBKb05BZnYtLXktamVR?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-1efb66b56a69b632",
-      "time": "2026-11-21T18:17:19+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "California Nvidia Probe Covers Potential Criminal Law Violations",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3ZKSUpVM0xWNVRuM3B0RjhyOTM0NUNoRmNYVnVKYm50andhaTFJVHZLenZrckE1aFZuMGhiSW42Mlh5c2lZcGc5eTg1NDQwWVRFQWxSOGtzWHk2S2pGLVpvM3N2enh4Mms5OTF0MHFXc0JnN3ZoYlB3ODJqX3FoSjJCTWlPOHQ2SjNOQ1Q3cjVNR0NWRVYxWVFEanpwZC1mSW5SeGpXSDRqX1d0TUVwdE1vYVJWUQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-5168ec1d136c8a27",
-      "time": "2026-11-21T18:17:19+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Alice Huang’s links to the chip underworld",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2I2emFfUExveWExQWtzSi1INmtBc2JuXzA1VXphamhsZ0Q4Ukd4WEoxZWMyVWdkVFdGMk1Mdm1adDdVN2diUS1aUkN3dEhjX2xtYXBWWFZLbk5RYVpxeE5VZUVOZng1MmtncWdBdHlkNlMyejFzbWxCRW5Sc3VBcno1ZS0?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-859bea40f2fbc125",
-      "time": "2026-11-21T18:17:19+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZ3QwZ1Qzd0FwWVhzOWhhbWZ5YWEzNTI0anpyemhZQXF6LVM1d202X3VSVGthTFNUaE13UlNfWUx5VkNhTEduOHctbWZtVlloME45dGFBMDA3OGpWdDhXdTUxNFVhSFpya21aMnpGVHHSAXZBVV95cUxORlNoeVVtbW1fLU1EY01EellhNHg0VldaY0Y5R3Y5enVEaTdZZTZENDJMWFNrblBqTEtORGZFRlZacjBwOWQ2ZXNjSF9KZFNsNkQ4WEtTallYdnVHMm5JRVBMYWl5bHhlb19QUzlIcUZOTXh2U1hB?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-da3d0da3502da411",
-      "time": "2026-11-21T11:42:42+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Middle-Aged Men and Leather Jackets: A Love That Outlasts Jensen Huang",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXMydDktcWNmcU5FcjM3a2dxVGNKamhQRF9UbUFmQkZUcUhWUHdJTUs2RUlFYmdoR2cwdGdPT3E1X19pZjdNZmxHNjlWLWlSMnJNRlJSYzhYbW5DN2pyVnFMc0JBSEM0NzVRcFBNbnF6LVJhVFZkel9PZHRZSnpoeGxCRTV6QzUtdEJWLUtGanpSLTZRbWNkTDVyMnFrUmprak9VdWlET0t4aEFIRHdadQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-6d21760fb88bafb1",
-      "time": "2026-11-21T11:42:42+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "The Danger of Jensen Huang’s Handshake Deals at Nvidia",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdkZ5R1J5S3R5UjEzbTdiVW1OTl9RRkFkcFdyYTJNVHpOMVR0TTlQM0YxUUI3VFZwdVEzSFdKMmdCTDVla3VBY3dtOGVxTnEwWFdyeFJneFEwTkZTb3FQQkZveUdGNUI2allxaUNZcVI?oc=5",
       "priority": 2
     }
   ]
