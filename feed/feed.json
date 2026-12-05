@@ -1,6 +1,160 @@
 {
-  "updated": "2026-12-04T21:39:29+00:00",
+  "updated": "2026-12-05T03:08:37+00:00",
   "items": [
+    {
+      "id": "news-04e7aa24ee083dc5",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia acknowledges \"material weaknesses in its internal control over financial reporting\"",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FVy1HdmtvQmZETTVWemlMLWNoZ3MzRGlSdElLZVVxR3VTOHhXTFNBMmVndzlSYkhLeTFYdnZVWGlnVERrb1RoZFNiT0ttUFpjMVNDd0duWW5TWXdRY0RGVF92dnNpUlFxZDB5MklhdDViUQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-d5ff6cd5954c1bed",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-3f4ecc028b56b83f",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTZzNkoyWUpJLVZEbnp5S0xkWm9yUnV3MHdnc0JHLTZTekFTamxxbnJFelpCUFl3eWs4NXlfeEMwME9XYkpnanc5SHZCOW1GUnhqQlJDYUxqaE81c3ptYkhDQm4zWDZuMk11VG1QZzFNZk96emNMc1c2UzJNQ2FMMldB?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-48a6abda9fd2c5e0",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Huang Asserted Lack of Knowledge About Megaspeed, Chips",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFhXdXpqckVKWVVpLV83ZFdaYy1VbW40bWJKZzM0YXZIUnFCUlNfdnlkZkFjRlFtWFpDai1kVVhVQjlVMXFmTExaUTJmQTJmQnNlUk4wZWUtWGtrM1ZZYWxhWmNJa3hMTHEzbjhGc09XUW9lTDI0Y040ZXA5SzkwLTdHMnhKc2lzVmd4c3lQSms1anoxOEZuMDhDdDFVNmljaGtyaVloNkJ1Z2J4WnA0WUVWbjI?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b5294847b5b153cc",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Watch Nvidia’s Board To Probe Jensen Huang, Delays 10-Q Filing",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSV9ta1hxNXdEYjluZm9FQ2tDbExnOFNoSXVyRlpSaHYyZmRfMnFRX3BvT3prVTZsVjlPdFB4c0xhcmlrMlVUNTZWUmI5SzdCMlNzdWtMNUI4OU1veTFBN1h0UGk3d0VFNnRGSEYzdExNeHZKV2UyTGRya0NYOGtwYkRPYVZESVZOY0JsY01VZzZIZDd6c3V0M0ZR?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-f2476c2805fc9f5a",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CEO Jensen Huang to testify before house intel committee in classified hearing",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUJvZVB3aUZSMjFtQmdwSFZodEQtSk04VU1aVzN3U2RELUJXS04tYlpLVlhtZEFVZnl0Nnk2eXNJdFhOZjllWXoyWUNCRzR3dVlNSXVmcjRpZTRlVXFVaGdsM1RTcVQyaHdDX0tiQmxsUTBZRUQ4LVNId1VQZ0Y1dmMwNkRqdndTOUFOWEk0OEo5c0Mwc0l5aUNMUkVJOVpiVlp4TXhfNWtoeGhzbUVVTTExMDc5S09XWTZ3VDY3OXVaTXhqRFlF?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-4b4e4cedcdc050f9",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-85db40ada9ff6479",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeENGQUp5R2JrQUFTXzZPbWo1TnNUbVZfWGFIb1NEaVBpNHR3cE9BVGQ1T3hsZUNuNkM2aUcyczJkU2FmNGgyQ2lHcHhOREFfQzRwbk5wQTM3YWVtQ0I5Q3FrR0syLWVYaTgxYThfeVZTanNDc1RLSHBXVmVGSnJTZ2RnYzJOTWdSQ3hnbnpNT2xSUdIBlwFBVV95cUxOekctVW1rTnhPaDZ0S1RGRExseE5RbjQ1N3BiMGRoNzVnMWZzQnRmcV9EREN0TDBERTExNmFmWFR0UkIzbXdXT1IyYk5aR2RqMWZIOG8zTVg1NDB5YzFXSlUxcmxUc2lTLS1wTmVoOXcyRTluRkNZUWJuV3VnR1NyanpiSEI5bXhOb0tiZkRUc2t1QmRoQXB3?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-a5b35836c6510233",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTZqMjlIV1ZzR3VhRjNZd1EzTlBxb0tMX1pCWGE4dVNzQUk1NzZ4UHpqSzRfWUZOWHZrRkNyU3JENjJWcGNwT1RtTWdobkw3aWdKWFpTX0QxeWRIOXNhVjNaSzBMckJjTnBPemROR0FPeEtYX2hqSGRQTjV2NmpweTFMS2hFZWhYTzF3TzJiS3Yydw?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-67029355c7c267e6",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnc4UTJmNnhzeUt2UUJPVllKSFZGYzFadXlQOS16N2J1Z29qOXlIOWtpNVZzWlFrQXNpNm9BOUFGTHBDOFhTOE16UHk3MWNienF0a1F2OHZ4NGdSUlZDcV9YNWZUY1ZoaWhHdDk1MHhOSmxoWG9fX29iQ3JsaHdzdnZhaXpLbG1qeWZQY0g2aE5zYkRMcVNfWjRQREQ4RFcySzdHdGFqYTB1MFE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b87053353f1cbd61",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-2645a696f296fd6a",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-ff9aa83113e4e817",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlZpOW0yNU9LRXFadHE0NDVJM0FfME1MZmU5NnFuRkw5SENkczN3UWgzSWQ0aVlBelVseUo4aVMwTXZfUGdVX2JMaDlYSXVaZGdfTWt2ZF8wTnNXRFdmRnI1RzgxVkYyYkhWa2oxbUYxTEFGcmdNU09fY1VZVmF0eFphdGRHWDkxUHh3cHcwQ2RyekQ5NGNrLWFhV1JiQVI4TGZsLTVOMFdEaGJ4N3B3dlFNVQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-da9e32aa90942939",
+      "time": "2026-12-05T03:08:36+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia share price plunges 8% - as tech giant will delay financial report",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTExvN2kyaHUxNGpleWJPSjAtMkhEc0dpelVpTl8ydmdnbFJHNGxTSXZMSzRjNjRDRTctdndmTzYtWTVCUXBCd09LZGl1eG1PNVR1ckh3N2tRMGVWZklKSVV0cnBMLWZpM0xqcDhBeS1FSG1sMWtvQzVTWTdVT3ZjejBleXVNMnJrUUVGZGR5ekh5VzFFQjJ5OXg4Q1lGeVM2c1Q1ck4tcjBSUQ?oc=5",
+      "priority": 4
+    },
     {
       "id": "news-9e7b3a07374be8a1",
       "time": "2026-12-04T21:39:28+00:00",
@@ -2045,160 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0htTV9iRVRzOHBmZ2hqc1lYOGFnS19kb1VHdXZRc200Qk5oV0ZfZDVMV2tqejJBWWZyOTBmc0dlTW9HaWhSZjlQdkdQc2N2YXU3UV9GeEVVbUhNTEtzakFJUE4zQmE4WElTT18zaDc5b0VJb3hNX0lUWF8tbXp4cnNDdGh5cDZPaVhyZGduMlhLeXJPdXBlU2k5c1BRNVREOGlydFpfb3VrWjNtd2ptNjVMVUM?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4a67219e4fe8e04b",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s stock soars 30%-plus as Jensen Huang returns as CEO",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTE3UTJiTDJBdGEteFJpU1RwQjQ3NW56dVJyc2ZXcTd0M0V5b3hfMDZEdnEzaW9GNmJjV25iYl9Gb01jallBT2VMaDgxWndBdnU4WERzcXo5TEpKTU1EUGJXTTRxWFoyZ0dmSUJFenZrdG81ZWNkN0pXNmo5SDhWOHFuRkYyMHZjWmlDck1nS2toS0dhMnlmRWhWRFIyU2gyZ0lIaktGVEVjMDRoMkFzcWVyRkt4blFjRVpCOHNsb2s?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-f82422b1435f5080",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "US lawmakers criticize Nvidia decision to reinstate Huang as CEO",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY290QTRyd09iaGNpaWpuNmlnOHQ2MVZSMm43Q29tS05BSE00ekxCeF9DZ013THRtUzVsTUItS2FIa1R6UzdOQ2FlOFlscXRLVUdfNkhLNS1JZ0FNNTZuOEgxdVVhN2JnaDBYdVFJQXBhSUNxeFBnR0V2XzZLTzZBaEh4NVUxLWRhZjJHOGR5NGVZOXpjWGZjaVFWR0NobElUaUE?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-be6125d9cd2d14a2",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Trump says he assured Nvidia that Jensen Huang posed no national security threat",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3l1T3NpNEY5eFRTQ0xVT2tBNjQyS3JFaUF3SmQydUpCY0RaZEFZWDgyaUdhTUR2R2xzamVmcTJjeHFzRDN2eVpEVjVneE5QWHc0ZXlrSWc3T0gwSFlUY1k4ZjYzbm1GbWVxWVdxYW1XU1daZWNCZkVGeUFRRkxZQnpJS1JpZHY1UGRYVTExM29fbTRmbkpOU3hWUVl6Y1BPUjQxZzlOQ2sxUQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-a2377dc76db7a4b0",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch Jensen Huang Is Back As Nvidia CEO",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ3RmMEJralI2NDEzNjRCcUh5N1ZNOHZ0dGU4Vndfd2NKV3dXVnFkVzZyNVN1SWtOb3lINXFydFNzNnhZUktaTHhweW16VEhOa1JydVp5VGw0WlQ4RU44X2x2MHBHYlBEaTVLRTlPWkhfREJjdnloZXIyaG9UTjBZNmtneXJhUGM?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-47a43cc110a76e1e",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Political and corporate leaders react to Huang's return as Nvidia CEO",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnlVTjVfX19obXNnQmFYcHJyY1VpcHZSOHh1aFJOTHh0eVBZVl9KOG9sWk5TZUlqWVMxSTdMUWVVa1BFeGhhSkZzNXJLSUUtajdRT2xadGhCMG1xOFI3UG9zS0tmbXRhdk05dGU0OEJRcnZ1eVZjWWpmcXNyOTM3ZTk1WVRQNENBMjhzMnpWczQySlJMRmFqc3pDanEtNzNuNllqb1d3?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-6790eaf882640a96",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Wall Street analysts scramble to upgrade Nvidia’s stock after Huang’s return",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjRkQWN2WS14N2RwdGhnbHk3T1lhOEpDNDFwNlY1blBqOUFoa3JjelFjdFJRb1hZVEdzUE9uM3Q4TmJvWlN3eFotd2ZWTWQtU2lTX2J1akRkNzVQd21ZaF90TW10blQzUDlCTmVlb29mZ3RxNll3RUR1dFpJRm9jTUljZlFRSlBMekVUU3JUWFEyQl9XdWt5MmhlYkZad1pVQVEyLXR3?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4106394f2017292e",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return",
-      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbUdPNnFZNXVRRHJqeGNYX0ptRk1oUW85OHlueHM2aW5teGxVWmViTWdKOGVTTVBYdWNVTjA3M2d4NUFfQ1Fac2g2ZzVZZ0hMdnZ6V1RQdFRmdWNfZlFzNnRYNmR0YWsxUjFIaTNYR2c5V3RQUHdVVUx4X1loaHF6dEcyNF9fQQ?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-655c454902854458",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "US lawmakers vow to sharpen Huang probes as he returns to Nvidia",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEVFNTI2aXdLcjZQVGZObU96emlpZGdKaUQxZFIwN2NYNFNhM0hMckhZVGFzb1ZQNjRURFJWQ3d5R09pZ2QwX0llaVNmMlVodDhwTm0zaHUzTVVZRVNFMVpnaDV2N04tS2NlcHlGSFRnSy1kcGdWX2pxNVI1MkxDQnJ0MVA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-9ecab092a65071f2",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia board reinstates Jensen Huang as CEO: Here's what you need to know",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3drdzYtVGNjcm5LZjhCdzdSREd0Q1FqWFRZU0lSUjBVenpJcFNpRmROTmtiVlp6YWpLeDNVM0ZnelBJV25SLWwzYmJDWVd1dzd5UDZaNU1ScTloMGxKYTVYSnpFWTJuQWpQMWxpZmVpYkxWMTBpb1FWYlEzNEVqV1lfV0xKcEFkUGxpdUVXTjgxTDVsOUNWSWo0c0pQOVBZRmc3NmNJbDJ5MXVGTksta3piRmw?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-0a88345d9ff49056",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang’s return is a triumph of money over morals",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSjFSYnpXTDZyTE1mc2F5ZURBb1JWVDdrNWRrMldiRWpBWlp1eGZJaWdtY1FTdWFLS2d5Vkg2aWtMRmVhdnNVcld2Z1hiV2drZFZTd0o4SnlGYUdreVJ3LVh3dWYxZnJ4cGJ6T1ozLW9VbmtWTEltNDA1dk90RU5URElfTHc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4f99d449a19f4cfd",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "The startling return of Jensen Huang",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczRBa2pjTjRRWUhrOGxBMkpZRmlDcUFKYkxpaEd3cE9qcU1PU2x2X1ViRUpCcVkzbFB3d0dFVEczeUY0NzZfbVB3M1NGZi1kc0F1Yi00WEtBOUxNWFlnWnFTcGpaalhXMHBwR1k2a3YwZUF3Zlg5aFhiMXFNekRabHFKV1M?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f99d6ef1d1d7e386",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia Board Reinstates Jensen Huang as CEO",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMndVRkJQcnJ1a3ZXTmZpQ0t4d3dBUFFUUnRjS1htT0JxSHRYN1pSelFROGsxTkxHWV83R2h3Z1ViRUhuZS1XSVZSR3djWU5ITXJ2SThvN1oxVGRvMVdOZUk4WUU5bndkY1lBR0pOMmJrWG5OQjVQOVZaaXVfMG1FZG53Rjc5bXdW?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-e67f280b332364e2",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia reinstates Jensen Huang as CEO amid pressure from Trump, investors",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd19EYmc4X2wzaW5zXzZ5VXZ1cUFJbS1OYzJsZ2VSTVRnMkQteWdiN3Z0dTBlNmltdll6Vy1RWnpxVUthOF9XX3g0YmVvNWdXODJUMGpSeXdldVdYQWE3N2hCQXU3RExXSDViSWI3S2xHNVZFc0NUVmh5bGRhem5aUzdDa29xb1hH?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-f793cde9f780a236",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia Rehires Huang in Stunning Comeback Following Trump Push",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkNIMGtvdXlmRlE2NVZqSEhkRFItNWFyeGJtR0pKbWxZTjRxZHQwTmxIbnB1eXFsZV9QWkE4bFRVMEtoU0huMmdNZHRUbnZmNTRkM3l6eVQtQ3J5OUxkZ1hxckxLQlF0aE5YZUtDTVBTT0x2eHRuQjVhdnFzNmpscXdMaUhRaGlsaVFVM0dHbF9yTURqSFpMczlrQXAyYjdqbUJTdWFjS2Jqa1pGeG9n?oc=5",
       "priority": 2
     }
   ]
