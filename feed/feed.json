@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-05T03:08:37+00:00",
+  "updated": "2026-12-05T11:59:26+00:00",
   "items": [
+    {
+      "id": "news-db1c620e61d9a5dd",
+      "time": "2026-12-05T11:59:24+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-9b52b8c292ea41f7",
+      "time": "2026-12-05T11:59:24+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "How blockbuster IPOs can widen America’s wealth divide",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmczajZJWEJ4MWNKWDNlV3B0SjBSbWxtalRsekJEaFdRS3pfMF9YUjVQNWtLRjRGdmFpVzJPdDZXbUF6MlNRd2EwcUFERU1tZFN2NVNscEdueDJkajQ4cEtwSDJoVUthazZkVVE3X3hpR19yTm9NUXhIYVFESEVzSFVKNllMUF9v?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-04e7aa24ee083dc5",
       "time": "2026-12-05T03:08:36+00:00",
@@ -2177,28 +2199,6 @@
       "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVBOMTAxQW1BaE9lVmJjMDJ3dFgta0pfS3pUcFA4UEVjR1dGTnZOWUQwc09pQUlOeURWR1RqWEZ0OWlGYmpyUlM3eVFFcmxkVEx3SjFWNm9udXJuMUNNNXdmRUw3RVZjN3hJRTdLc3IxMTJzQVFwWk1YeVl0UExqLTZRVG7SAYoBQVVfeXFMUHpQdG4wa1JHdm85UkkxSkNrWXd1VlFMSkhEVWlBZ2pJNm92bXE4RG5EWG5yT2hzQXZzSjZHdHNGZWlITjZWczJBT2JOOWpBbzBiLVdKT3NpT3FSZVQ1bTVyWWc1X0l1SWZBMkt6dWFZTVB6cmZHRC0wWnRrZ0xLWmdNSWZUZVZHc1p3?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-a7d22d3129a72211",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang is back at Nvidia, and the stock market is surging. Can it last?",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2FodkFXZnpMZUVsNEpoUEdkS0V2RXNxN3Jkeng0NWtHZ2hmaUVOSjFodGpDdGV3dnJHSW9Gb05YMGxlcWNUUjBfZlJDanFlR3Z1Vm5ld3RnWHNsOXRUV2hDczBfUW9XeTh4RF9NM0V5NDJyejdHM1ZKZ19ZcUZqRTRzSEVxQ0N4Wk1wemt0cnNUZGZObWVMUDZWM3NjTU8yZk15d0JzaVZCSHhoZmQ0VS1rMVQwYjl1bDR0dGZYY0w3YTg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-3afc016cc7e1f395",
-      "time": "2026-11-23T20:12:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s About-Face on Huang Made Without Consulting Leadership",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0htTV9iRVRzOHBmZ2hqc1lYOGFnS19kb1VHdXZRc200Qk5oV0ZfZDVMV2tqejJBWWZyOTBmc0dlTW9HaWhSZjlQdkdQc2N2YXU3UV9GeEVVbUhNTEtzakFJUE4zQmE4WElTT18zaDc5b0VJb3hNX0lUWF8tbXp4cnNDdGh5cDZPaVhyZGduMlhLeXJPdXBlU2k5c1BRNVREOGlydFpfb3VrWjNtd2ptNjVMVUM?oc=5",
       "priority": 2
     }
   ]
