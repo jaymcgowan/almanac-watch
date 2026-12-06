@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-05T20:20:56+00:00",
+  "updated": "2026-12-06T01:50:35+00:00",
   "items": [
+    {
+      "id": "news-450d22787caa722a",
+      "time": "2026-12-06T01:50:33+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3eENTQnJvdnAtNGpha3JrQWZRR2N3bmpraGNjQmR2THJPWFd1Wm1Bai15aW9mR2N6ZE5TdTRQU0lnbl9LWmt1Ui1kN1ZNcUEwX0Y2Q0JiVzFiZzg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b301436ffce9bd88",
+      "time": "2026-12-06T01:50:33+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-a8c52b45be7cf953",
+      "time": "2026-12-06T01:50:33+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5",
+      "priority": 4
+    },
     {
       "id": "news-72ea94e41fed13e2",
       "time": "2026-12-05T20:20:56+00:00",
@@ -2166,39 +2199,6 @@
       "body": "New filing. Filed 2026-11-23. Open it to see what changed.",
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/xslF345X06/form4-11232026_101129.xml",
-      "priority": 3
-    },
-    {
-      "id": "edgar-0002158120-26-000003",
-      "time": "2026-11-24T04:50:24+00:00",
-      "kind": "filing",
-      "badge": "Filed",
-      "title": "Anthropic filed 4",
-      "body": "New filing. Filed 2026-11-23. Open it to see what changed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/xslF345X06/form4-11232026_101148.xml",
-      "priority": 3
-    },
-    {
-      "id": "edgar-0001221820-26-000005",
-      "time": "2026-11-24T04:50:24+00:00",
-      "kind": "filing",
-      "badge": "Filed",
-      "title": "Anthropic filed 4",
-      "body": "New filing. Filed 2026-11-23. Open it to see what changed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/xslF345X06/form4-11232026_101110.xml",
-      "priority": 3
-    },
-    {
-      "id": "edgar-0001997244-26-000005",
-      "time": "2026-11-24T04:50:24+00:00",
-      "kind": "filing",
-      "badge": "Filed",
-      "title": "Anthropic filed 4",
-      "body": "New filing. Filed 2026-11-23. Open it to see what changed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000199724426000005/xslF345X06/form4-11232026_101131.xml",
       "priority": 3
     }
   ]
