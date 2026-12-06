@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-06T01:50:35+00:00",
+  "updated": "2026-12-06T18:20:02+00:00",
   "items": [
+    {
+      "id": "news-43120deb687cdc15",
+      "time": "2026-12-06T18:20:01+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang in the Hot Seat",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMTZka3Npb1B5OFQ2QkExd2RJaW1YTVhkbjBHUHhUd2VjZl9SdUE2dHU4NFlIX3dlcmVRckJQeUdLQWtNZjk0WDZMTVFWVWVVdGFwLVJUcnQxVHF0OHRLU3I1VVlDLWpYdndmMXY2Zw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-c795138f1dff3a7c",
+      "time": "2026-12-06T18:20:01+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-450d22787caa722a",
       "time": "2026-12-06T01:50:33+00:00",
@@ -2178,28 +2200,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HVFdMcDY4Nk5aWmJyZVA5aEZsZDFRQXBURE5vNXUwdHh0enMxQ0poNzBNbDRsaEwyQk55RHJJcDgzWXFFNDYzY1IwQUgxZFpMX3h5UjhSZG5yb0k?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-25a85766da3882b1",
-      "time": "2026-11-24T04:50:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia rejoices at Jensen Huang’s second coming as White House takes victory lap",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeVpiVk9va3pSQm4tWmVGck9mSWxta2poMFNfVFdFRGtsN2l4c2c0WlFLRG9nRnhXM2dXdlBmQ2toWmtWbFRwb1NLU1AwMG1FMnVNLUhpU2FwUTN4cHRmejRsRkRFdGdFc1hDTHhCWWxDdkRKNVBxb0ZHb1FzQWZCWmJEbWp2X3dV?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "edgar-0002157947-26-000004",
-      "time": "2026-11-24T04:50:24+00:00",
-      "kind": "filing",
-      "badge": "Filed",
-      "title": "Anthropic filed 4",
-      "body": "New filing. Filed 2026-11-23. Open it to see what changed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/xslF345X06/form4-11232026_101129.xml",
-      "priority": 3
     }
   ]
 }
