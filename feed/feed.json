@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-07T00:28:38+00:00",
+  "updated": "2026-12-07T08:51:34+00:00",
   "items": [
+    {
+      "id": "news-8edfc8f6d922f6bd",
+      "time": "2026-12-07T08:51:33+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "The Nvidia Scandal Is Dragging in Innocent Europeans",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGxMQ0ZFVUhad2YxV0N6a3JDQ2xpTjd4eE9URjg1Q2tvejZaMUlMYmxUR3BtRGlwbW9iRldhMnhCYWkxMFo4SFNsc0htdWl6Y21feU5pWkQya2Y3c0ZmOE1kUTZzZV8tYVQ1dlkwZ3RNOFNuOEpJbGN6bkRoOEMwTzZUVmc5N3F5SzdyN3ZFWk9lRUhOYThzbGp3elNHbmV0UVp0ZHJFNzRXbWZEWF9heWEzeUUyYkNpbGNZTQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-2f6a3e3e30f2bd31",
+      "time": "2026-12-07T08:51:33+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Watch Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFVUSzl2dEE2dDBGT01pZUcyUExWZEEtM3NSTDhSalBnNFJwOHZYRkVXd1NKTHFLX2VqdG5SX1dTekRodVIxTHRsN3A1amxpNDE0eEJZczFCa3hvUG5PdzZUR1F6b2U4dGNSYUhHakJRLUxWU3RDWFBzUDc1V0dyc3JyT0NSQQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-12c7334b44207192",
+      "time": "2026-12-07T08:51:33+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-cbbb81c37a9424ee",
       "time": "2026-12-07T00:28:37+00:00",
@@ -2166,39 +2199,6 @@
       "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYU14WUxaSXRlZmZQNm5ac1FELW95Vm8xekRrRVV2X1pLRUFBb0FtbWttUnFWaFl6Y0hGWmU4dVVNc2FrZWpmMmhVQmZSNVlKTE1qVDQ0d2FwYm9TSkRtV2x5d3VNSkt6MVZDUGZHTWRlVFl2eVVoTGNuVkgwbHZuXw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-2c0ca87d36e6e479",
-      "time": "2026-11-24T04:50:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "'Huang returns to Nvidia hotseat' and 'Burnham opens door to second referendum'",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZFF1c1JCN21KQzIxUHF4VW45SUJzcFVBMmhlaDVHMUdKQU56WVBFQkM5T0x0dkVzZ1RFQ2RubGszZ2ZfdTRVSm9EWDIyVlhNZk0yMTIzRHBKeXVyUFE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4666b7fd132e4f51",
-      "time": "2026-11-24T04:50:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UWmFFQUd3NWtmLW9aWW1MZWI4M0VFa3lBWk5remd1ODRiUjk3VVBodk9nbDhjbU96cEdqVHhYYnk3YjZ4Zkc2dlB0ZlhKWW9ORndOcGRsTGl4Sjg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-88795fc914784e88",
-      "time": "2026-11-24T04:50:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Asian Nvidia-related stocks jump after Huang's return, with Taiwan's near price limits",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fc3pvRnEzR2JoN2tPM1FUWU1mNDhzclAtTVU5SVpuWnhMeXdISWxMUFR4V2YtZnhDTmc5NGlSVGtiOFFoR2tDMi1wN2Z5SUhyNG5iMEFTalliNnNhM1pfYTFUU2gxS2NKX0taNDlVRXFjY1Z0czkwU2xId1AtZ9IBgwFBVV95cUxNWTJaTF9ScnRsa3RmSE9CVTJ6ZjItbF9fZ0pDRU9hR1Jrc1gzUldGU3hCRExZblBWQUJsRkVjZ1hNOFFMSkFGZGpwVUNRNWNaZzBKNHJiWkxfX2ZybklERS1JaHhBekU1N0d5enJYcktzZ2JSUl9mWUowOUY2NVUzMkJQaw?oc=5",
       "priority": 2
     }
   ]
