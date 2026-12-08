@@ -1,6 +1,138 @@
 {
-  "updated": "2026-12-08T07:51:13+00:00",
+  "updated": "2026-12-08T19:59:43+00:00",
   "items": [
+    {
+      "id": "news-6a48c4d4288e8fe8",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "CoreWeave’s AI Debt Strategy Finds Fans on Wall Street",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UOTlGZ0k3SjB2SmhpX2Zybld1X0RoTUJaTnRPWkI4NU9USFhtQW84ZUtFaTNmTUxsaEFsbzY3ZF9PYWNzdUhqMWZ6VXBiSDRfaFpwd0JkejlHUmVmSkFiQldKcVNxX2hSa3hJbllzaTliR3pPWFBN?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-71dc501dfb8613f0",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3NDOVlMSmdEMVQxM0tUT21xWkQ0U3VPWHF6TkhuU2lWeTZtRzlFLUdnbmJFQ1JYa3VZYjM3NTY4UUtXLTdaN19XZmpERkpvcWFHVklmS085SHp2M1k3aEZXVkl4QzdoelktNzdERWtTZ3NuOUM1aTc3Z0diTTRwamFBcHdfU1NDTG9QSkFMeUotMXJ0VWdTcjRXbmViMXBpX3ZZ?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-03ccb43dbba2bd34",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DV3lvbE51U3FSNU9VMGpscmxoY29fMFU3eUVTZ0J1YnN6RmEyZVhESk11dHFMdGVWVmNSWHhVdE54QTdVNmtEYzI1UTF5RERZeXhXTkF1cWRhVnc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-07c49d776334697b",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Watch Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXBVMy1RblJxaUFsU2ZoNXZzcUFkM2dtUVpnTG5RdUV3TUJ1R1ZBZVJyNkM1NGF5Z0M2cmlfNlpLY1FrMlZocW9PY2VPcWNBUVMxZnNfbUhYMGRhbUhvX1p1TmNld2ZjQW51ZXpka09MbmltS0JESXJKNXZ1a2pLM3o1RFVNTk14WEhDMHgwWXM?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-1f99a5211c9bc4fa",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jon Stewart on Jensen Huang: ‘It is hard to convey just how profoundly absurd this is’",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2VVM3Zxb2k1QWxuRkVGT1ViVU1IcFdaOE9Ybk9pWTByTXhNX2FqLWl4aVRHYVhWSGNicEF1YzNWRlVTOVM4MGg0dUsyT19ONnFMSm04dU9WelVGVnliWjBzYkFjLWQxS19oeXFqVzRJdk9yMTFRMnAxd3F6NHBmSjhXSWhVZ0tqTnlMM19B?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-ad020f6e798dbff1",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CEO Jensen Huang Is in the Wrong Role",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZncyUWJiNU43aGdkSWJVQ3A2em5rR29YSEIyTTdaWVJobF9fMGhIS013MWcxcWlhS3dJNERWV2dsNjE1QVpUNWFIYy1qbU1mQzZyRUUzdUtMZjdoOVI1TDl6TlBFZXlzRWpLQktzLWdBaDIta2VFUVlIR0JBdFpyU0Z2Mkpnd3hEaHdWSm1QTVBVdExOSlliQ01qQ3V1TFk?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-428d65ad6f2439a2",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's secret deal with China",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ja0QyVTlXT1FKZy0wOFdKRUlvZjRmUlZyZGE5QkM5aWgzMklqU045TFBlSHlpUFlWZ20tNjVPR3hGeUhHVk1neWRleURoNUlETlhNaDhYN1k1SkRQZVJTSDFxRVBiYnVDU2RValVWNkJoVzNHWmFKZUhR?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-6d4154e2fe71633c",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Three people charged with conspiring to divert Nvidia technology to China",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjMtaDJ5Q2JqZkRGakNwXzJfbmthY2xhT1lFZjM3Z3ZERWxHU1hMWTNTeFRMWTBVSDJoVlNxa1JxaHc0ZWVVTVVsSEptY2ZCa1hxdi1OaFRFX0RLS3RJNnQySERKNnZ2S01UV0F4dlV2ZXRGaHByN2RyQklCWENLUFFWLUpqQk1fSnptbEp3MHA5cW92SloxWlpxdnp2ZUlELUpyX1FVb2F4QjJIMFE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-d14d3974da8d18fb",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-15ec78a65c2bee71",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-abc3d2f8d7699af5",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "OpenAI Is Stumbling at Exactly the Wrong Time",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXhEM2dQcktraXJIaEJYNFdvZ3gzMnFMaFRXOWZtczltUzJzYW8wSVpFaFZlVEpjWWE3SlNwT2lNaGYwWndieUNxc295Y1FWbE5HNkZyVlVNeVJXSWFGSXVyN2ZVeHF3WmpYMlhULU1EdEw2VXBSNW1RcS1zREtpM2FyWE5IVjJOSFE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-cd2a5f36cec99d81",
+      "time": "2026-12-08T19:59:42+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+      "priority": 4
+    },
     {
       "id": "news-9c2b0326cbfe24b6",
       "time": "2026-12-08T07:51:13+00:00",
@@ -2067,138 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdi1wc1ptcnB0UFFYNFM5XzNmWGdwNU42MXJOVDdXLUI1NWpJaHJyaXMzNUdSdzVTa1ZLVUF0c1ZhV1l4WHRORjJCZi1pbnUzM0tGd3RmRHNsQWlZbzREQWRNY2hXaWtqTzRSVFNZX1FfV3psQkptWXp2ajk4dVBSMUNpOWJFckJGb0g4eUFCdnQxMlVRdExnbl9Cc3JYbUlfZFhwaWxaNWRRTFNmcE04bmRMT3Y?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-326dd868cb173acb",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia's Huang said he violated code of conduct, source says",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREIyb09ET2cwa3ZHekpYQnpBWFo5YlBseEduVVpKTUJsM3UzWXhCVHk2SFlNempwczc3NFpjWWtsLTBuQzkwX01DSWowcUFhaVVxOVZrNEh1YXJLcHJwenRhc3VyQWVkSW1zRll3NXRKTWhlTnhwZ1Y3RXhaNl9wakY0OGNid0x4RkdjNThHSGZMdVVVYTgxV2xZZDR5NVZzNXk3RXczTU1RUThya1JrRFV5Wnp3a3V3bzVDaWljbnlWN20t?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f9adcbb9478830f8",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang tells staff that Nvidia doesn't need a succession plan",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HRW5DdzEyU2h2RzIwa21wNy11WHE1LTBldkJfbDV0aFJ3RTduQUduV1lIYW9JSmptdHgxUEpRdWg5VFpvRmF3ZUtqT0dZNTRlNEhPd21VUlFJR2ZVU1JKbDBLb2NHNmdSb2Vicjh3OERrdTlEaXp5R1hjN1J3QdIBgwFBVV95cUxQQThSb0JjLVdWdXhJQnd2V3dNNWd1N2pBVFFaVV9wUzJRaHcxQ2NaZl85ZFAtQWo1cERrTXhjdkpCWVNxY19sS1hvOVpvaUxlZ1VVZE11YlZ0R2wtTXlXTHpLSEhVdlJZY2ZBRlVMVGVIaWlIclR4b2REeTVFWFZvMWRUVQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-e87ca0fc1097775a",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Mamdani says Nvidia drama shows stock market is overly dependent on AI",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHJrOW9PVjh5OFBNZG9oUDBwS1gxUG1aSm5DZGFHMVJCa1V0azZpWTFtX2xkTm9HYXBLbjJuSmktX0hTV3BwUVlVODVSdFNTYlU0VVB4OERRS3F0a1VOQlIySFRmMjhKek52cmd2WWNnOFQtejN2bUlNTXlSWkowR2d1eGg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-3ad3679b877858e9",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Ella Baron on Jensen Huang’s return to Nvidia – cartoon",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanpJTFFpMGduei1kX0IxUDAyNDZaQnFHckpvb3pCYldycnp6dy00cTNrNmh6YkttQ3RQcGpzd0Z3VHVkanVCS1VOTDVmUTlya1l4b0h5X3liSEJuNXVjUTFhcUFULU5XUzNoNGU4ZDcwYzFvSFhaMTVsUGFjdlR5Y2w2Nk9zMXlQR3VnZFNvWnYxdFlsek5iU2FHa0ZPQ05YTjk3enVFMTBKQWc4MDRvOWZPSVI?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-fa05972ff1e100be",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdG9zbEpGMnBwWjZfbEJpTnNya2EzMDVWWWxjTjZMQW1tYjBTVndUVE5UOTBfVUx0OTdFWjZ1NHFkNDY2T1VJYnJ3WFdnSzdVRHpGcXhvaGNlN3ZrNWM3ZC1IWlREVlhjc1ZOQS1sS1NQckJ3UjNVMnhycjVjQ244MEhFWk10UmlLYV9XM01lMHM?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-0fd856ebdf985c0a",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang says he still does not believe in succession planning",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzJvOVdZUHhrSy0ySnRGVmpja2FBb1dHcnA4Sm4tdjdPUkp5R241NmcybDc0elRjWll5QlN3U2ZEU2tCaEIxNUJGZkNuNFRIeGcxNzlOdEpwams2US1nY0ppNnlLRGhJNTRyTXBSVzJQN21lQWw0ZkhVWnpselc1MDNpS08?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-3e9cb2824215034d",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMzczN1VVbmtXRXpiVWdmZjlyUXllRTdXaDBlYm1PWXJpcGdVd0x5ejAwMVdyYXRTcmV2OS05bWl0MG50MUtoeGFoNjJlSjBxRnRWSlFNUnNFWm8?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-2c64247f502e8a7d",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang latest: Nvidia shares suffer bruising day as hype of CEO's return fades - and Trump faces backlash",
-      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
-      "source": "Sky News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUl9ZelVIbFRveVNtOG0tejZpWG9HQUdFaWtVRHl6OWllZkNkQWR1QmxIcFhMNEhnZUg0NS1iQm5fWERteHFOWndiRnFmb3Z1NXhYbDRmVGJ6QndSQXJGTDhSY0lFWk5uZDRaVEFaQVRNMWgyVmJDNGUxemFxTjFNS1Axd09BU0U3?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-4830b99045665c18",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Trump’s DoJ ‘looked into’ concerns about Huang after affair with suspected Chinese spy but says no security risk found – live",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1htVDk2anJoMm9ITld4WndhUTNSMXAwVXA1X0c0SFIzajFNb0o2RzRNZjdWNEtfdkVKM1FxSDMyM0UtbllWNEdUbEtSZnNJX1V6N2ZCQmlrT3hKUG1CNzR5dlV0dDZXTEJ6U2Q4NURSNVpqQUVIMlkzWlQ2LU54dldEUVpxWTZQZTZOS1lXY2l3RXVXM1F5dkNFMWh4UjVrMEZqMFVUeS1zUTRQa3NBNE9KdnhnNG1tUzRrVW1kRG9pUlAxMEJvQjJoNnA4UQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-c1179f55838d1ab3",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s stock just broke below its IPO price for the first time",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWJqOWdsWGNyWTBrdzRxbl85STZaTmZkRHZFcDI4clhuLUlMSUFsRndaNl9WMlBib3gzSkZlb0hyTFFoODl5amY5eVl4bWlGV2hjTFR4cGMyMVRCUGpHcEMzMlFNcGRMOXRCX1RJZDI2UzVjRFZpUzB2ZGgwNWhReFV1UHNiQmV6R2NmMldqUEdxVVFSV0FYc3R4VTlTRDJ4N0Zvbk0yejUwVDlOMnc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b130d906998f5623",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic: ANT that a shame",
-      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hZERubEFhT25RazFGVjdOQUNtVTctdHlrZ2J6NzJLbmFPejgzME55MnloalR6SzdZbHlnXzJTcHZ3cmVSZW1aVF9kTElpUUN5endQa0MwVzRIQldhSFk0OWFMOUE1dEVYVlE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-3c2ae1b6250f81b0",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic shares fall below IPO price. Traders see even more pain",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxSGxKSk92NThxemttMVYyMzM1OXlveU1rOEYtM2lIa2FjQjA4dW5jSEU0VDBLVWF0aHFNUjlfVllIU1gzSDVibllXSUUwYm1MWkl6azV0a19HQjdqaW0wWG1ZSmItRTZiQlRZVWVvN0lzS0ItNWMxb2dCSlnSAYIBQVVfeXFMT1p0ckc3akJrU1ZWN2RHY2tlT29GVUJWZ3FFZUhaU1lrT2xTb1lhcHR4cy0xQXdhdUdMcGlBUzYtU3Azc1B5ZzJfRUxJdmlTNmZ4RjEwQS1zeTdHX3ZITEJVbEhPamhUcjFlV0J6RzY0UjJQcjZscTd5RzBjQTNBY3FsQQ?oc=5",
       "priority": 2
     }
   ]
