@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-08T19:59:43+00:00",
+  "updated": "2026-12-09T04:43:26+00:00",
   "items": [
+    {
+      "id": "news-2f7da61cde7915db",
+      "time": "2026-12-09T04:43:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Y0pXZklYOE9UalBDeHhkZVdUeGtFSy1Tcm0wOG1vRldLekdZal9GbmI0OVZmOHQ5YU9JZXhXUFlPaHZ2azBjcU5uNDd1MGdHRmFSMHZPVVZ0TDlGSktuc3pxbnR1ZkExQlJDUnBUR2VsY3c1S2NB0gF8QVVfeXFMTlNiRE1CMDdud3dZeDQyWXFlNUd0SUpwTFA5T3JzLW9QRjQ4UTVVUUNlby1YX05CN2laN01ta2tXNml4UTcweFV2U0ZIa053MFo3TXYxSnM0YVpIMnlXWDlzdGhlQ3JRcHpZVU1BdXNHM0JXaVJzUVRzMjQ4dg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-aa73baeb6ad10e65",
+      "time": "2026-12-09T04:43:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "DOJ Case Renews Focus on What Nvidia Knew of Alleged Smuggling",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMWk5cHlEcGsyY3lzcjAxdmJSazlFZTFEWnJhZWdKMFZNak1LakdibFd6dmJIeWpNT0FqQVZ2WGRpMDkzeGNKaGZmNUU5RWxXeWlVLUdjeEJfZWYzSmJvenJXTm9KSnEyMEVQNjlEd0EyUkNLRjRoXzFFalNKUXlvNThnbGoyQVB1Z2x0Q1RTSzhOaHRLbFI1UTF5eUNMWk9iZnRrendKN3Fpd3lQcmlhWThvLVhFSmc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-dcbad6501ec71c1e",
+      "time": "2026-12-09T04:43:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-44686bc5614dcc27",
+      "time": "2026-12-09T04:43:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+      "priority": 4
+    },
     {
       "id": "news-6a48c4d4288e8fe8",
       "time": "2026-12-08T19:59:42+00:00",
@@ -2155,50 +2199,6 @@
       "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nS1FDUS1xNTd6cWFBUE9JbUxkUnZUSnJFck82RHlqeEZOVTBUenpqYWJHbjd0VldkNEI4b3NFalZXTXhRTVFpQ042V2FVQ0g2SXNHeUlYOU1yQnVDWE5FaDFFUWNIUXB3UFpzbm9PcDNNb0Vrc19wV0RKZ2ZwWjjSAYQBQVVfeXFMUERIbXJUSm81dUY0YV9wRlo2YkpfNTBtY3JCOGFsSFM1ODBzU1ltLVFnaHZyRkhmZURkY3dCX1RKVjc3MUd0RVZGR0dtZFZFZjc0LTczZmIwVm1sTjBsaUNZSEo5MEhTWXdMcXU2aHVXTHNRWXJLZnd6VUU0cmxEUHdHZGRp?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-ed727712c5d458da",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Trump makes millions after pressuring Nvidia to reinstate Huang - The Latest",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWFJMjJXaVk0YzVzYnVvQnFVb0dJS01ZNExGNXFwMHJtb0xCakhZX1JFZkhjYWRteXV0QjB1d3EtWWRTRkFBZ3lQaVpXUHJ1MGpGdzVfWjRDc0swdkxjS0lvbE9zMDFORF96RFRfY1YydmM4cWtodWl3NEpnMk1XdnFIVXE0VXlWLU90RWlpQ1JpdE8xU09acWZzWEtka0ZEdUVCbUFnZ3FtQzQ2NkVidnRDZ3dVek5UUjFkSkhrZw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-589a490b113a8728",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang Tells Staff He Is in Therapy, Apologizes in Nvidia Town Hall",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzhmUDdZT0JqSVhGX0lxazBhcUFaM2pIS2I0UHJOMVVUa1JOWFhVeGVrREVocmdyRWhQVzlGOEVpWDJXSGZxU1hkcEJ1TElmbXFXZXZnZVk5RmdBeEl2WGljdG1GTFl4SHVraWZfdjRsVFcxMWlBUWpCM2JaSHBhZ2wxRV9hSHk1R0hQcmRhNzAwcmEtYmc4bUtpOU9jbG10?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-78c3f8a2089dd3e2",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia board's Huang reversal raises doubts about independence, critics say",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc0s4b2VlR0lnRDlhYWpheHZuRHcwNmd3VWFzUFZTZkNfbjlYaG8ybDVjZ1d4VlFXS3JaZmFWTjhkTlpaeTBKVTN3aGV1eERkMFlmZGRxUzVsYzRaZFhNblp5S2d0czFZV3ZJZVpOc0c4YlJJazhiQzlYYkFJYUo5YnhfMklmdDVGVklQMHBCQkN6dVRLQkRHWEFGaDZQMFBDblJzam5wSTFxdWd5SUdNRXdpUVRSVzNFYmNOUFo0SkllU0FMSF9lbQ?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-39aa0fadc8f6d88f",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang Apologizes to Nvidia Staff, Says He’s in Daily Therapy",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdi1wc1ptcnB0UFFYNFM5XzNmWGdwNU42MXJOVDdXLUI1NWpJaHJyaXMzNUdSdzVTa1ZLVUF0c1ZhV1l4WHRORjJCZi1pbnUzM0tGd3RmRHNsQWlZbzREQWRNY2hXaWtqTzRSVFNZX1FfV3psQkptWXp2ajk4dVBSMUNpOWJFckJGb0g4eUFCdnQxMlVRdExnbl9Cc3JYbUlfZFhwaWxaNWRRTFNmcE04bmRMT3Y?oc=5",
       "priority": 2
     }
   ]
