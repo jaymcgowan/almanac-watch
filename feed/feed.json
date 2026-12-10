@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-09T04:43:26+00:00",
+  "updated": "2026-12-10T07:53:51+00:00",
   "items": [
+    {
+      "id": "news-49daa6595471d879",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-95f032cf82958815",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!'",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeW14ZkJ6MXRxc3JHVE1FdkVZN1YwWTRrYjlRelkxemFmOU1SUnRhX1RzS0M4aEVQNWRrdVVNNFhhTkZMTFlCWmhtWFR2bEdkMkNrajFuY2RYSXVTQWtCdnRfeDNPZXk5b241emQ1RUxxUEJHRm81akl0UTBYaG8?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-9a0d5eaf7967e497",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-3f58f286ffd9b5f4",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Watch Nvidia Cuts Jensen Huang’s Salary to $1",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam9SZVEtZjZobXNZdW1EazJvVkFydnRUNkNPeGJtS29OVHl2VEkzQjZFNGs0U1N6UFpWQjk0ZEpmLTJUV3lHTWZMZXhBZmVuRDVZdUVRY2s4VXZKdTJZeFY2bUg0dTlGOEpUcUl4Zld2Zjc4WUZ3NHJwVG50cWtYMHZoYkprQUFvYTVTa0xKTUw5dmpmbmdxeA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-2d3d8ea440e22c85",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-a5cbdabe91e75293",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b8cace8a1b106329",
+      "time": "2026-12-10T07:53:49+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia cuts Jensen Huang's salary by 99.9999% - and admits it could face large penalties",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2llN1lBZkZqN3h1ZFpjeFVsc3g0S2xkMExFbllRVlJFNlg4Z0Z0ZjZvX1J0NlRGX09QMGR4Q1hRWUlaTFcySllWUUU2cEkzOXZ4Y1VPZ0luNTNqX0JkQTdObkg4eXRDZHZGVTVGUHVKTGppTm44V2VHaGVPMUU4NHM5QlU2eUc5bFhpVkhvUWMzeUUtZkh3ZElWcy1tX3NXaU5OSzl5QU52SGx1VGJiVlN4d0I?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-2f7da61cde7915db",
       "time": "2026-12-09T04:43:25+00:00",
@@ -2122,83 +2199,6 @@
       "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE1sRHlKd3Y1aUpqaUVpeFQ3QjFmX191blVmM1gyS0hidW81RjFjSXJjQndnODAwQU9qb3VkYkJfZ3ppYzdBQ1J5cTRUaDMzamxvZVNsYzB6RUpiVzd2RlhxV2hKaDRjTFdhamRKZ3g3MXZDY1c5c3NMalpmc09aQ3JnNGEyQTR5NG85OW9VTEE1NW9md1VKdFYxeTlnbWNjd25UcjVwamhDX1pIaXc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-6ced6cdcb65aeb8f",
-      "time": "2026-11-25T18:47:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s Post-IPO Struggles Contrast With SpaceX’s Early Days",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnA5YTMwSWRSUnZxYzBTbDFmd1FXejBuclc1ODdIOERNaGdTZG1iSWVUUm1kMGV6VG02YUp0RG9RRGJUOGhtWW5lOWk5N2ptSUVQMmp2ZXRPdVVLOXdQUjhaRWpfWEp3NXIyZHJDSmx1WnJZWXR2LXBEY1ctQnBjVVczc2ttMEhxSUxNazJGT09yQ3BiS0Q0Y0llRENGeERqQ29VWE1FZFdJQ2hxZFpvTzI1b1Vmdw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-5810120d80431bb5",
-      "time": "2026-11-25T18:47:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "There are 5,100 newly minted Anthropic millionaires—here’s all the stuff they don’t tell you about when you suddenly get rich",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSF83OVQ0Tk9SdWpTaGVhdWtiV2ZUVUp3Nkc5d2dvczdOYVRNaTk3VmFWTGc2VTNEWGVtcURRNldneFk0NUNtUjVxQ0lOU25JQXBqdGtMZkVoYnVuMGh5RXFtb3ZmcXhhcFFzVVEwVTF0RVl6OVJiazRobGtBUDNCNlRaSkkzbmFxS3h5NVlwTdIBlAFBVV95cUxOM2ZuRlVETzNPTE5USlFoSDg2aEFYUnBBZlFMT0R2eHNxeF9uVmdKYi14QUlTUTRsZTJUOExpMEVsOHFpMVNJX2ZnblhMR2kzSnVFZHNjWGptcThYX0Y5d2tyM3A2OTdQMnNHcDBmcUR3S0ZUTDhPYVpVZjg5TFlyMVJ1NGVKN3djaE5QZjNCZzNJV3FR?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-154eb6efb729721a",
-      "time": "2026-11-25T08:23:49+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "‘Tech bros strike back’ as Donald Trump rescues Nvidia’s Jensen Huang",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3M4TFRSRHpKV0R3aEE0dzhBRlV0SFlxam1QS2dBM05zZ1htNVpUSXdKRHlMY1NwdUl3aWdYamNJeko0alZESVM0eXljazJxdlZ2ODVKTVQ1T0xvM1M5UzQ2a0ExUC1ETEhHdWRhOVViVkxxeE9RVnZ6Y2NHLUcyQ1JZSTY?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-039dad808d703974",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Faisal Islam: Fears over the AI boom haven't gone away",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RM0xEOUl2SkJBMW9EazZtbk9PWWtTc21reGNrbXBOZUVIaUVIQ0t2YTNESHF3SWhncTR3UUtub1pnZ1NrVmFzWnRPdnQ3Ylp3bTQxRlkySWx3Um15Zmc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4054838678f9512d",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang's return to Nvidia brings open-weight AI debate to forefront in Washington",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcE80eU84aDZfY24tLUhfMURrVFZHdkt3UHZuNjcxOXA3MUdWU0ZXUV9Od0d2QUJUWVFtZEN4X19BekxhdUFzcUNlVFYtZVdiMHgtTEFPQWtxU2xIS2NwUW1HVzJkUjNRS2tiMkJEa1ltcG42enk0czYyQXNjN0xibUd1SFNGU3pzd1diLWxDcFlmUVVqUmRoNVJ5VzVDNUVmMDJNRmxTY2dJSjJ3MGk4UUNhTk9DaGNLQ1E?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-cc7738c9b77547da",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang Apologized to Nvidia Staff in Company Meeting",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3laNjFsUFVJOE95cDVpLWpTckJodzA4bUwzNE5MVnNOUUczcGRuN0UzdWxHSVN3RUs3SENObU8yLW9iSndrQng4NjV1d3REU2pCVmdJM2FVRVJvRHhjUDB5TGFrT2c2MXFzSnh0RFZkQlNvMTBNbDNTMFFTdjVxYlpsRWZnY04tUUlGbENYWFRoMlZ4aXBEYm5aYjQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-a72750a81a469dac",
-      "time": "2026-11-25T00:04:45+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "AI debt markets shudder as Nvidia's top 'banker' returns",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nS1FDUS1xNTd6cWFBUE9JbUxkUnZUSnJFck82RHlqeEZOVTBUenpqYWJHbjd0VldkNEI4b3NFalZXTXhRTVFpQ042V2FVQ0g2SXNHeUlYOU1yQnVDWE5FaDFFUWNIUXB3UFpzbm9PcDNNb0Vrc19wV0RKZ2ZwWjjSAYQBQVVfeXFMUERIbXJUSm81dUY0YV9wRlo2YkpfNTBtY3JCOGFsSFM1ODBzU1ltLVFnaHZyRkhmZURkY3dCX1RKVjc3MUd0RVZGR0dtZFZFZjc0LTczZmIwVm1sTjBsaUNZSEo5MEhTWXdMcXU2aHVXTHNRWXJLZnd6VUU0cmxEUHdHZGRp?oc=5",
       "priority": 2
     }
   ]
