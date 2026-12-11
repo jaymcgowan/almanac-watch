@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-11T01:16:50+00:00",
+  "updated": "2026-12-11T16:36:16+00:00",
   "items": [
+    {
+      "id": "news-5f15854f24b997b0",
+      "time": "2026-12-11T16:36:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's Jensen Huang appears before House intelligence committee: Here's what to know",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQam5GNjhESG1VY25SeFNtdjRkY2N2ek4yT014RmhWVkJJcXlFaWU3ZVZybjhfZE9LMHkxNTVEN1RmQlFBQ2JiWW1iZXhHWGR6Q3ppNjRFU3JQTHp3MEt5TnczTmVtdV9NVjFsT1NvMnBaNXZIN2VHcGdnSlczZTJlcGZLck01aFlhSWlXZjN4dFRTSnhLaG8xQ1RXdG9kelE0bEVNMzVJSWM0WTc4YkFEV181b3l4d1dBVnF5bGdiSUtneGFT?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-bbd514ea8b581538",
+      "time": "2026-12-11T16:36:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHVFWnIwMXVOTEY0OGp4Z3Q5TFVFT2FNZ01WMXlBdlRPaTdBbFRlYzZSY2dLRFJENnExUDRsT2k0NlBJQk5CeFVKMFphWE1GcWZqU2xIcGJuU1JHQnAzcWl4ektGWlZHWHRiOXZmSVB0N2IzbFBBckZTZlpzRTFDMk9kazN1dXlfcE1YUXRheTZEQTlPZUwzVdIBngFBVV95cUxNNTlVVEE5dVVGVWNpUWx4SnVtbjFBLU53Tko0WlVnNG1VdU8zd1oyNm9UOWpnckZSdTBISFBOdEJIeGFvVzh2WjRoZWJqanJ4dWp0Z0FxM1NWb052Nll1ZTBDOVZGYk9wVVVSUkhObnFsYmlUZnBOSHdidWgtSXhvQktENVhTN2RCWVZ3ZG8wZDFRZ0tCMUJWaS1tcGxMZw?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-5af9f809bd2819d2",
+      "time": "2026-12-11T16:36:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdmVEFuVHYzUmozcnZXd2F2VlFYcjgyZ19yNTlFWHZpeHc2aV9KdGZuS0xvekFfRDNzQ0NlejlFdDdZQ3RKQjdaeFhYMXg4X2dnVWFoWFZvcXROYm5YeUk1U1JYUTFRVW0xX3JCY1A2NHVVTl9uU01mTU1xSUVTWkVERXUxcWxIZUVxV1Z2WmlWdTFhczhFMU1aVGVNdUYwUS1uSGFoMA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-3d9a2dd695269fc8",
+      "time": "2026-12-11T16:36:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic headlines slimmed-down Russell indexes reshuffle",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamlzUkt5ZFpBVVpQLXgzOEJDSGpoY0k3VXVkY21UY1V4dEk3N05vLVJJVmZjMV9KbllRMXpMd3gtRmZFdk9lRXAwLUd4ekFnZXlBQUNZMFVqSy00MWVYYTFoUV9vUTVaelhJZGF6V1IwOHJwN00zaE93X2xlR0xSN0JFUDQ1SzZ6cGFXTDhtWFNYd2R4YmZWaUp1aks1d3VHS0haSjFDdzlhaGFBQlE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-9fe74b52e1c72dfb",
+      "time": "2026-12-11T16:36:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic Set for Wall Street’s Verdict as Post-IPO Doubts Fade",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSURzZG1iUFp1SjdrMWVpaDg5WUJ6bEptSjVZZFItcm5fTWozWFA1ZG05aDVCOTh0RE9oQVdWR0Z2Rk1JVDlvcDdCOG5vck5ZcGYyQkJUZm1KV013aVBBRzRxbHJ2Mm0zQmpmM3hXNUg5UVVIZWdrZElRZjR4VE9Oa0tLa2Q3MDNuMW9haV9Calp3RnZCamJKel9FTkZiREZJS2VjdmM2a19QWDU5Ulc5NzdPei13V0d2YTVzOUNB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-a7ed75ce78260865",
+      "time": "2026-12-11T16:36:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVzBCYlhMNC1fUzFJYmdfS093cW5QWXhGLUpITEhXMkx2OUttUlQxLW9yd2lfUlhJN1pJeFFCMXZoME5sM21Ib3RHWTN1SFZfOF83T0d2UkNLNHpHMy1scFE1SlRyQTZuQmRzSnpyTzlLcVdfcmU0b3VuQV8zQjV3TTJCa0NKY2RiTGVZMV9sR0k0LU43NUVrSkw2MTZmNFZPTV9NejBfSTRaTU9TYjZnZkhMYkIyQWpmUk95aw?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-bc201548c1230d5b",
       "time": "2026-12-11T01:16:49+00:00",
@@ -2134,72 +2200,6 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDFtRGxaSmJxdndYb1VMbTBjLWJGOExCdUdULWNlRXF6RG90SDQzQkdYb29GbmI3Q1J5UHp2Yk80N3R1Wkl4UXlfWFdFd0VmQ2FEYUZXdnFpbnR3SndRWkh6dVJYQlY1cHhQMWVkTEpJaV9lbHJteGc1ai0tS0ppYWxuWVI?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-09756bb86cbbacf1",
-      "time": "2026-11-26T10:45:05+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic’s Stock Sparks Rare Divide Inside One Wall Street Firm",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlM1cEVZV2FiQzNweFlINDdoTDVGaDFnOS02eWpIV3BDUks0Q2FNc2dUWUkxOHl4LThWVXJCeXFRMHFETVpORjR2Y0lKSkh5YVN0Y2dUR0pTb1dmWUJoQmtCWTdETmpwYWtDZ1otOTlHb2lpdWNpSG5Kc3Z2QW94VjlWX1doeEJOLW01NU04aDBBYmxFY3RnLU1Vek9jdmEtVE9TTmFJZ1pWd0xLUXpnUnZjOEx3UQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "market-20261126015849-7",
-      "time": "2026-11-26T01:58:49+00:00",
-      "kind": "market",
-      "badge": "Market",
-      "title": "VIX above 25",
-      "body": "VIX at 28.29. Higher fear tends to hit new listings.",
-      "source": "Yahoo Finance",
-      "url": "",
-      "priority": 4
-    },
-    {
-      "id": "market-20261126015849-6",
-      "time": "2026-11-26T01:58:49+00:00",
-      "kind": "market",
-      "badge": "Market",
-      "title": "VIX above 22",
-      "body": "VIX at 28.29. Higher fear tends to hit new listings.",
-      "source": "Yahoo Finance",
-      "url": "",
-      "priority": 4
-    },
-    {
-      "id": "market-20261126015849-5",
-      "time": "2026-11-26T01:58:49+00:00",
-      "kind": "market",
-      "badge": "Market",
-      "title": "Microsoft down -3.6% today",
-      "body": "Microsoft at 489.93. Anthropic compute partner and placement buyer.",
-      "source": "Yahoo Finance",
-      "url": "",
-      "priority": 4
-    },
-    {
-      "id": "news-b5f11747a763cf36",
-      "time": "2026-11-26T01:58:49+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Vance says he was assured Jensen Huang was not under DOJ investigation",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3pncTF1eHhUNWNtdVZENUVvaGlLZkhDV1ZacktfUmFRQlFTS0NHSGpldmExVUE5QmFUSnVBb3g5TGhwWndpTnA2QjdUVm9MRjduWVpMcldiejVYRGVyYUItYUtaMUJiZVBpNjU2dmF5bEQwX2V6MllwbC05cWRkODVUZGpsbU3SAYwBQVVfeXFMUFlULXFKcGszVUNvMFdtMV8xVXhlYVEwMEhvVE1TVnplNmI0d0ZDOUplZkkyYlFVd0tOeHhYb0JkYXJpQ3J4TWxDaTg2LVpmV3poN0VTWFFpWmxwX25UOXBqR2Jwa3NsUG5LeTVsOXh3ek5yNzNONHU5WmdzZW1ZZWp0Y1lGTjJRa0pqUFc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b5a265fa53612dca",
-      "time": "2026-11-26T01:58:49+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "NEWSLETTER: Jensen is back. What’s next for Nvidia?",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanZEaGMtUmdmSmZPX1BXTmtqRG4xUXpNcFFiRmxWY0d2MnBmR0ZUWVRJM1d6Q0N6QzVjZ2NnYXVZTFNXejg5N2JaeWZTYTlHWlZJNFZYb09kS1JsY0ZadXVrLXZXN0lWNmRQdThKMmZOV1NBd0FYNk1CNnVPN0g5Zkd2ajh0c1l4VlFLbkNCYldadTl3c0Jrek0zak9XeW9BTWJMVkJ3?oc=5",
-      "priority": 2
     }
   ]
 }
