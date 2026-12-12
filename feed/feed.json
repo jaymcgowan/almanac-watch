@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-11T16:36:16+00:00",
+  "updated": "2026-12-12T08:27:24+00:00",
   "items": [
+    {
+      "id": "poly-openai-ipo-by-202612120827",
+      "time": "2026-12-12T08:27:20+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (52%). June 30, 2027: 31% → 52%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-5f15854f24b997b0",
       "time": "2026-12-11T16:36:16+00:00",
@@ -2189,17 +2200,6 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa01SdVN6ZC1Lc2pSc3JpRXZPUjRLcUFqTWRfdjNCczB0T3Y1NktpVHljaVhHU1BINTlFTUJrMU9CaGlFZG5vY1ZsRFpiOWlZRzNxUEJYSlY2TlFCQmJxa1hLWmxONGl0ck85ZXdnZm1HUkdwUjNuWGtFS24ybVlseFFESDQzcjRKZWhrZjhjNFd2S0lEMWhrX3I5bGpxZnVKN3RIWV9teWVobTRTa3JIclZxSTc?oc=5",
       "priority": 2
-    },
-    {
-      "id": "news-46b510ce7be7d252",
-      "time": "2026-11-26T10:45:05+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia halts chip shipments to south-east Asia",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDFtRGxaSmJxdndYb1VMbTBjLWJGOExCdUdULWNlRXF6RG90SDQzQkdYb29GbmI3Q1J5UHp2Yk80N3R1Wkl4UXlfWFdFd0VmQ2FEYUZXdnFpbnR3SndRWkh6dVJYQlY1cHhQMWVkTEpJaV9lbHJteGc1ai0tS0ppYWxuWVI?oc=5",
-      "priority": 4
     }
   ]
 }
