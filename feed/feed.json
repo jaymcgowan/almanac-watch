@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-12T08:27:24+00:00",
+  "updated": "2026-12-13T13:48:44+00:00",
   "items": [
+    {
+      "id": "news-f1712705e5b98e3b",
+      "time": "2026-12-13T13:48:43+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "J.P. Morgan’s Disastrous Testimony Led to Change. Will Huang’s?",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWlLVm84V21HTktzVFBtTEcyMkFMOGJuUTRNQThHbXgtSWdZZ0hqaGJZcDhpNmlMVjRSWnUwTk1raUdmallJQU1XS1ZzV0NoUjhLb2o4d0ZUSFd4T2tVbXhtVFJYYnVfT1RYRTdNbXRPbkZVUXlBYmE0YVlVTXhNYUhPNlN0YjY3d3B5UVhhWjh3TkJBTnJUWGNnR1pCNVhDRDlITHgwUE1lbWk1bXhSQkx3?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612131348",
+      "time": "2026-12-13T13:48:40+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (46%). June 30, 2027: 52% → 46%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "poly-openai-ipo-by-202612120827",
       "time": "2026-12-12T08:27:20+00:00",
@@ -2177,28 +2199,6 @@
       "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTm16REh5ZExoNDdOYVA4M1FjRHhxX2tUWjZhSW51UEozSkhTZXNIb2VOUV9NelFJNGpmR29MT1E4N0xIdEdVS3NaZG9NUG1oUVFzbi15QVhwc1pLUWplUVpDcVpkekZKbnVIZ21lNmlmOHU2TzN6anRWYWZDR0Y0NmRUeWNseGVGeF92SXZ3dFFrQ2tibF9QbTlULVJWemhNNldCOTRJd29WclBfczJfcUticTdsQ0RfWjRoVWtNQmhDR1M4V2FxV1B2Wm8?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-e046b10be4241a18",
-      "time": "2026-11-26T10:45:05+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang’s return is a terrible signal for US capitalism",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyN1h5enV2R0JOMmFzak1VRWd6N2pVWVJOTTdNVWRBaWdOeXJpN1BsVnIwdWRvQW9nQ3F0b05pQ1BUaVV6RkxoV2tQelZtRHlwUzNXeXpYbF9oNkZpVlNiY1BOY1NrVEJpeWtfVWt3c04?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f4909f6ed48e504e",
-      "time": "2026-11-26T10:45:05+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang's Bank of Nvidia Dilemma Is Still Looming Large",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa01SdVN6ZC1Lc2pSc3JpRXZPUjRLcUFqTWRfdjNCczB0T3Y1NktpVHljaVhHU1BINTlFTUJrMU9CaGlFZG5vY1ZsRFpiOWlZRzNxUEJYSlY2TlFCQmJxa1hLWmxONGl0ck85ZXdnZm1HUkdwUjNuWGtFS24ybVlseFFESDQzcjRKZWhrZjhjNFd2S0lEMWhrX3I5bGpxZnVKN3RIWV9teWVobTRTa3JIclZxSTc?oc=5",
       "priority": 2
     }
   ]
