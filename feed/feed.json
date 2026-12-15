@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-14T21:44:44+00:00",
+  "updated": "2026-12-15T15:48:47+00:00",
   "items": [
+    {
+      "id": "market-20261215154847-6",
+      "time": "2026-12-15T15:48:47+00:00",
+      "kind": "market",
+      "badge": "Market",
+      "title": "Microsoft down -10.2% today",
+      "body": "Microsoft at 428.21. Anthropic compute partner and placement buyer.",
+      "source": "Yahoo Finance",
+      "url": "",
+      "priority": 4
+    },
+    {
+      "id": "news-6333554d96b38017",
+      "time": "2026-12-15T15:48:46+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-71ca494fae78101d",
+      "time": "2026-12-15T15:48:46+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "The US Must Give Nvidia a Hand in Tracking Chips",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmtBMGVPT3BGNzhabllxcDRGS241aWNsaUFLUFJuaDVtQ1pXb0RPRHRTNFNJY0JQamR2N2RtZUJxME5uNHFsWXNCVko4WEFtYXhOOFFkdUlJSXhZakRxMzhxcndPdmtyNldHZjNmcHc5WHM0dVRnQm5abTVqenNLTGw1cG5VMFRyQktWUFNVVVJmbzdyWDRtOVprOTZmT3VOQ3NLYg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-c1f1475493e30a12",
+      "time": "2026-12-15T15:48:46+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWk1LTRMYUEwWUJLNWRIR1IzTEQwSTE4OUgxTEgwLUpGSkt3MmJOelVpdlRlSU40THRJcXJsQkI0QVk5YTM0a1pRcEI5SkJ0TW1Yb0E5NjR5RWNpblRFNDNjS3RmOVVyRVptcUZvaHdKcnItclhBR1BDS2lBcTZ5b1lvR0xKcE5EQVpSM045Wkdtd2ZPTXlBVGVMUGI4bGRvd1dIUlNnYUIyeVpqWFFER1dwdEd5UQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-e5d6fbac0c792645",
+      "time": "2026-12-15T15:48:46+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-0bb6b1fd11d442f8",
+      "time": "2026-12-15T15:48:46+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Wall Street bets on Anthropic widening its AI lead",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-975f74cecbdcae9d",
+      "time": "2026-12-15T15:48:46+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Why It’s a Big Day for Anthropic Stock—and the AI Trade",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzc0lJWGgzWnRhaDRsWS1ncGVyNHd2el9Ickp0Y2hodzRWRm1uVXIwM2k2N05DSTV6R0dIU00wR2pvYlFYZWRlaDk4dF9NYzNQZ2lEb2xHU1R4bDJ5UDNUVWZfaVRQTWpJV2p3TkhBZDZ0Q2Z1?oc=5",
+      "priority": 2
+    },
     {
       "id": "ant-+20",
       "time": "2026-12-14T21:44:44+00:00",
@@ -2122,83 +2199,6 @@
       "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGVmbGR1QkV3TDFqN3g2Ylp0REFkWWRldXFwZkszRkVIb2Zqb0duaXk0VWJEa0xXbHZUbV9nNUxIdWFLTldWNjZFWUxfWm8zWUMtTmRBRDJtWllCRzFBZExWUlkzeS1pTmxFc3lZdlFPdnpBSDBNZTBJdEJOcW9Kc0c5Ti1XNl95eGQ4SkJZSmFLeTBBSkNQUA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-cdddfb4dcf7207ed",
-      "time": "2026-11-29T16:49:30+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang and the \"cult of the founder\"",
-      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ER083SERRY1c4OV83ZzdJN29fZUxDb3NnR0FDR1dOYjQ1WUxDSmZHTWc1UFZkeXJoQTFhTERZUzJFOVpNQjR5VHpoRkpwMDJra18tMW9JQ2VVa1lWUmdwTW4zNHdwN01PejAxcEdSa0xYa1BDVjdUdGpTdTJ0UQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-235f649a04d7741d",
-      "time": "2026-11-28T18:58:05+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang Puts Dario Amodei in a Tough Spot",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3pXMGtHNVV5WVFvZHFSNWx0QWVBYmlCRjdMZF9NRktsbmNKQW52cC1ieDhIaHJIMHFfbVY2VTIycW9Jc0NYa1pHLXFaRlZ5NUp3YXRJMjllRi1WZlp5OWJTaU9EYnVoX0Z0NDhqcHk0WTZ0OXZuOVNhQV9ZV011aEFENUxUeVBVMkczNXNEODF6SWdERXZIMnZmNFlyZW1RdVJJS1FQcjduMzJNYmtqTUc2d2E3cVc5MkpqWmJBc1pDZw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "ant-first-trade",
-      "time": "2026-11-28T11:08:31+00:00",
-      "kind": "listing",
-      "badge": "Market",
-      "title": "ANT is trading: $91.88 (+10.7% vs $83.00 offer)",
-      "body": "First trade is in. Offer price, first trade and live price are three different numbers; Almanac shows all three.",
-      "source": "Yahoo Finance",
-      "url": "",
-      "priority": 5
-    },
-    {
-      "id": "market-20261128024907-2",
-      "time": "2026-11-28T02:49:07+00:00",
-      "kind": "market",
-      "badge": "Market",
-      "title": "VIX above 22",
-      "body": "VIX at 23.81. Higher fear tends to hit new listings.",
-      "source": "Yahoo Finance",
-      "url": "",
-      "priority": 4
-    },
-    {
-      "id": "news-72dc68d067331465",
-      "time": "2026-11-28T02:49:06+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic Finishes First Full Week Above IPO Price",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVhwM1d4VGtCX3pRUlBUcWljb2JSOENMbHhNcW9WRDFCNnBrd2I5MzdkLVdOSkViVWFXeHNPQ1lwN0Rwd1kwR19XdGs0Ykd2NzBlNUVoaUMyVW5GRHFWYTl5MHlPQ0dibURnUkc5al8xczVnMmluV1ptWUhDVkQtNm9VYl9RWU1VWnVtQll3a0ZMQjFERHQ0T3F4ek80MjE4bWZWcHE0MF9Eb1ZZSzVuZk9EVHNSUQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-266da343fa9ce797",
-      "time": "2026-11-27T20:15:18+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "From Jobs to Jensen: tech’s metamorphosis",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tLWFhNlBoNlVzeWRsS2w5OTFaOER2cnJRSXVISlYzRWVhbGJ3aHBiVl8yVXdOOUxPQjVpZjJfb3ZCV0VlU1ZqYl8tN1plNm5jN3E4VDdRTDI2MWx3RjVtXzRWTWFLaEdSM082dU15N1I?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-6f0c2fc6144f56ca",
-      "time": "2026-11-27T20:15:18+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
       "priority": 2
     }
   ]
