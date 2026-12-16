@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-15T15:48:47+00:00",
+  "updated": "2026-12-16T07:33:55+00:00",
   "items": [
+    {
+      "id": "news-b8187c09a79f3cc0",
+      "time": "2026-12-16T07:33:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUdabUtqMkh2d25Gam02X3oyX2pjaDhBdlNjYkhzM0JuenN6MHRRdXpwdkxUZ2E5alJkbkRzV2lxODNWYkcwOTgwN3lZNnhRRW1zUUFnYXgzaGdfY1k5ekxQaTVHNkRaOE9Mb3pIOEd3bmt5M1BvYVNQNU5TVzA4WU1EUlR0VTFyWkNNdm5PalY2cmpJbVhINElFODlEZE5Na3RJX3NDeHd5bnVRUjVqd0drdE5kYllTdGd5WDhBSm5jcmc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-f6d213856943a398",
+      "time": "2026-12-16T07:33:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang Reportedly Testified He Had Sex With More Foreign Women",
+      "body": "The Information. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2ZDcUZydEtGWFNRODAyVzVnTGVOLXFIOWtJa0xLNWcwMFEwSHAzbTBFSjdyZzU0Njg2bF95eEw3ODhGdFNFczJzcTVKLVRjZTU1TEtQZS1IUW10ck5CY2Vvdnp2dElhRTFwRUNYV0t2WFZiLWtVSFd1aFhNcmxhbGhyOXhFZi1UTkZnbjFsdk1OUQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-316967ff65bd6593",
+      "time": "2026-12-16T07:33:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b7c248a0eacfae01",
+      "time": "2026-12-16T07:33:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-48376319116308f9",
+      "time": "2026-12-16T07:33:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-2f713ca548ceb861",
+      "time": "2026-12-16T07:33:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia boss Jensen Huang admits having more affairs - as shares fall further",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3FhUnhvV1FQdUlORnRFSjRUeS1pZUxYV3A3eFVoLXU0bnpvOHZsenRrb1g0OUQ4T1hkZ3BycWdqcHJyd09wdlUyTU9rU0ZZd21KVGRVSGgxdjBHMkpGS0lMMjJmX3JHTnVldlQ3bHFJRzlWLW4tRjJ3ZTBVYndNMFl4MVJRQ0l6dmxCUUFRSk1JdHpTZGFSV1RDNjBoUW9QLTBVLXJRX29sdXo5aUJN?oc=5",
+      "priority": 2
+    },
     {
       "id": "market-20261215154847-6",
       "time": "2026-12-15T15:48:47+00:00",
@@ -2133,72 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b78b01b8343789fb",
-      "time": "2026-11-29T22:57:32+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhqaUJnZndNRG1SaUFjdVRhTEgyU2ZZampZZEU2Smc1RkIxMnVwQk4xRGJsMEhZck54VWtjOXR1VEdwZGp1MlpJbHlnTi1PUTh3NmVHZkFxeG0yaEhfaWtNX0xrdF9KZlpqS00xMXJYVUUyU0lyREpRcGo4ZGhCTi1COXhTZVVFWURTaUtTSEFKZmlfYUc4Q2Q4UDNadzV0bU84TWktc1h5NG1TZkoyRkpTT2xnd3VNQ0Q4anJR?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b45aa917455ac97f",
-      "time": "2026-11-29T22:57:32+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s governance back in spotlight as Jensen Huang heads to Washington",
-      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJmQXRVTGJBVDg0ZTA2S3hOcFBtNG5kZ0VNWFFBQ3Z3Ti13Wi0yME1TNDlpVE45N09aT3liTmRwck03TlVYUld2UGtPWGQwRk90WTF3QlVid094R0IyLTRoSzRGVldaNldlemRQMlRhQ2laWDZJV1h1dlpFMEJKaFpmem8?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-9f27da9f038ecd19",
-      "time": "2026-11-29T22:57:32+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdnhTd19fendIdGE1RjNTeVpWaVFZUUJPWHYtbnB6WFg2TV9DQTcweTd1a2ZhSWhvb2R2blp3R1NhWWViWS04ZFVvVDJyeEpZdk51anBqT2U4VDd2aXA0S0N5TThEOFVMZlN0MFlEWWlpa0ZhbjA0bU4xVl9aeHY4cGE1TWx6Nms0UVE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-79a49cbb624a2457",
-      "time": "2026-11-29T16:49:30+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
-      "body": "The Information. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Information",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjZ2M2twbzVkVmtvRUpOUU9TTjNib1ljMnRrMVpaRUpmRURMU0hYRGRIWEkzZE01MG9qd2JfbUpReFlNNXJ1b3IzZkVLRUZleWtfdnlNMmVpV3R3dC1lY2RkOG5IeTNaT0VIMm1LUmtsRllISk0tVURleGNiRmtrUmcybll1VTZCSkU3YUNkcnhOQnFCOHA4amxmVTVfRzhDanF1QzdXV1JtTHl2N0E?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-eb9581bfe17c550b",
-      "time": "2026-11-29T16:49:30+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "The Jensen Huang saga shows how Trump’s crony capitalism endangers America | Robert Reich",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORl9mX3h2VFZZa1ZOM3Jldzg0WlpYUHFVSGtTNjctRXV4RjZFNWozamZNZUR4YmJsaC1rVHBIRTNRT0ZsWlJuLWJ1Q3VIdHd2VkNCYlZzaHlhRzV5TmJFRFh5SUxWUlZtMzg2WGMxcnpYQXdNdTZoWS1Rd1M4OFRUeGpDemdvSnpOdzVWQ0FDVWowMms?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-88e406c86b496fbf",
-      "time": "2026-11-29T16:49:30+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGVmbGR1QkV3TDFqN3g2Ylp0REFkWWRldXFwZkszRkVIb2Zqb0duaXk0VWJEa0xXbHZUbV9nNUxIdWFLTldWNjZFWUxfWm8zWUMtTmRBRDJtWllCRzFBZExWUlkzeS1pTmxFc3lZdlFPdnpBSDBNZTBJdEJOcW9Kc0c5Ti1XNl95eGQ4SkJZSmFLeTBBSkNQUA?oc=5",
       "priority": 2
     }
   ]
