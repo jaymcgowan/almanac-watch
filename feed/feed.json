@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-17T00:30:26+00:00",
+  "updated": "2026-12-17T06:31:45+00:00",
   "items": [
+    {
+      "id": "news-ef97b06c7eeba8cb",
+      "time": "2026-12-17T06:31:44+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95di11UFdkMzF3YTNDNktWRlhkUlZ0OVhNNGkybzMtVFVHbEg0dkpqTERVTVFOanpUd2QxTncyR0k5OHRWeVVSZ081R2VKQUZVUmVJN3QxSk00d28?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-107cb71bf17990eb",
+      "time": "2026-12-17T06:31:44+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia is better off keeping Jensen Huang as CEO, Dan Ives says",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlJ4cEdTME52LVJLWkp3RnBraGxGYVdFVG1kSWNCU015OHc4cTIxaHFRYk5EQU1WUmNLbk9JUGJ1cEI1dUNTTkVod1lYY3ZDc2ZCWjFZNnpRZFNGS1puU3RHQmItNXA0OTFNc1VjZWE4SVBJeUxhM29zdHphSjFXZk8yMkdGcmpnTmlWUUNZTW0xRW1HbzVxc1owMXY2djdZc0s5R1VMOXA?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-d1d2f9593f1c2f11",
+      "time": "2026-12-17T06:31:44+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpXbXpybzdKb0N6RU95N0tQcnhXUHNDc3JKU196TjZmWTdTZm1GMlJLM3JLa3hfOVJUcnNEMmFBNVZuNHBTamJnWmFZRjRXNWl2NzRzNEx6ME9HMlVVallRRkdTYm9KZHViVDJtaFhIQ0E2Wkx2Zzd1cnNQOHlxNnBPcFNIRVNOTS1sWVd3?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-27de7ae9d1e02cb6",
+      "time": "2026-12-17T06:31:44+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTElmd19RRWx6eHZTYV9BdzczT2hweEtUS0tEYUdjOE9IRXBGeHFoOGlRMWpJVGFqUXRKTThqbEFwQU0yTDVGWXkycDZYam02VkprcjlVTlhZemw3aUJxelVVd09FdzVBd051cGM2TnkxSHNxTm5sZ3IxT1lwUjljdGtOT3RKZGRXYlhRQmRBOWFWOTY0Q1RyTHE3ZXpBbXZfdVN1aTlReGRBYVpPYjhzWlVDZlo4WW8?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b069117b1c230111",
+      "time": "2026-12-17T06:31:44+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic’s Rally and OpenAI’s IPO Timing",
+      "body": "The Information. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcU1ZQ1Z6Vi04cGhCQ0JFa2tBdnNMVnhxdnZrYi1nSGg1a2diMEg5dk9HSURzcS1zUTM4dnpZQkNVcE9Xd0IyYWk5bGU3RExaTVVkaEM2NFVxNGJsNHdXUExYWHpqd21kYWpmUjJCRjhGSGVnQXdEd2wyanNWM194U3N1UVJfQkdlbEFrRWpwSWR5YndSd2c?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-accc7c0829f54127",
       "time": "2026-12-17T00:30:25+00:00",
@@ -2145,61 +2200,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
       "priority": 3
-    },
-    {
-      "id": "news-8d85a9c66ea2ad05",
-      "time": "2026-12-01T06:02:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2FYMS1ZaVlMT19lYWdnQ3dzNkVvSnVPb1d0dE1EWmRwVUJrR0JKd2pZRmItMl9qQXpIcUhZMGdfN3I1bUlfY3ZzNnhORFUxQTBXSDJJYVpiZnJiWFMwZ1dVckxWSjg5SkVub3d6aUxMRktRR1A2TmRpRFBaVXE1am11aDdweVZVSVR1NXhzSnVOcndfVkhObm5B?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-d8cc68ec0ebd5869",
-      "time": "2026-12-01T06:02:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang to Avoid Intelligence Committee Scrutiny in Hearing",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-dbfb73ef56abb057",
-      "time": "2026-12-01T06:02:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNHhXZXU0SUE1cWgxNVdSRlA0MW1wa2F6SVBtN0I2QVVxallBeG1WaTNYR2RYcWpKWElqUExMREdxWGVLUnZWU25wbWl6LWxhNTIxSS1FZlpsN2pHOUE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-86701ea6f24149e8",
-      "time": "2026-12-01T06:02:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-62a40247622815ee",
-      "time": "2026-12-01T06:02:29+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
-      "priority": 2
     }
   ]
 }
