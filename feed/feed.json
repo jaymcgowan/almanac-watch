@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-17T06:31:45+00:00",
+  "updated": "2026-12-17T13:43:56+00:00",
   "items": [
+    {
+      "id": "news-30bb1044a9ab11eb",
+      "time": "2026-12-17T13:43:56+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVDRZOXF6X25sTFFjLUZjZmMwSEwwWmozX19qNFhYdVpDX1FLbHVIaTlldW40dHlNSUFIYmMxN1FDN2pNSTF5anY1Ri1MMjYxY2hMcWhZYUVoV2h1SW5ySzJHQ2xhRk4xUTQ0aFd0ZTlQeEdFcEJ5VnM2SGpMR2lBVVRrNmlVSmxkSGpPTUJMLXhjem41a3hwemQyYlJ1R2dfVFQ4Mzg5SllGTWlmZ1BweUlYZ2VpVUh4b0tGQ3ZmaE81bnlCNnNUSFNzS2xCMWozM1g0YVR3M3FFZw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-cca6f28a45f70d89",
+      "time": "2026-12-17T13:43:56+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-2e8f48a4fd07e792",
+      "time": "2026-12-17T13:43:56+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2VTRThWemlTNVNSSmFqaldnR2lYSnRxTmNFemZLNm5kUVN5T1VoMXNXMk9faTZGYVBaMy1vcURIZWFIRXF4NHBPTHhCa1VqUEtBcjE0czdDUlFQdmY5bmxmcG1ZOFd2b0daUmlfWFU3YUx6NVlFX0ZrM0FZa0I5eDRCU2lqUzRKaE1UTWZpcWJYZVhDWGFQM1ZnbmRIaDJPcTA2ZmZ2U3hGMHNPa2dZTWVB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-22c8091d983d13ac",
+      "time": "2026-12-17T13:43:56+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-7d1c3cfdf94fc11e",
+      "time": "2026-12-17T13:43:56+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "US Commerce Secretary Howard Lutnick to testify about Nvidia chip exports to China - follow live",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiRHhFM0pRMV9FZG1QR2ZlaE1pRGp6b1h1bXpHWlFEVlNvZ3R5anAzaUcyYkx6MW5McDZlVVl1VHZoZEVpelFTd09vUXE3S0hhSU5MeDhB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612171343",
+      "time": "2026-12-17T13:43:53+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (59%). March 31, 2027: 30% → 22%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-ef97b06c7eeba8cb",
       "time": "2026-12-17T06:31:44+00:00",
@@ -2134,72 +2200,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
       "priority": 2
-    },
-    {
-      "id": "news-f23643e3f5827f8f",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40enU1MGdKTVZPc0ZhNGlfbk5WMlYydWpKci1YRVRQTDhMS1QtbjlqXzQyZ2V2cldlcDJDOUxnTFU4eElDOGVGekJkWEdjSDZqbTk1eDdoeV9oTVE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-cce19e0c2ef4cde5",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPal84dXhDRnJpMndkVldUMzl4ck5RS01tSTJKOVFrVWtWbUhUSG1fVFRDSmVKVDdZYTlqQ0FqNlI3MXNMSEFxblNCX1ZKdmVOQWxBV2RWeG5ZOEhkV3V0dnR2V1VDaDdtLWFNbXFubkhxelRUSUxEY211QWZ5eHRVd0lDdEhwWDdkeDVnTVRNUGV4dGRIZ3NqZUZyY19CNUR6RjVUa0tkcWIzY090R2lxaW5Ia0plcno3RnAwMW1hQ0dJaUU?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-e91d17c17e95ff61",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-41202f3fc7b69819",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "poly-openai-ipo-by-202612020207",
-      "time": "2026-12-02T02:07:55+00:00",
-      "kind": "odds",
-      "badge": "Odds",
-      "title": "Odds moved · OpenAI IPO by...?",
-      "body": "Favourite: June 30, 2027 (41%). March 31, 2027: 24% → 16%",
-      "source": "Polymarket",
-      "url": "https://polymarket.com/event/openai-ipo-by",
-      "priority": 3
-    },
-    {
-      "id": "edgar-0002158002-26-000003",
-      "time": "2026-12-02T02:07:52+00:00",
-      "kind": "filing",
-      "badge": "Filed",
-      "title": "Anthropic filed 4",
-      "body": "New filing. Filed 2026-12-01. Open it to see what changed.",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
-      "priority": 3
     }
   ]
 }
