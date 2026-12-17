@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-17T13:43:56+00:00",
+  "updated": "2026-12-17T18:42:04+00:00",
   "items": [
+    {
+      "id": "market-20261217184203-9",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "market",
+      "badge": "Market",
+      "title": "Nvidia up 9.5% today",
+      "body": "Nvidia at 137.49. Nvidia sets the tone for AI stocks.",
+      "source": "Yahoo Finance",
+      "url": "",
+      "priority": 3
+    },
+    {
+      "id": "news-206ca5f602046827",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSm1HaW5GRVNtS25BckNKdG5zRk1xU1hwMzEtYlRlUjc1Qm9Bb2czTEI3WTFTWV9yY3lxQlNLbTA1UzluUURBa1BWTHJHS0Rzb084VXNUVHVHUWFsNDZjLTFPbG9XaTJQbU5lb081NFZuSmtVLTJON25TNWpwQWZCNl9jMkctSS04VDl2ODdFMjV4TGd5bElvY3pGTnVXUDdHcmNVSVRjSzBBdDRKRHVWdm55dlFLZXNtREZUNWtsU2xsUUQ1aHc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-152a66cabc1410f6",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-db0df3e32beb82c5",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Alice Huang to be indicted soon, says US commerce secretary Lutnick",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZHpIMnhkZDV2eThBaFRjWEtpYndPRVJ0RHBTMzdDcV9YTUJPWXFqSDRaNTAxRTR5MUhtcEo3ZktCSVpyOFl0ZGVleWxuUDBJWVJ2bTRXVlloRkt4QUZvSXZSckg2MEw4RnhKc2lLZk1fUWFHZnhhWnVBZFdveDhVVzNBanFjY1NzblIxQ09USml0MTdLcGRFYw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-09286463cc31616b",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Commerce Sec. Lutnick on Nvidia's Jensen Huang: We should investigate him",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUpOajA0dXZSZTRZc0o4dDEwblJtTlVCTHhYUGZZaVNQYnVwRW5TVkIyTHNUaHBoczEzODFPUlBXZVpIN0J3V2FxMDgtczhFaTRHNlZGT3Fvd3NqM3R5OUxTNDdvYzA3alRPREFELUhLSExKNXlKelM2TS1fRHpPSlluVjVuUWp6ZndGSElsczlnSGpDZUJWQUVUeUFFV05xS1h5Q2RSLXN0WExYLVR4TGVhNA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-bb1a79901b4d7f0f",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaER1bE1BbFhBRVNqWHA4RURBYzBlMHdra1hWNm9yVWw5V21fR2VRNFVtYzhZLWZGckZ3QjVBc3NULUhOSk1CdUlkY2FiN0dlazk3MTVRRWhPZVhhTzhlRFpQNFU2ZXNTX2NLbDZSOWEzNGtSYXRpZU1SMG9ncmRUX0lTSGFrYVhsSnd6M0ZQd2lyU2hCeFY3ZlotenFTbk5ZZGl3VnVpRTBFWmR5bjBmQ2ppTUxNdGhZRzJfM1dxalNPaXc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-5889c83096902257",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVA5aHltMVEzMV96M19oY2RDUm9fU0RtcDZrODRzRGJUWEU5SUhKNnc4aVJIOU1ZNE9xYTNCTlpKbHlYd3o1NTQ1bGVpY0dWRGFqY2xQVXYyYmxDdDVDQWJXWU1tSDNLZHl0NEJxQnlyWmhKVDgwR0hGMWdTU1cxdGtUa9IBiAFBVV95cUxPU0NRZnZ6NDhiR1BmS1FpV1E2WmJxbEtXUUxwQS1YcXRMdkQ4MEo3TVVXU0ZhOHotNF82NFVzWVk4WExkSlQ3VmpERG43a3ozT0xZWVduNnQ5a2Juc1N4QjNlRWd1bUlqVFV5V0lZN2lsLWpTMW5jejVxWVRhZU5GOUdCYWVfVUFP?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-116b1cf7c9d6759c",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b84a5e6fdd8d5f45",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVTT1BBeWdaMVF5NW5fM041dE0tSGVCSC1pRVN1eUtuZTNUX25nQ1R1d0ZiMmE3NTBzeThHLUJQNEtRV18zM0VXQ0hjaUstaklOYXlSdzNKVmM4eXY1azNjTldfeGNlVjkwbFNuREhuWnN3a1lfdG90NnloRWVsTXlxNjc1cFNrSllXajhxMzJocnk4b1JSX3ZkUTU4bHJTU3J6RzVQYnHSAa4BQVVfeXFMTW15blRCQ1lYWVJSalRDaEF2TzMxaER0ZTJ1T0RranpBVDZ5YkczTEl1MkZSMHF2RlZZR2pzLXZOOVF6bndCVEt0OWFRcl9rQnp0aGV1NmM5dndqUGNidlVfcWFFRnFxMmdYNk45dThsZGNSNU56dDlmTXNvRVRPMkx1RC1qZjZ2QkJPVDFtcjhWdVdfd2FmWWJadzdkSWNkNU91d2ttNDEwQzY1OHp3?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-7baa548856ed2e38",
+      "time": "2026-12-17T18:42:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-30bb1044a9ab11eb",
       "time": "2026-12-17T13:43:56+00:00",
@@ -2089,116 +2199,6 @@
       "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU2Y1SG9sQk9HMkMxOXhqNlFoeXVwRDNYMWlvUGlReGI3ZENueGlYUkM3U2tKeUw1Zlc1WVVtX3o1V2xxOXMxWlZZckJ0OWdIMHpMQjZDQ2JPMGRLMVlqSVVxbUwwNU5obFdldEloUWU5LU1iUzNvem9jRkxNelNQVVp2TWJYTWlxdC1zZ0xxRnBldTRWekkzZ01sdms3bU9kZkYtckRORXZhdmJiVzVXN3dNQldjWm9SQ2VFLXdxc2l6cTg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b72be9199effa882",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang latest: Nvidia boss accused of being 'evasive' during 12-hour hearing",
-      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
-      "source": "Sky News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUkNTeG5Xa3JjekhHWjE2ejFUN0tWcmJKYnBWaXM5VVBTdWFUS1MzTDlFazVJdDVRblo3MkVsTWRsSGZZWVdMdlFEZTNqTEtpLXRBak1SSXZ1UUM1Rjh0b0NUS0w4X0dZRlVhLWpCNjBnTGlBZkhtWWJCeWJsNWctc3pWZk5zRkFPeE90RVVKZEhXR1lGN3JGYlM4NmlKXzNFa2Z5dU1BR0N6NmQxWW9oclJUVmU2bGFaTGVOOUNReHlsV2ZHRjZDUjRR?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-22c6fa2c414b2af1",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0hKMU5hZ3ZSYTM5d25VaWxLelUyLWFTXzJCcllKVkFzSTU5b1lEblRobGNXWnZzaVE0V3AzTVYtWG9uc2xpT2ZQNTlRU00zQnRtSG1KdUpyUUpEdDJBQVRMVndfVDRja1pUQkJsczkxNWJndDJDclhJcWpOem9JeXNHZ09MUUZm0gGOAUFVX3lxTE9SU1dZejNDOUxuamdKTmNyZWFIMk11QzMyOGtmUU1jV3FaV25sa3UxV1c5c1dVM1kzZ2JfNGtoOGluRnFJVXJJMlBWclBHZzNXcU0zcWF0dkxjaHo3NGJMbnZSdS16RE9YeS1BZ2ZvRVJjZXFESTU3YTZ0cllMZlk2ODB6U2dsczRZTVV0bmc?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-76c1cddb5413138e",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOElDbXlWQW5HYWxLQlhYXy1XZENLU2pBb20zODhyb2hUSHAtcFF4SUY4Y0JlYnduMmR3RXBzTTRNVkhXZ2NVZWttSTJYdnVsWVlOR2tka3phaC1NV0p1a2dZX0duUE5mYnU2VXVWekxoTXRzRmRxb19pRnkzN0hwQ3V0MGU1MG5VZDFaSWFvbWhiNHQ2Z3l3VHhWVC1pRmlXeEFhdzZwcWV4WUx0aU91TlQ2MENFU3Q2VUluLVZUdkotVFR4UHUtMmpqOTY3cHc?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-70c194b6bc9b7a20",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdHZ5MG1fWGszcmtBWUNxNEFCRVJlaGZHWlF5SDduOEFfQktxRGlGTHd4LUtUT2NnRkh0b09tN2xPMURfQUUtd2RRV3laN3pqREpuZkZOaElOV256aFE1RWR2ZkZ6ZEpLT1JKZkNuR21DcXdTS2NleHlRMDdEQThpWXZvZUkxc0M2bGVfVVExOTFPTWRRTGliVjdnVV9OSXlwbFpvTGlxTjZCXzc4UVlVSkt2cFAwTGpwRHVqUlgyOWN6cVliVDRuS0ZIWlBaZ0t2M0RtaFprRElYcDlwUFA2NzdoV3NYcWdXemlXZ0U5ei1FZGphLU5Wd1UxcUdfcG5xLUlNVnlzVzFabVRVX3RFcF82X2lpcDZ2X0txRW9QVGMtQkpm?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b2017e0fd94e0a56",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYms5eFRIY05JNTJId1hhdWszRnBKcm9GdExpazZhWFgyMXh3VlZUeHhXM25LbFExYzExWEJHNDIxOWU2aDRPSzU2d2ZZLXN6TXliaTZjRXB1MXNDakZ1UUJXZUFpbnBZY0tHOGZ2dWV5NThaVU4tRy1UU3dWejBEdWdidERhYlNiUDdKYnJseUpMNGxEbmw1VVpUR3BaOUhiQU5IM0Z4U0V6QzJ3RUJqRmhXYkpwUUZUTFV2emlSTFZQUVBYVVNQTHZyU0F2YThvMThiZ3pJTmpVUQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-b22c7320592ea37f",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
-      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f3a05b23dae7c5cd",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMDFkVGdXeWs2bkNPeHZ1N002ZU9SVW9IeG5tQV9wa0ZZVjJwNV9DUWdMaWdPX1hGWVhzX29EWnM5VzZWSzRXN2R4LTV0VFhtbXlTOFZuQjAyVlNOR25DQkdCejdkQWdsLTlPdmh6MmQ1WTdXWVhWU3FzRTZpbTg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-25b7df93dc063702",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia VP Who Is Said to Have Had Affair With Huang Is on Leave",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0NoLXRVTnd3azBUaEFYN0lrSFJXd2xFMER5RlE0TGQ0ODdsZWtZQ0Nrb3U0Q0E2RDY2Z2hRSVUyV0ZVZnBMTDZBem96U3JoOHlnSDlvRkZCQnBLNThjOXJiMUZIVnlpTDRxbF93YzFKbnZHMWEyeVZqaVpEeVZOVzZrWGNndXRZVXh2N2NfbDdLNmJEMlBObzBDcWtQMWlNbnBmV0FhODl2UktoRURvem9WU0E?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-c4daa6257e803e03",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-0556ccca084d9685",
-      "time": "2026-12-02T02:07:57+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
       "priority": 2
     }
   ]
