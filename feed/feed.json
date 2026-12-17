@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-16T07:33:55+00:00",
+  "updated": "2026-12-17T00:30:26+00:00",
   "items": [
+    {
+      "id": "news-accc7c0829f54127",
+      "time": "2026-12-17T00:30:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHVHNSRXBXZlduNWFqd1FwWU9zOWVtOHN4ZXh3UDRFblFqZV9ydllUblFKLWIyeEFFTGFkd3VZc0dxTVRZZUJMRDRvVno5em4ybmxtUG1IQUxsYXlJdXRoYzZLX1M1RTJFekFZT1JWbkVFVm9JSjZBeVNn?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-c5bbe7103d4ddf79",
+      "time": "2026-12-17T00:30:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUVpNHIzclpGVXlOMEVUbUZHVmpkYUVZYl9hNVJtR1plUGdGQ0ZnVUpXMkVITGFMcU1DRlkyVzRlam9OVGl3cXdSNENWb0dqWlU5YmpIN093NlVJU3hqanJ1bzJUbUs5MzFLQTJSTWJSY0RDV2VfbGk3UndxTUVfcmh30gGHAUFVX3lxTE1zOTNHX3ZFMWhXTUlEX0xzajhWRDRvd1lIc0M5MXZNT1ZublB1UE1sTTZ3VzRmakhMR214OUJacWppUlJXREVSRzM1TzdnMGc4M1V1VXpRWGNlNzktNEkyVVpjQzgtWnlSSDJKRTN4QmZ6UGJpenV2X0gyTnU4Ym43V2duZ2dSTQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-5f4c5d9f35a00da7",
+      "time": "2026-12-17T00:30:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Faces Even More Scrutiny Over Jensen Huang",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3kxMENGWDM1OU9YN0dndzdzNWJleDhXeHdpOVNtUDJFMlRqS3ZyNk44T1JZZ1VEZVEwMnhDU2I1NmxjTy04YjNsRjVNV3VzWG90aTVmaTBqUUxkRFhXdy01X29vdjNrRkJxM3JMd0NjVVZ2a2JRUnRNOUFzRzE3SGVkR1FnS0pJNUF4N01kY2wwakktNGtxa3V0YTA4X21rejRybGdB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-94e0d411fbc9645b",
+      "time": "2026-12-17T00:30:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uZldKTEhXZjA4a1JZajFMakVYZ0Y3aUZ6ZUU5dEtBZ0dOc0kwUmZGWmYyYjh1eTVxN2Z4Y2Z6ZHRqOW45RjNqaGh1S3Y3cmx1NUZIRlgzb0hLTXhJSXc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-413ec9ab669938fa",
+      "time": "2026-12-17T00:30:25+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612170030",
+      "time": "2026-12-17T00:30:22+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (60%). March 31, 2027: 15% → 30%; June 30, 2027: 46% → 60%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-b8187c09a79f3cc0",
       "time": "2026-12-16T07:33:54+00:00",
@@ -2133,72 +2199,6 @@
       "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-12a927af2aa9c64f",
-      "time": "2026-11-30T15:26:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
-      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVU40bi1yQXpURE5rSHUtc3NCQnc5QVhMN3NnTjlBcjE1RlhQSi1lQTlVeDhObTNReXhWZzAtVlpWRjc0bk9hQi1ZNnN4a09yZXFuZk94RXQyQ0hIR1J1N1VGcXBPaEphWHcwTFhwWXBaeE1qX0hOcDNRUl9MLWtSb2pqMA?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-9f527ac168193c3e",
-      "time": "2026-11-30T15:26:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbHVYREs3R0dFNTNvRHlDZUhQbzg4SnhVY19kQV91QS1PNVZNNS1mLWZ1cnlJSmx1eEl2eWE4QkozRHJIQUxhZDZjRmlmOFQxaU54akx1cDNnQUVobXg1UEtrRkZrZ1lYa1JjVVV3cVpoTEllVWFRWVI2eUhuMW1LRmlDbWg4alNvSTE5SDNHNHp3VjBoRGhqVUszY3E3SDhWVmZLRGxPaVNFRFNkT3JVT1RwQUI?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-fa23f2f488863277",
-      "time": "2026-11-30T15:26:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-46c3c8f64a1fe9c8",
-      "time": "2026-11-30T15:26:36+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0JPelAtYWxEeUZGd3RaTm44eEVfNERmWldPdmM5d1h0MmRsSEFJT1FRc3Mta3hmeTBfb2dUYWNBUjNDYzBCSkhkVjEweGV6UVRqSm9ld3BmMU55aFZrR0RuRFhzcHYzZ21NM2pTdlVhMXlSbE9ld2FJX0liTWQwSw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4616b9b9513e8922",
-      "time": "2026-11-29T22:57:32+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHAzRTZWNDduNTh0MHlaRU5RMXREdkFmdEdEc2lDczhnaGtQOGNXN2w0U1M2ck1MSm1iODhWTE5keC13M0FDNWZxY29LbnZrZDRXbUlOZEhaM0tMTHR3UmxtTG1SU29xUHZ0ZnBLUmx5amZEUnVSb0J0QW9LV2JLWnc0Y0dGZHFoaDVNc3ZYckNaNms?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-342100082292d509",
-      "time": "2026-11-29T22:57:32+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA?oc=5",
       "priority": 2
     }
   ]
