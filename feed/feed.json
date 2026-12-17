@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-17T18:42:04+00:00",
+  "updated": "2026-12-17T22:33:08+00:00",
   "items": [
+    {
+      "id": "ant-+50",
+      "time": "2026-12-17T22:33:08+00:00",
+      "kind": "listing",
+      "badge": "Market",
+      "title": "ANT 66% above its offer price",
+      "body": "$137.50 against the $83.00 offer.",
+      "source": "Yahoo Finance",
+      "url": "",
+      "priority": 4
+    },
+    {
+      "id": "news-abd862efcc81e84c",
+      "time": "2026-12-17T22:33:07+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-6bd011d8526d45e3",
+      "time": "2026-12-17T22:33:07+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjd5dDEzaWpSbGYtNXNGQ1l2Z3poTjJFUE1qMGdOYmFrZGxxbWVENWhuaWdEZ09zb2FYNUlURWVsclMzR01QY1hvS3FVOWx4STRwTGFyc3JKaDZMRjRvVmhQbnR5NkZSQ0lZQ3BqRmhMTmVhQW1vZlo5RzRaM2VSQlU5Mm9aaVJ4emE2d09tWUhseXR2SmFwb1ZPUGxoRVlVeFRzWGFSYUNKaFVEOUFmaUxB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-3774c42defe093bf",
+      "time": "2026-12-17T22:33:07+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "market-20261217184203-9",
       "time": "2026-12-17T18:42:03+00:00",
@@ -2156,50 +2200,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-b84449ec106b4e31",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s Jensen Huang faces a widening inquiry as livid lawmakers demand answers",
-      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-e41de9c911a89591",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s Huang Feted at GTC While Top Company Lawyer Gets Probed",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSElzbW5OR2N5TTROT2VoVHIzSmx0U05XekZVUDAtV0JYc1dOQUpiOFJHYzdBQVQzVXdzYlc2WXpJaWYzanFiYWNpVDNjcVgwblhJRUE0NHFCM0YwemNVdkMxNlZ2MGRyZkVtLVhaU1NKZ1NUSU12TjNoQTNKTlJUWjZSYXdYT24zMEUzaU9xMUVfVVFrak1kRDgxODVEdi1YTFllZkg4LVNpTEYyVnVpRA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7d8530adffa37083",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "What Nvidia CEO Jensen Huang told House lawmakers behind closed doors",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3JLcUZ1YzV3eVU4ZWlzNThJaV8xeEhvd08tTTBlSDhNWnU0ckZBYTlhSUZpQ1dwd01lb2tmX3lISXF5ZEhQSjhkUXc4VlQyT2lEYU5SOGdnN25vMW5wWDFHTlRSWEEtaHFoZldfdW1XbVJUWUQtaFEzZ3E1QjhCS0FjLU5qbGYtUWxhbEpZQzh3VE9zNXFxc3V3RTIwQU9BSVE?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-2d0e12932ad8dee6",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU2Y1SG9sQk9HMkMxOXhqNlFoeXVwRDNYMWlvUGlReGI3ZENueGlYUkM3U2tKeUw1Zlc1WVVtX3o1V2xxOXMxWlZZckJ0OWdIMHpMQjZDQ2JPMGRLMVlqSVVxbUwwNU5obFdldEloUWU5LU1iUzNvem9jRkxNelNQVVp2TWJYTWlxdC1zZ0xxRnBldTRWekkzZ01sdms3bU9kZkYtckRORXZhdmJiVzVXN3dNQldjWm9SQ2VFLXdxc2l6cTg?oc=5",
-      "priority": 2
     }
   ]
 }
