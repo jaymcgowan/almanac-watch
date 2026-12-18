@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-17T22:33:08+00:00",
+  "updated": "2026-12-18T01:45:00+00:00",
   "items": [
+    {
+      "id": "news-cca0c802e5d7f826",
+      "time": "2026-12-18T01:44:59+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-4c79279e456e250e",
+      "time": "2026-12-18T01:44:59+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-66c03dfd29549bcf",
+      "time": "2026-12-18T01:44:59+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+      "priority": 2
+    },
     {
       "id": "ant-+50",
       "time": "2026-12-17T22:33:08+00:00",
@@ -2166,39 +2199,6 @@
       "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
       "source": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFk0ZE9OdGtmcVFHcjY0Tlc0YzV6cTFMZlcxa283RlEyWWlEQ0NqWEtHbGNzTkRWTXp1dHl6WjlLZTZBalJyUEtXYzcyYUt4cmZXNzZRbTJuYTllNTBmeHh6bVRWX0Z0bjNxX1RHbDFOemtPbWZadm5EdVFHY19vdFpuRVdaRDZLWEFIV1R3QWRBc2pG?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-56cefc946e2c9914",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "What’s Behind the Wait for Jensen Huang’s Testimony Transcript",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQk9MV01LQXFjbC1TRmlKSkRwelZyY0V3NUNEY3c2OGl2WkpIaWhsYWRBbTFET0d1ZmJGY3ZFOWlIY1BMYnZ0UEU4dVFFTEU3MGlCWHkxNTBZV1hUTGI5dUZtTW80WlNES3IxWkx6S3lfYmU4X0p1V2lKQ25TaHUxblB0S3JMbXpDSW04bWpCS281VzRHa2hGekMxMExRWEV5ZFVQUVE2N0NadW5hQnhGV0Facw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7e2924f493a124fa",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUwwenprelB3QTNBcFo0aFJ2NnZNaTVIWHRyZEVKVmJaRWR0Y1gycXpremRuck1nVzItcDNVSkJ1a0cwU3lwS1UyVjBQRmx3MmYwdG01OTRjaUdPTWREbEYwQ3ZvQVRhOHRmMHliamFmODNSZ1NZNFhNOFIwNzZwYV9SeGtIYjFEMnVzWnVFcmZOdFJCOUlLbkVTWjZaUXAyY1ZmcUFoZ000SmNiTkRoalEzWVRJMUxvNm1QaXZ2U2E0TmVwRFJDXw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-268ca1d9765765ea",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
       "priority": 4
     }
   ]
