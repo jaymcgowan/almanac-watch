@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T14:13:56+00:00",
+  "updated": "2026-12-18T19:01:54+00:00",
   "items": [
+    {
+      "id": "news-4c78bc2edb82c109",
+      "time": "2026-12-18T19:01:53+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "What John le Carré Can Teach Us About the Jensen Huang Affair",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1lXREF6M3NLd0tkZDhWT2JHbzFqbS1Od0QtV1FmVlNwemUyLTFhak1YRXhRVjBfeUtjMUFnVHpRMFRrb2diaEpjbGdSNkhzal9POHY0S0dtY1ZodDVGWUtCLUpqV1FNUXZjUEM4OWptNFRhYUJpWUVLQndMTTVlZzRrV3lud2trNnN1UTFxajMyX1pmTzhZdXZCZ0NaYWE5MGtNV3MxMVItcVFQcEp1TjViUEw5d1FBaEE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-69d6fab33ed8d08a",
+      "time": "2026-12-18T19:01:53+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nasdaq Inclusion Won’t Spark an Anthropic Rally. Here’s Why.",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ld3FaVEtmbjk5OVo1UkdEMUxzQ3JiaGJWZnJ3STh2X2ZhVmdhVkxpR2lZUk9MNHd2THE2ZG5ydnhLSHdxUU9LeDBDWUlhQWx6SXFBLVljV3lSQlVWSVFsSEM1R0l3RE43SVpqb1U2LWFkYi1fcGI4?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-d4fabafeecb2a8b7",
       "time": "2026-12-18T14:13:55+00:00",
@@ -2177,28 +2199,6 @@
       "body": "BBC. Single report until confirmed by a filing or a second outlet.",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VT0gxX0dvYkVtbmo0R2JaNjZQd05XNTFyV2NlRTc2TzJfRC1fdnpyZmVlMHNZYTRhUHVOUjFiNzFxaVIwTy02cjVxWGRSMjl6MlNGWWdBOTE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7243800e8d5f0bf3",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-80e9c7c750b8556d",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
       "priority": 2
     }
   ]
