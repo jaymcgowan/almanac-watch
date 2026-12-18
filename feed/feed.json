@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-18T19:01:54+00:00",
+  "updated": "2026-12-18T22:43:05+00:00",
   "items": [
+    {
+      "id": "news-fecafc4caf247c7a",
+      "time": "2026-12-18T22:43:04+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
+      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5",
+      "priority": 4
+    },
+    {
+      "id": "news-8436deff0d2ccecb",
+      "time": "2026-12-18T22:43:04+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-4c78bc2edb82c109",
       "time": "2026-12-18T19:01:53+00:00",
@@ -2177,28 +2199,6 @@
       "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYW9ZaVd0UHFXVWdOc0c0TmhHdGk5dFJwdkJkZHpDX0ZNNVk1a2JTbFVUVjZ5cWNaZUFuTzU2UWd6MUxMRmVDVmg0QVFiak1tbWxzQ0YzQVIzSFM3VjJEeVJtSlp0MWFkckl1Y0llMUdtSE94V1d2NmllWnZNM0NDUjVZeGt2QWl0STh2NmxWNFZJUQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-576257a0c0bc87fc",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia CEO's contentious Senate hearing in three minutes – video",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3d0UnJhTEc2emNKLW9fWjViMm5ETlFwa0FBZzVKSDJnZWo5UUNnQ3Z2czN2R2lWQ3VmMkZPY2ozVXpnd1dZSFdOckpkazBXRVltanYxdjhBck5PTmpiMmtzRFFDdXFSYUstZHhQM3hGTTZ0OEszaVRNMnJfMlYwbzA3bmFqdGEyTHRBME5tVTU0WFVwVTdzT3BSSWRUTTZqR2xseHRzdVBUalBPVUEzNVF5VnY?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-ff2ee7242bc59425",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch: What we learned from Jensen Huang's tense Senate hearing",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VT0gxX0dvYkVtbmo0R2JaNjZQd05XNTFyV2NlRTc2TzJfRC1fdnpyZmVlMHNZYTRhUHVOUjFiNzFxaVIwTy02cjVxWGRSMjl6MlNGWWdBOTE?oc=5",
       "priority": 2
     }
   ]
