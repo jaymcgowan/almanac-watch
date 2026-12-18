@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-18T01:45:00+00:00",
+  "updated": "2026-12-18T14:13:56+00:00",
   "items": [
+    {
+      "id": "news-d4fabafeecb2a8b7",
+      "time": "2026-12-18T14:13:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Neocloud Stocks Struggle With AI Doubts But Analysts Don’t Care",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTdpVE02Z0huNE5EaGxHd0hzZl8ybUN0UUFuWlRPUndtMEt1OGhOYWpPM1dBZEpHVFFnc3FBMzIxc2hDamxYM21FVU51ZlhUaEM2d2JGc0k0Z1ZYVUN3RE5PTHN5YnBNc1pTNS1neDZLR1ZLSFBXQnA4YXE0Mm9MS3lPTTczR2xhdmg1NUZ5bXF1WE15bkh0SlFJNmRGRDJjOUJYVHd5b1VvWlhjQzV6TXVNRUw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-05140a7f9eb8fec6",
+      "time": "2026-12-18T14:13:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1FIeHk2UlRuaUh1QjR5SXFxQnlaNGJGT3lYdDlmVW5wMFVDYmM1YXF5QmlxdWp3bG1qbUVBY000RURCVkI0TDdXems3Q1BPUWZIVHdhNUNFTUVVX0tDeVZNbFYxWFJfYnRlM1pxQUt2dTFKUl9aZmN2M2tmTy1lc0xHdUt2NEtUMW5Ya29JZWI3OEZlajJDSGtwV0U0MUU?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-073a44970e8bae6d",
+      "time": "2026-12-18T14:13:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Howard Lutnick Takes Jensen Huang’s Hot Seat",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGI2a3NMUDUyWXhRbVozMHdRaExzVzNKbzFkLW5VcEJ2bU5pNVVCTDZ3RnpHUkxIZDlPYUlUcWZlcTJHTUZZYW5LY2tNVlo5eWRsSVdaemY1QkE0Mm1rd1RDV0RiM2pJVEdEVldlOHZWeWhQc3hWQ2otc3hLVXdJYkwyRnE2bzBQMFhnRGRIdWFuT0pVcFEydmIzOA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-c2bb7938f814bb29",
+      "time": "2026-12-18T14:13:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-c651a6e5496bba7a",
+      "time": "2026-12-18T14:13:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-ef2ed81367df6eba",
+      "time": "2026-12-18T14:13:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "FT People of the Year: Dario and Daniela Amodei",
+      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDB5d3VjV0FKbkN1WlVvUEdzRGF4bWhEa3JMWmVpVW9jN0ZrTVJPSDhsM1ZMenRSR1ZmTDRSeHc4WThHbnJwOFZBZnRWeE03bGNOTFk5LW81c3hvUzBnSFVOakxlSmFCM0hpc29lUkZZQnkxYWJDMTRVa3ZPZVJIUnNvTEY?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-cca0c802e5d7f826",
       "time": "2026-12-18T01:44:59+00:00",
@@ -2134,72 +2200,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
       "priority": 2
-    },
-    {
-      "id": "news-86e3bd132337b6a9",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Anthropic IPO Delivers $1 Billion Income Tax Boost to California",
-      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWE5d19CMkxrMWczU1NsWUVPM2FCcGZsX2lCLVdpZXlreF9TSkhpYTdUb0NqYUU4TnhGZmRZQm5HSk1zSEU3d3M1TlhFRlk2QmFEVjFvaVhjRzZQXzlzS2lLX1R6cTViSFA0MnBkMi1ZUVpsekNVdmE4NmZxVVpRMUM0M0YzRlRsY1lTUHBZaFd3RnlUMFlKemVkUnBLMmpWS1Q1cC1qMHV5dE9BTURSMW9aTVE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-9d6563e6c3419465",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGNJTjJZbHNFTm42MkxaYWlPcmxoRVYtVlJzcm9QZzhpMkw3b21MdXJ0a0hYdHNwdXIxSC10RVRZbTYxSmlyUWNBLVdQa1dKQm9qdmwxOFNTRmk4a2xVTmVXWWNZbUUyMlN0aWtuQlUzZVlKMnNoS0czczFZMVpkcmRuTS1MMnJUWHVzNmc5WjlGNWdXT3ZwWG5BNUNLb2FoNzRRckdRZjFqZXRyUWhFdjljYzhlSUt6Smx0dnFSVlJrLU0?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-cb8cc03eeb7a2565",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna",
-      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcURGaVd3MXBqUUVEQ0FVc2VnNGJwVk9xXzc0N0pzdTJVUGljUzFkOEdZZEpPc0ZQM3dNTWtuZjkwbDU5N3A1UTRKcU9kRzhGMUM2aHVYclJoM3p2QkRYWGVXUloxZFhIRjU4ZWdsWmJxMWdiU2JPcTNqRUNIUEtzM3FRQQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-4f1b9b3c755491b0",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk9rNjJNcTBGZDZkNXlfR3pGeVJ0UUNTSTctelhBLS1TU2VfaHVuSVRpRmxaQUxScEVnRl83c3FXaXFlcDY5REZjbUduM3NyU3RXSzhSUjVuWnBUcE1kMV9qaUJLaGJXdE9GLUE1UlktYm5SZm5HS2VDckhYMS1vYVFxTUJNTWVTNG5tSmFDR1c4ZUJHdWVMX1ZubnNmZkxiMzBVN0xXQkl6OUx4YkE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-fbe1bec00d98c516",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang Tries to Control the Narrative in a Surprise Appearance at Nvidia GTC",
-      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ1V5clR0Wms5aTVKUlN2MnN2TnBpUldGZ1pPbGV5N0tLSWgtblFicEZfeEJQYUVFamFsdW1neGt1bGZRMVpFNV9xTGFFa1MyeDMyTHp6TDN6MHptbEh0X1FYOUdwS1FPbUJTcTB1cWtQc2ZUN01HSGRJTEd0WlpkWXpR?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-c3f9de78ab8a6549",
-      "time": "2026-12-03T00:30:16+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s Jensen Huang Testifies Thursday. What Past CEO Hearings Show About the Stakes.",
-      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFk0ZE9OdGtmcVFHcjY0Tlc0YzV6cTFMZlcxa283RlEyWWlEQ0NqWEtHbGNzTkRWTXp1dHl6WjlLZTZBalJyUEtXYzcyYUt4cmZXNzZRbTJuYTllNTBmeHh6bVRWX0Z0bjNxX1RHbDFOemtPbWZadm5EdVFHY19vdFpuRVdaRDZLWEFIV1R3QWRBc2pG?oc=5",
-      "priority": 4
     }
   ]
 }
