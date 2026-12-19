@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-18T22:43:05+00:00",
+  "updated": "2026-12-19T01:44:17+00:00",
   "items": [
+    {
+      "id": "news-0c2ff391ab75ff79",
+      "time": "2026-12-19T01:44:17+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-6126c7e77893094a",
+      "time": "2026-12-19T01:44:17+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia board consulted US national security officials before Huang's return",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-7f7758761343b97f",
+      "time": "2026-12-19T01:44:17+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlueDBEajVqNXpFdkJ3d0dJVHpmWXlZMm4wSnJSOVpRYVpPX2ZyanNUTFJBUFgydnpBSmxPTUp6UENKWGpnc1FtaE9vMVN3bG9oUzExODFRNXpvZHpndkRuTlRjMU8tZWdQdEphU1pmTW5qZ19QZXNzaGUycldkZmVTcDhQazA4cnliOGhVRERvQnQ1dWpBMndwR25sNENMNUFFbm11YjBpRU5DMy1kZENxMWVXQQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-fecafc4caf247c7a",
       "time": "2026-12-18T22:43:04+00:00",
@@ -2167,39 +2200,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-f04e97ee3190a09f",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeTN6VEF6aU02SmwwUFlHRVFQQ2JBelh1VFhxdENvR3Q0QlRSRmxoVE83ODdWYW9VRmZJSzVuR28tWTlIYUJoMDNJMm1WOHUyd1BBeTRtZlNFbUEwY2U1MFJzemp2a3JibVBod1AtcDc3UmJtOEJzaUw2MUljWkQ1ZmI0UlJMUE5lWDROOWxaaHQyNkRxVVFSdUhZakVoVzE5UEo0VW5jMmlfSk44UXdyZU0ySDJOaTdtMkJrSGVMTDBHTG9feTJjRjJJVjJxZFYzYWZTTXc2QnQtNUs4SUQzWGdqZFk3dTZpemxFSnNhQkd5M1gzdEVURkd6bw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f97756ad49f40a24",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-d3c320223314b496",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "The six biggest moments from Jensen Huang’s grilling in Congress",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYW9ZaVd0UHFXVWdOc0c0TmhHdGk5dFJwdkJkZHpDX0ZNNVk1a2JTbFVUVjZ5cWNaZUFuTzU2UWd6MUxMRmVDVmg0QVFiak1tbWxzQ0YzQVIzSFM3VjJEeVJtSlp0MWFkckl1Y0llMUdtSE94V1d2NmllWnZNM0NDUjVZeGt2QWl0STh2NmxWNFZJUQ?oc=5",
-      "priority": 2
     }
   ]
 }
