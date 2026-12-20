@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-19T13:11:19+00:00",
+  "updated": "2026-12-20T18:57:16+00:00",
   "items": [
+    {
+      "id": "news-fda0744a97e4e12b",
+      "time": "2026-12-20T18:57:15+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-73af09354de83f8b",
+      "time": "2026-12-20T18:57:15+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-ebc155d5d77a455d",
       "time": "2026-12-19T13:11:19+00:00",
@@ -2177,28 +2199,6 @@
       "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWW1wRk1iWHNicEk1MThTOVduZ2pmU21RT09ZMTl5UjNzZXA3VjlMWFNteW1iZFc1ZzhPMW5CTmo3WWZYVHBSOEdHSFZCUXhwODI0VE5NUEFRR1luTEFJNlhnelJsWlRHbkR1TGhKVVM3ak9KQldNUEZjMnRiQ0xEcFFramNySTk3RlJXSzNIdHBINmVqVXpOcUVuQXNCZ2J2VzlfWVFmVXV5WWhTRFhVZXRiV3lPcDMzR0JOakdKczRISlFCWmd2R2tTbw?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-86d8900a3a67e5e9",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f303de84cf1a470b",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1TekRCSFl5aEpkUFBYU1d5cUtBZTZyMUtZVURBYUQwODVKQmlQMzd0Y01sSktoQzl6ZmFKY1hXMENlZ1Zjc21zM1BUUFBwSUU1ejh5a0JtN25zVHZyaHc5MERKSlZmRXVCeVN3TEcxUGxLeWZIRVVMNHVpblBBMGNLTFE2NWE5RlE3ZGZOY00yZnJPYjZ5QWx5NFdBQzZnak5sdFZvTVl3M2ZlcVFNRk16Y0VOOTlIQjZN?oc=5",
       "priority": 4
     }
   ]
