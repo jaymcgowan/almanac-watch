@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-20T18:57:16+00:00",
+  "updated": "2026-12-21T17:15:47+00:00",
   "items": [
+    {
+      "id": "news-b3bc77f1bd395488",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic, CoreWeave, X-Energy, AST SpaceMobile, and More Stocks That Explain Today’s Market",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-65992e38504b74b5",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic Stock Replaces CoreWeave in Nasdaq 100’s Ironic Twist on the AI Trade",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-4d6821c2f0e47074",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFFCeUN4MF9yOGJSUGNCRkhCcno1ck5IOFMyLXUxMU00MlNBb1pPaU8zczF1a19YampRTTF2aUxMVmdxLXEzT0g1RDlRSzY0dXpaMVM1SFk2QzlEczlfbjdXM3pybG9rQmRoeGdrdnh6V2hEbk53QTVUVWp4Q3ZpWDdKMTVKQzAtbGtGWTVoUXhOTnRBS1FlQkFnaWRkcGtBSGxlMHRZMHPSAa4BQVVfeXFMUERaaWdtOG5LT2QySDFoYjBzMEtyX3U2WDhPU2hsSUVVTWNPN2QtOFFwOXAtRGNmYWYyNHBJekxxcGV5cXkxRnhrVzVuamZ0Q25jRTltNkZ3eldhLTdockF2YUQtOGpaemkyVm1KV1dyZzdtNjRWRlQ5alExLW1hVjIweU4yLTcwc2VKSVBwU1dDckdiYlp4VFJkdU5mcU1abV9tVThKUkdIeXVPS2xn?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-6f97e89ccfdd1119",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's troubles spur shareholder push for boardroom changes",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-1bc18fffd0a13873",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-73db012710df22a2",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-32bf6367f57f7b38",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGc21kM0c3SFpRd1YydFI3R1h6MkY3SVJ4bmRBUjlydGp3eGlZN3dlMnRMaHdXeDJIaDRoU2k2ZDg3RzJSTFZ0N0FEcE1BQkF6Q3hIZDhCV2JEQ3lqT25qZC0zU0E3ajVCWHp5bGlhaWNSSndZemJuaNIBfkFVX3lxTE1ob1JPUlNZM3kwMmd3bWI4aTlaSUJIMnQwamF5VGMwY0p4cXVXNFJ4YjVJU1hpUTBweWx3S1lzRWZjb3drNTJMdzQ4c1R3UWVhR09GWEVCeElOWnlocWRoZk45MVAzdVJUWXZUSFRCZVQyZGFPMmtvOTlXdzRrQQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-675c21dbf82d76eb",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-34eb3e17d264f9dd",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-e4807730aaea3ab4",
+      "time": "2026-12-21T17:15:47+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-fda0744a97e4e12b",
       "time": "2026-12-20T18:57:15+00:00",
@@ -2090,116 +2200,6 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenZsNzBza1FxbDNWMzBFanhVSEZucmZxWjlJYWhqcEI1Tml2RTFIc3I0emVUaGktbVJOM2FCM1FuU0wxbWNHMTM5WExjaFBKdGNFNG9hQTBBZVVkZlBCZmlLZlhmaXZBTEtCbWNHNF9BMmJZWnFMSDlRaHNPeWFQaGRHVzRtdkFjR0ZIRnlsOHMzbldQLVFKU2xMZ2NYWXpBU2c2N1VCZlVOUFgxeVBBUA?oc=5",
       "priority": 2
-    },
-    {
-      "id": "news-3fd51e495b168b5a",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Senators grill Nvidia CEO Jensen Huang over diversion of chips to China",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjFySlVzdHhiejRlRmhpNHpSbFBIMEx5anRrSzNyUnByNHlmMXhsRVEybWVFMnlyQ2VRQXBMemttd25yb0VQX3JVOUd2ellFaWVtQW5mbURQWFAwWnV2UkRnMU5jaHFWTzVpOHpKY0Z1ZzBQTVhPU3FlUFJKczZCU3lLV1E5cVFkeHR2ZnZEbGpCUkswMEkyNA?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-aa44c28b5c06f5fa",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTA2TGl0WjhFaFo4X280R0x3WnpDSzhnMHh2NGlXUXFvblVlem5KcWpKQUlXYUZXdmNoM3RjWXJWZ1QwOWJTb3pZazJXd2Z4bWNFUGlJcm9vcmJsM3VBdzFpVW8wRXpqSVJtTFdQc3gxa1BoZjVCYUc5WXl0MV9TdF9EOVFLckk0a3fSAY8BQVVfeXFMT3psOGFqQkx4TVJTVmRoZDdOckw4WUhJT2JBaE5fU1V5aHI0OEdha3JIUUdURmFSY0U5bjc1ZFlXS0oyNlE0U3gxNTF0TFpxY01iczJ2SWJ1NExTWFZvR0l1Q3hTS25EX0dheTJ6SGJnNm94bVNjdThTV29uQlNqRHlBY1JOSWdkcmRlTV9sN0E?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-d2e0d330b868de7e",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLW9OdzlTWF9HbWZ2MlpPaC1kOVZPeGVydnhEaWZUSzNoZ0lhbnhEOU90eVpxYkZubm9mV3dBalBFejhhNnA4dHVUQkZVd19OdTJZSHRtenllWS16YlptWnNnT2J5ay1SVko0Y1dXVlFWZlBiWHEzRlk0a2pCT3FvMUd0TUJJQUhkbDdDUG1PcmxIZw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-852f549fbf5adda4",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSTBhOG9pbVN6dVhMdEdzcWZBUE5XeG1oZElwRWkyOEt2QXhSUUZ4MF9ENjg1R3o2WHI4bmZVeDZ3LS1Sa21Id2F5eF9tdkJqMGZPdGxxNUVhRWVHMlFEbGlYdEp2X056N0tFek92T1BDMTB1UFRkZzhNZ1BCT1FTcUdB0gGHAUFVX3lxTE9OZTMzRGdHdGN0bUJiMXJheEVvWTZvaXBVSml1NXFlcjFXbjY5aFB5dEhKT2pEbEh2VWt0WHJqOFZsX19jVkd2dXJuTEgzRzF0ajlCQUF4VFdoRTQ5a1hrU3VOU0VsU3phc3Y5bG0wN1NZSWJqTGtIMFJ0QkRYMGVNenhQNFBxOA?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-5f7051f0ef6fe646",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "For Jensen Huang, It Was All Downhill",
-      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWE9Yc3NyOG1wY294Yy1zRVVoV2U0OEhrZTg4dGZYQ05GMXFocTFEcGU1M21IUHctNVNrSG0xMEZ0ZlJITlJEdm01Q00tWmlfcDdpTFV4RmlvLUdteTlHS0YzdEVlWURFTTN5YjhFV19vQUNtM3MybDkzd29PX2NSX2VaMlhZRmZiQWxObG5rTzF1LUhEQWYwSE4yYl9SNnJlLXBUb2tFWGkwci1kVUE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-c31b732354efe1c9",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-b88eb725ebc5508b",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-ea76b8fa8529a06f",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
-      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NkdnVS1NRWVycm5USUNQXzJWX25SVVVsNlBjSUVTYUlBeVZfcEhkcklBc0tYbXFDRzJoVXJYRjN3bHE5bVJPWW4teGxwSTRYN1NadFRUZGNobzJBNHR1VDRIQ09TOHZLX3F5bHBLYWNRZUViRmdKWTdDeWZtVFU?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-19dad48a0edd71b8",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Watch The Legal Exposure for Jensen Huang and Nvidia",
-      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUFTdmtzUXpjTjFOLUxwcWVMZ3c2UGc1dWNlNlNHampfM2ZiZ1dhdnRhS3NXN2ZNd21BR3FfaHhNZm9CZ3VEUjV5WEZfWUdVaUI1NngtQXlvLUxLRDkwYWhHeUl2dFBtVGFPQW9FY08wWlJTN3c0VS1SZndqZlkzdG9tZF9oYVA3Q3IyelZSaFI0UWl3SFY5QkNEdS1CQTJSV2NZ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7c3c182733563c18",
-      "time": "2026-12-04T01:26:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Top tech investor Dan Ives talks questions Nvidia CEO Jensen Huang still needs to answer",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWW1wRk1iWHNicEk1MThTOVduZ2pmU21RT09ZMTl5UjNzZXA3VjlMWFNteW1iZFc1ZzhPMW5CTmo3WWZYVHBSOEdHSFZCUXhwODI0VE5NUEFRR1luTEFJNlhnelJsWlRHbkR1TGhKVVM3ak9KQldNUEZjMnRiQ0xEcFFramNySTk3RlJXSzNIdHBINmVqVXpOcUVuQXNCZ2J2VzlfWVFmVXV5WWhTRFhVZXRiV3lPcDMzR0JOakdKczRISlFCWmd2R2tTbw?oc=5",
-      "priority": 4
     }
   ]
 }
