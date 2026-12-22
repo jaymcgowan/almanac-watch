@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T19:03:44+00:00",
+  "updated": "2026-12-22T23:48:20+00:00",
   "items": [
+    {
+      "id": "news-500294485cec855d",
+      "time": "2026-12-22T23:48:19+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-1f3832597aa2e9d1",
       "time": "2026-12-22T19:03:42+00:00",
@@ -2189,17 +2200,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-27e443aec546670c",
-      "time": "2026-12-04T21:39:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZ2WkxfTWlFVjNlLWc0U1dndHRhVGJnVmdyYi1MNjJpYzVQM1ZMOGxVVmJXRFhCcWVhVE5OTTJyWW9fdW5JSDVzWFNWMlR1R1VHNWFNdlc2cktlSUVuQ3hUVlQtUmkxWTR4ZjRTQ2VyaW9EeVlyVlhheWZwUDRITEJJYlNlemYzRTdsX1Jkb29BcF9oelB0V2JGUk3SAaIBQVVfeXFMTlVITlA4Zk9ubVVPTTYtYXhLQ3JHb0VURHBqUHoteVRvdl9WOEVrTE5qci1vV0hOS2phbUdMaHRvZUVEMW5hRXBuZ2lYUHN6WG1rdVN5SWVERWNpZ3pKRlpxdlpaVVZ5MUJKRW1mQnVWRVl2WTU3Nl9ocENsRnpxankzaExlV2pabG5Cd1U4UGlNZnFvNDFXdHZ1dHFrb0I1V19B?oc=5",
-      "priority": 2
     }
   ]
 }
