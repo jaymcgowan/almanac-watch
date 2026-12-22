@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T04:20:12+00:00",
+  "updated": "2026-12-22T11:55:17+00:00",
   "items": [
+    {
+      "id": "news-c7fee9a9a5669800",
+      "time": "2026-12-22T11:55:16+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Huang admits hurting \"the American public\" with affairs",
+      "body": "Axios. Single report until confirmed by a filing or a second outlet.",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtTHd5UjhJNHBWUlowVHZqaUFsTFgzNkZkUVBSc2x5a0JhSWQ3R1JwTXBnblN3NEdxVWN6MlRQSmRJR2ljQ1pwemRBdUtkSFRwWjUtYTktVG8tNUoxRDFwSjFfY2hyaDlmLU9jRWtBeWY3UXc?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-9831eb9ce863b8ec",
       "time": "2026-12-22T04:20:11+00:00",
@@ -2188,17 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUllnRDZJa0JCcGZhYXBkbDlraXJDRWVFYjFobmNwcnNMRlhIQW5VNlhsTVo1dk8xMUozemJyYWstVmRrUnB5dElSNHpPWHhVZDJ3VEFjQ05pa0UyRmtERzlvOUdFVmdEcWNXbzluWXo2VzFzRUdTbGFaYWpCcThnQmpGZjJ6WEkySlZnVjBuaUEwZDQ5UUQ3SDM5cmlNMG03YXFBM1FXbC0zQlV0d1dwX2pR?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-f130390c45701fb0",
-      "time": "2026-12-04T13:35:51+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzMxcThkQVhOenBoV0Z4Qi04NUQwVHBKUnZYbEJmMnA3OG9pRVJ5WDZiTEMtazd4UGstWGlJN2JJTDZhc1QzS2U2N1Jsb2tYTVltdG9FVnpySDJWbzMyOXU0eUdDdGM4VzJNT0taUUl1WWVqa0tsSlJLSXBDS2hMd2d1dF_SAYoBQVVfeXFMUDlhUnVrX1pxbWNpS2RKQl9zMGd0czlDbndKX1BsSWd1Q056TUJoZUNDMnNBM0F6R0hReER2UllUWEpYN3g1S0JrRDlsUUpzN2R4RFQybHc3Y092M01PWWppeGsyUkJLN1FDRjhVdUl3ckM0cGN5VkM5QjVLQjFvR0YyaVRiUVBfMXlB?oc=5",
       "priority": 2
     }
   ]
