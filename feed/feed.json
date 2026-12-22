@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-21T23:40:51+00:00",
+  "updated": "2026-12-22T04:20:12+00:00",
   "items": [
+    {
+      "id": "news-9831eb9ce863b8ec",
+      "time": "2026-12-22T04:20:11+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "'I let you down', Jensen Huang tells Nvidia employees in year-end message",
+      "body": "CNBC TV18. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3dLOXF3OHJOcXhMMjNRZ3RwOFlfN1hkNGYyNk5ERlh6NDA0cE9JdWV6LVdlTGUwVURyVVpzX1RCajBzejUyZU1VRnpHRGtRbk5YcU1jNDFDb0Q5TzJDYU9aZTdEaHlvS19qVkFZaHZ0YjNLeWZCMGNSUVZveW41X1dlanJnT1BsLXZ4anYyWGt2LVJoTUFGaFEzZzZIc3FDVVhkZ2R0RzJ5RlpjMWZUS1BPd0_SAboBQVVfeXFMUGpkX3ljUmtZU0FOUVJBZ3dnSXY2RV9pTFpMa2tmbXl3dzcwNWRqM2E0c3VLd2gxVENkdUM2eVc4a3kxMnBRUGI3LUV3MmRzamR5aTAzZVdDVUU1bFgzdUNUdWhraktkRmw2OWtTWTd0RmJWQW0tVjg1T3FFR3QzTEpaYXduYWx0TnRqM1FaOHVpRjdKNFdEbElndUJXRlY4MW52Y29HQkI2QUJjSFZxa3FXTGZMS0VrdWhB?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-763c0b0a70b8fd0d",
+      "time": "2026-12-22T04:20:11+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+      "body": "Sky News. Single report until confirmed by a filing or a second outlet.",
+      "source": "Sky News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXlpb085Z3hVWGljNVVLdHJiZ2daN0V0WjhPV3JCVkh1cHVYSktES25aR3VtSmRJc2VjeEl3eUQ3NElYaHVrTjM1WlNLc3VJdWdEX2Z6VFV5dFREWWV6Rmx6cGpRakY5OW1HLW9DSkttZVpQUVU1NTlNQ2tTWGVhTDJhdkd0TjROenFZaW81Ry1nTVlPSmtLbnR1RldIbU1jUlN6a0R0ZFVPLU5jckZLZg?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612220420",
+      "time": "2026-12-22T04:20:08+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (66%). June 30, 2027: 59% → 66%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-2d596859b9394394",
       "time": "2026-12-21T23:40:50+00:00",
@@ -2166,39 +2199,6 @@
       "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzMxcThkQVhOenBoV0Z4Qi04NUQwVHBKUnZYbEJmMnA3OG9pRVJ5WDZiTEMtazd4UGstWGlJN2JJTDZhc1QzS2U2N1Jsb2tYTVltdG9FVnpySDJWbzMyOXU0eUdDdGM4VzJNT0taUUl1WWVqa0tsSlJLSXBDS2hMd2d1dF_SAYoBQVVfeXFMUDlhUnVrX1pxbWNpS2RKQl9zMGd0czlDbndKX1BsSWd1Q056TUJoZUNDMnNBM0F6R0hReER2UllUWEpYN3g1S0JrRDlsUUpzN2R4RFQybHc3Y092M01PWWppeGsyUkJLN1FDRjhVdUl3ckM0cGN5VkM5QjVLQjFvR0YyaVRiUVBfMXlB?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-27f98112ebe75deb",
-      "time": "2026-12-04T13:35:51+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-acc79e86ab1da9fb",
-      "time": "2026-12-04T13:35:51+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjdpMGtzYzQzZzJRR2lYa0hGNHpwRGktN2hkZElXVTU5WVBsWWdzOVc2N3M0M2J2WmgzbDRzS3lKOG40MEFGb2x5UzRDek1idUZfSjVmYmxGcldnYUVMMjh4eTd1Qnl6ZDRPX3dwNkd0LU42aTJvN0RacTlyNmdDNDBTN19Mc1JwaWZacWpZUzZrMTVCdnlPMUlWcExnZllpb0lNcGpYc1lGMTJEY0hDXzctSG5Pdw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-ca31a15656dbfc43",
-      "time": "2026-12-04T13:35:51+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "First Thing: Leading Democrats threaten more action over Nvidia after contentious Huang hearing",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRXNlZXh3bGhZeGtWTXNVdmVDc0lCSjE4alJocmhWd3JvYUZrQWJfa21yYXNnczEzMXlPcHByLW1ES0FqbE9nTG5FM0g2ZklXcjZLWl8yUlVuOUFCLTdOR3VTdk9XbFNHNHNsMnhxMzZrS1VzQm04SHc4eDhJdUlBZXlXY3dIWnl0NWJtdnMtT3RPZkNmTm9kbEZyNmRUS1lMUzNIMTBRa3BHejRXSmh2V2hadVNxX1dZWmUxanR5bFdMc1lkTE90Y0xDalJYTHh2MWVKR3pxYlZTdw?oc=5",
       "priority": 2
     }
   ]
