@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-23T11:09:03+00:00",
+  "updated": "2026-12-23T17:54:56+00:00",
   "items": [
+    {
+      "id": "news-d5e6c3ef4b9e3957",
+      "time": "2026-12-23T17:54:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Still Has No Successor for Jensen Huang. That’s a Risk for the Stock.",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b60ca01bf86b1c1a",
+      "time": "2026-12-23T17:54:55+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-283a8fcb8d8b52d1",
       "time": "2026-12-23T11:09:03+00:00",
@@ -2178,28 +2200,6 @@
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHhsWTdLRHJmU2t2eVZwbDdReUJmWVFoSG1BSzdSUzF1Z0pUUEFjandGOXZ4YUlNQkFybFdBb2NnZ2xOZ0RISkZfT3FTSVJKak5pX2dFeHNvSWw5bGJodWNac1hJMTFuRjJzMmJ6N25qN1hKVWpwanZad0VaMG5MTjRROU1JNkVFaEFlY0lxdURxSW10X0lqVTlQSXJqMm1zVkZnZTZTYXpjUQ?oc=5",
       "priority": 2
-    },
-    {
-      "id": "news-798f3e38d6b73279",
-      "time": "2026-12-04T21:39:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjhkaFVLMjhVN3lUSF9hUXd2RXhFa1cyT19MY0Y0MlNGZ0F0OVpBSThWLXAyVkNTQTM3M3l5SnROOVZnQThDMF9heDFJR0NEZkNPV2lBX3g1LWllank0M19oMGhTX2Fob0Z1bFp5Ukh0RUt2WTJLZ3ZMWDdmdFR2NGVwaDNQdHVzRW5Gc3hid192WC1Ial84emp4dldwb0RWV1ZFVHFQUXkzM1ZkektZc0g0Zw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-ef1a9af1b12a3fa7",
-      "time": "2026-12-04T21:39:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
-      "body": "The Guardian. Single report until confirmed by a filing or a second outlet.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObnV2Z3RYcV8yazhwTlAtLTdUNFVsb2RWalM5R1dqaGozbGNYN19Ba0o5VjRMdWtuREVfUExXVF9GTXhvTUN0bS1NTHVxY2diVER4Y3Z4WTBjRlctdXBNdlNPN0hROHhvX3c3cEMwS3hlMmdobEJJZ3JVaDFNZDQ0UG5yOTVUUVU?oc=5",
-      "priority": 4
     }
   ]
 }
