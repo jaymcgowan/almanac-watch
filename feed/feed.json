@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T23:48:20+00:00",
+  "updated": "2026-12-23T03:51:18+00:00",
   "items": [
+    {
+      "id": "market-20261223035118-0",
+      "time": "2026-12-23T03:51:18+00:00",
+      "kind": "market",
+      "badge": "Market",
+      "title": "Nvidia up 13.2% today",
+      "body": "Nvidia at 134.93. Nvidia sets the tone for AI stocks.",
+      "source": "Yahoo Finance",
+      "url": "",
+      "priority": 3
+    },
     {
       "id": "news-500294485cec855d",
       "time": "2026-12-22T23:48:19+00:00",
@@ -2189,17 +2200,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
       "priority": 2
-    },
-    {
-      "id": "news-128a6a154ce7190b",
-      "time": "2026-12-04T21:39:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "body": "BBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
-      "priority": 4
     }
   ]
 }
