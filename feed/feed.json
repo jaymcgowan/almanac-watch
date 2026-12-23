@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-23T03:51:18+00:00",
+  "updated": "2026-12-23T11:09:03+00:00",
   "items": [
+    {
+      "id": "news-283a8fcb8d8b52d1",
+      "time": "2026-12-23T11:09:03+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5",
+      "priority": 2
+    },
     {
       "id": "market-20261223035118-0",
       "time": "2026-12-23T03:51:18+00:00",
@@ -2189,17 +2200,6 @@
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObnV2Z3RYcV8yazhwTlAtLTdUNFVsb2RWalM5R1dqaGozbGNYN19Ba0o5VjRMdWtuREVfUExXVF9GTXhvTUN0bS1NTHVxY2diVER4Y3Z4WTBjRlctdXBNdlNPN0hROHhvX3c3cEMwS3hlMmdobEJJZ3JVaDFNZDQ0UG5yOTVUUVU?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-7eef1be748894b98",
-      "time": "2026-12-04T21:39:28+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-      "priority": 2
     }
   ]
 }
