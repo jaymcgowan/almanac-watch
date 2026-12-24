@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-24T02:56:55+00:00",
+  "updated": "2026-12-24T17:15:08+00:00",
   "items": [
+    {
+      "id": "news-d93ff2085d7a09e2",
+      "time": "2026-12-24T17:15:07+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Watch Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeXpKSkxKSnVRSzlvSkF5ck5zMzRQS3NVSFBYakROMWhXSmFLTXdJSG1zNlMxV25CcGVHYTRWRkpRa0wtSFpYb3o5U0hzVWhpXzVpQVpneVVOdWctLXAzTmpCeW1CSFRGWkZnNEZVRVQybFZDdWxqUkZEeTcySU9mNE9uUDY3bzFGUlhqM25EcE1tcVV3OGN2ZVFQLUh2NUpnSFFVeC1UV3FXak9sYTVqd0Q3bk13ekllU1dibW9SRQ?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-4cf565785a791be0",
       "time": "2026-12-24T02:56:54+00:00",
@@ -2188,17 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-db1c620e61d9a5dd",
-      "time": "2026-12-05T11:59:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
       "priority": 2
     }
   ]
