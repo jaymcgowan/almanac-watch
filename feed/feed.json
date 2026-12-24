@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-23T22:45:04+00:00",
+  "updated": "2026-12-24T02:56:55+00:00",
   "items": [
+    {
+      "id": "news-4cf565785a791be0",
+      "time": "2026-12-24T02:56:54+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Is this the end for Nvidia in China?",
+      "body": "Financial Times. Single report until confirmed by a filing or a second outlet.",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXM1N2Y3WmRhMHgzeGs2YzdtTUZqN2lYazNqaEZiLW9HOFRhVnhXRzdtSHBEWlZNdzhUYzdmOGtRZ0FOajBHVll5aEFUbmpVb0pTZzZFYlUyMG13eFljdDdERVhUU2xvV25kdGR3MlFFbXVNaVFEbk4tOVpxVVlPWkRUQlE?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-9b569a73c0dce2e2",
       "time": "2026-12-23T22:45:03+00:00",
@@ -2188,17 +2199,6 @@
       "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-9b52b8c292ea41f7",
-      "time": "2026-12-05T11:59:24+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "How blockbuster IPOs can widen America’s wealth divide",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmczajZJWEJ4MWNKWDNlV3B0SjBSbWxtalRsekJEaFdRS3pfMF9YUjVQNWtLRjRGdmFpVzJPdDZXbUF6MlNRd2EwcUFERU1tZFN2NVNscEdueDJkajQ4cEtwSDJoVUthazZkVVE3X3hpR19yTm9NUXhIYVFESEVzSFVKNllMUF9v?oc=5",
       "priority": 2
     }
   ]
