@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-24T17:15:08+00:00",
+  "updated": "2026-12-26T14:53:54+00:00",
   "items": [
+    {
+      "id": "news-a6cbe49db07e4d04",
+      "time": "2026-12-26T14:53:52+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
+      "source": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612261453",
+      "time": "2026-12-26T14:53:49+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (55%). June 30, 2027: 66% → 55%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-d93ff2085d7a09e2",
       "time": "2026-12-24T17:15:07+00:00",
@@ -2178,28 +2200,6 @@
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-a8c52b45be7cf953",
-      "time": "2026-12-06T01:50:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
-      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-72ea94e41fed13e2",
-      "time": "2026-12-05T20:20:56+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-      "priority": 2
     }
   ]
 }
