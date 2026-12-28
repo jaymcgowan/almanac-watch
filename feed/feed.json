@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-28T07:29:44+00:00",
+  "updated": "2026-12-28T18:07:51+00:00",
   "items": [
+    {
+      "id": "news-da059bc8bfc7ff46",
+      "time": "2026-12-28T18:07:50+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave",
+      "body": "The Information. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnZ2Y1hkTG1NbjZ6NEtCelM3UHF3cjlEMTdlN1gzekdkR04zblJRbTRJa1hTXzJ0R0NmTGFjYU10azJHY1VMUk9TRVlVNk5kV215cHR4UlBQLVdQRjZXYjhKOTZxVUFtalRxZWwyaVhlam03ejMyNmt1eG9nY2ptdEVQSk5XSWdDMy1tMDI2SFFIdjU5M1UzbTJMWG8?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-a82cdf09c91dd3a3",
+      "time": "2026-12-28T18:07:50+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1ZsWWNGSGpDdE4zQTZ2aEw2VVF4VDJyc202bzdicDI5NlotREhQRGw1bnAzOHBQOUR5TU5fbVI5NnJQbFVHOVVWSGsyMVI4ajNkMUJ6N0JaVjlZeVFPMnVqSjAzYmhrWDd4QXhSOEEzT2ttWGw3WDd4Mlc2cjEwcGdjaGHSAYoBQVVfeXFMTlIyWUM0Rk5mcUxTeGZGX0F5cWNneDJScU9ibWZyUEdPYTh0RE9laC1KQ1lVamNUXzZuSUtXUlA4Tk95UUx2R0lFbmtXVHFmcmhBTEF2VzhOeERUMkN0MG1ISUYzZ0YtMGtCVzBwemtPcjdWeS1GcURNd3hjR2ZLQi1Penc0SG5ZVF9B?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-eb769db9debd9ea2",
+      "time": "2026-12-28T18:07:50+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia's Jensen Huang faces scrutiny in China chip smuggling probe: 'The Thinking Machine' author",
+      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2hQOURyWEkwamJYWkpVZjVhc3c1Ymkxd3g0dnd6VXFWRkQ1RFc0UkthckY0d0c3QzNicFZrNkRTYVp3YkxzaFJXV2JxR0ZpOF9aWDNJMlF3VnZwM2hGaUxaVFY1R1dkcU1EM2s2T3gyMDV4MXRTSkZsbkRRX3R4ZjAtbkNGMFJwZHdocGNhYV9KSUdZcDVPbm1la1RhNURfcS1fdXQ1Q19NVVdWbFpOTjczQWNjb1h3akUzYng0aHhQS3Z4aW9ycHdOZ3NQWEZ2VlE?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612281807",
+      "time": "2026-12-28T18:07:47+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (54%). March 31, 2027: 26% → 14%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-463a9538ce991f4c",
       "time": "2026-12-28T07:29:44+00:00",
@@ -2155,50 +2199,6 @@
       "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFVUSzl2dEE2dDBGT01pZUcyUExWZEEtM3NSTDhSalBnNFJwOHZYRkVXd1NKTHFLX2VqdG5SX1dTekRodVIxTHRsN3A1amxpNDE0eEJZczFCa3hvUG5PdzZUR1F6b2U4dGNSYUhHakJRLUxWU3RDWFBzUDc1V0dyc3JyT0NSQQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-12c7334b44207192",
-      "time": "2026-12-07T08:51:33+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-cbbb81c37a9424ee",
-      "time": "2026-12-07T00:28:37+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
-      "body": "Bloomberg. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEdqbGdZT2gwZE50QWxOS3JJaWh4MXFuODZpWkstWFQ3aVVxSnRLMmRIb1ZfN1FmTW50ZnhINFE5YWNTRUEwQnJscXZzMFpoazhVMWNEcjNwZnJIcFBwUExLMnVnZFdQUTNZc2wtSEZxMTVWTlhuamUzMlNVSUxqS1pRQ3F1c0Y1cW5EblJkRnpYc2FJQ1U0WXhrdXpOcGFSZ1A2eFlMSWhGVkpWR3YtTw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7c2fee394492b58a",
-      "time": "2026-12-07T00:28:37+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUc0Q2NGOUFKcW9GNEVOU2JFY1cyTGRudHNrc0VMT3dVRURCMnByRzBpc3pXV2ZkOHA1cVM3U0tZU0NDU0xqcHJrX3g3UUcyTTZ5bzdua3loVzNJeE1oNnJpcXhhcTRNVG1uZUF1eGs3Q0dFS1UxWUVZQTIyeXAwRDB4MzBxVHM?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7da296dade1ce3ed",
-      "time": "2026-12-07T00:28:37+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
       "priority": 2
     }
   ]
