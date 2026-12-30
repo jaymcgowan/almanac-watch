@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-30T10:51:29+00:00",
+  "updated": "2026-12-30T18:15:20+00:00",
   "items": [
+    {
+      "id": "news-aaa13ba527bdddd6",
+      "time": "2026-12-30T18:15:20+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Tiger Moms Need New Heroes Besides Jensen Huang",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVJla2tVa3VfbkQzdTlURENBVjNNTGI5LWk0QkhTRS0taGR1ZTd3bXpJZVpVV2pnRmc0R0ZSLTFoMW12R0pxZGV4M1E1cldqOWJyQzVwMHV3MDdIVkRZczQzREZpdnlWTkhSckVhSWNPTjBIVWlQVm0tYV90YUJVQnVxb3pFN29TTmhNa25hczcxR0VxUncteHZvR0FDMWpzajhWV3NwSQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-f024fee7cc3f8e2e",
+      "time": "2026-12-30T18:15:20+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XU3FzcjgtS3VHOHR5dDl6Z1ZZLVhZNGFWQWk5cmJxNk5mQkhnTEpRQ2ZUR1VtSFhKem12SFQxNDdhdWJZUV9BR2NTdVUySnVSQ1dNMFByQk9sb0dOaEVlYzRHdWVwMEE5aF9rR2N6d1gzUUJMQzhQUzhNOA?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "poly-openai-ipo-by-202612301815",
+      "time": "2026-12-30T18:15:17+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (53%). June 30, 2027: 62% → 53%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "poly-openai-ipo-by-202612301051",
       "time": "2026-12-30T10:51:27+00:00",
@@ -2166,39 +2199,6 @@
       "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
       "source": "MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzBUaDNkYTdfN3MtVGVjN0VPX2MwdXJvM3d1YUVra0wtUjdXVWM2RnFlT01WQm9lcmluRnpINFdlQXV1VjJDbkFoZTJ4RnZyTVhyQTl6SHh3eWNWU21uMFZCdU9NQmRLWFd0OFVjWGc5VzkwWXhXMGRRWjNUX1lZQ1U4aXdQTFFKTVo5bFZjdDZsekJ0YUdwR2RkY0tEajBHMExiZUtNeDNlUVRyWlpKYUZn?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-ce8a156da74e256a",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSXRuWUw4aG1XNHlSZTVlN3VSTTQ2elFPYk1Nc2FYRmJfcVJFWElFeGJORlEzVTM0NkJWUDZhc2ZfOEtyZzlqVXdPWnlhNXNxenVZM3FQOWxzV0I5YzF0Q0JMSndkUUFjaHZYSUJqcEVtb0xmUTZ2YWZzTU1DenhmcjVLTmXSAYoBQVVfeXFMTjFYLXdXUVRaTk5rR002d0lKQ1A5SUlKOFQ5a3dtMk1SN1k3U0ptTGJ3WjM5WjRBblFySnduOF8xS3EybFFqeVZiTlpGZEtxX09aRExNRFBjeFNJVnhkMTduZmM2ajBOWXItbzhlVGN5WFIxYV9wZDROSHVGYjRPakltaWVsSmgxN2t3?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-faaa930551dd1372",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem1WMmxfYlZIbktTTEhyNkg2YmdGbnc2ZjByaTAzYnlCSThYM1pPM3JRZ2U1QnExNFVrc0tEaGcwRlNUU1NlZUlNQnNSdUNSdGgycnQ2LWxjWVl4UWVhSWMwbXBYYmFzVjh0ZkxLUDVuNmtMT1JYMkg5Uks5SnR1d0l2THJVMm9XZkd1ZW4yVFhXeFQ0b2ZjQUxfT2J4ekZCbDJYbGVCR29CMEJqMUNQa2NVMA?oc=5",
-      "priority": 4
-    },
-    {
-      "id": "news-2d841fec545ac249",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
       "priority": 2
     }
   ]
