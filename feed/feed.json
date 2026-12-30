@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-29T17:27:37+00:00",
+  "updated": "2026-12-30T03:10:29+00:00",
   "items": [
+    {
+      "id": "news-4bcf1cea81958d6a",
+      "time": "2026-12-30T03:10:28+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "body": "WSJ. Single report until confirmed by a filing or a second outlet.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-b031b7cb7d64dea1",
+      "time": "2026-12-30T03:10:28+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Will OpenAI’s IPO Be a Tax Windfall for California?",
+      "body": "The Information. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdW44ZlJfUzJid3J1eGpRaUdHeGZldXdRSmd0T1NDdGprZ0x4VmViN1hoWTdRbHAtb29tdVFWd2NXOXpCcGZOd2NNZnF4dmhOajNBM3pSS01ucTNHMXZlSnpOZ21DN2E4VVJDd1l3SGRobTFydmMyVmJPQTk2MGpZOXlQMGdSMU53SVhidlBOSVltWWlUZEJFLQ?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-2369d2442317e595",
+      "time": "2026-12-30T03:10:28+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO",
+      "body": "The Information. Single report until confirmed by a filing or a second outlet.",
+      "source": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGlfb0NFdGJpQ09FTHR3TnhreXRUUmhmTE0tYWZnRXB5YTNoWGI2VFNkdGNXNjB4MllWcVItZlA2c1oxdzRoYVluQ1c5bDZTOV9rYWlWeHFQMy1Uc093V3RPcU1xNFNqbWtQVmVLZzRsYTlEZVZpSFphcXROWmxkRjdSV3ZMLTduWGhYaDhRaGlzaXFyMmltbnVBeGtyVTZLZXB1UEM3MVhrZw?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-66e8954b63c36394",
       "time": "2026-12-29T17:27:36+00:00",
@@ -2166,39 +2199,6 @@
       "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdhdDNGQmNOYUdKTVZIUm5oOG5LMlJaeXNPWDlFWkV4ZlFibXgyR0FudHExZDRXM0tQcnBEY3I0ejRPTUd6dmFBWmRrSWVXMXh2SV9WM1djTldDT1cxMV95RHQwdFc0RjRYVThnQWdPMGM2NUxMX0pCX3pJZVBEZFVSV1ZMYW_SAYwBQVVfeXFMUDFZaXVJU2pYX214M0tMUHZzeGs1TmctU1ItMFJxZGNYZGtxTUc1dlFjNFNvem1wWHFNQjB0MkZBamRvdEJmWWFiV0dYMTRYc1I3LVRKdWQyTDI2VnZqeHd0Ry1tYTQwTlp4QV9YVXJsM3htb0U3SjZQYzJ1Rm15OVM2Qk5aWnRQU1d5OUE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-7a4b7f6128dc969b",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-042734c343d17b4b",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Vance Defends His Role in Urging Nvidia Board to Rehire Huang",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2RxMWpUcHlsdDVZQUJTV1Vua1Q2c3NlWWR0THAtNkp4MldhaDl1NWhHd1lIUTNIOFFuc3pPc0d0ZUhkcmJUallOS2Vld0hCOGx4RGZJYjJvbVdfX280RFhHYkZuMTlMUVZCU3U0QTJWS0FLUmZwSlF2VnlTVnM0NGU3aTZZbmJtX2xQS3ZOUHRLakNBWXRpeHZWNk5pSGpDaXNJX1pYVnRxbEQ3b09XY0RBQjFndw?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-bb4f0ca9cab60887",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUJhNmZ3NWFsZDJFTTg4cEtTWkNyLVBzdTBnSG9RTFRWVUNxVTFYdi1hOUUyVXRJNXh4LVJKaUI1Nk9uQnE5SUFSSWJZS2I4OFhHWG1TY3NRVGtXSUFDNHhGZWtiMEk2NWtYazdkMVMxQzFydmdUSGw4SzJoWkVCLU0wVm5EME13UmFhMjNjWlpYekRCeHljaWdqcFREVmVwRGQzYkJHR3JKdXZrNnNoalpSMA?oc=5",
       "priority": 2
     }
   ]
