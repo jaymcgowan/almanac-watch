@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T03:10:29+00:00",
+  "updated": "2026-12-30T10:51:29+00:00",
   "items": [
+    {
+      "id": "poly-openai-ipo-by-202612301051",
+      "time": "2026-12-30T10:51:27+00:00",
+      "kind": "odds",
+      "badge": "Odds",
+      "title": "Odds moved · OpenAI IPO by...?",
+      "body": "Favourite: June 30, 2027 (62%). June 30, 2027: 54% → 62%",
+      "source": "Polymarket",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "priority": 3
+    },
     {
       "id": "news-4bcf1cea81958d6a",
       "time": "2026-12-30T03:10:28+00:00",
@@ -2188,17 +2199,6 @@
       "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-a811e3a8a168b213",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdhdDNGQmNOYUdKTVZIUm5oOG5LMlJaeXNPWDlFWkV4ZlFibXgyR0FudHExZDRXM0tQcnBEY3I0ejRPTUd6dmFBWmRrSWVXMXh2SV9WM1djTldDT1cxMV95RHQwdFc0RjRYVThnQWdPMGM2NUxMX0pCX3pJZVBEZFVSV1ZMYW_SAYwBQVVfeXFMUDFZaXVJU2pYX214M0tMUHZzeGs1TmctU1ItMFJxZGNYZGtxTUc1dlFjNFNvem1wWHFNQjB0MkZBamRvdEJmWWFiV0dYMTRYc1I3LVRKdWQyTDI2VnZqeHd0Ry1tYTQwTlp4QV9YVXJsM3htb0U3SjZQYzJ1Rm15OVM2Qk5aWnRQU1d5OUE?oc=5",
       "priority": 2
     }
   ]
