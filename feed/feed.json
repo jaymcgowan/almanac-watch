@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-30T18:15:20+00:00",
+  "updated": "2026-12-30T23:48:15+00:00",
   "items": [
+    {
+      "id": "news-3af006a86ca728ac",
+      "time": "2026-12-30T23:48:15+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now.",
+      "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdnl5NDByOTk0dzNqTEtfZjFOWV9DejdFQ0RPSlgycnZNNjBBQWVFU0x6Y0M1RFVGX0NvVVI3MG52OUcwa3hobWFUYUdRcmsxTnhOLVEwU0Y4X2JrajcwZEg0NEp4YVVKVkotQnB6aUtXTWN4Y3lka3hubmdGYklzcnJn?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-1b6a4409e6ad94e6",
+      "time": "2026-12-30T23:48:15+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic stock lifted by cybersecurity trend, market expert says",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUkNtdjV4QWh2RDdsT2puR3ZIQUJfbVFBM3VQTGVGbk5rUkZOX3JWSTZXa3RLZXBzbW9rR2ZGenFhUEx1Q0pwenpid3pnbk93cjE5TjNuSTFBa0VJeEpNXzN5UzRocGc?oc=5",
+      "priority": 2
+    },
+    {
+      "id": "news-ea558b141bd9cc9f",
+      "time": "2026-12-30T23:48:15+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-aaa13ba527bdddd6",
       "time": "2026-12-30T18:15:20+00:00",
@@ -2166,39 +2199,6 @@
       "body": "Barron's. Single report until confirmed by a filing or a second outlet.",
       "source": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-248ee61ae194f7ed",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Breakingviews - COMMENTARY: CoreWeave's lifeline comes at a cost",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPakc1cWMtX3F1aWEtaEVhY2szZVY4bEhXdTZMQ3Y3TmZlU0R1bnFud1d0Z2pOMjFZSzU3MWZzV0RiUWkxN2ZGSTJOR1ZWS0ZtRk56R2liRy05ZmpkdEtJZ2JKRUx6UVhqYVVuRng1My1jQXRxd0JxdFpMdGFCRlI5bDJONEthdy1NZllsQWJpMmtyYmhDcVE?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-ca2fbecbcb3cdad4",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "CoreWeave prices $3 billion equity offering to fund backlog through 2027",
-      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUnNWQmdUVHE5YXUwWm9DVUdDS3VPWS0wQnBGczFoQVRqakNlX3pYQktMVkNzWTMzUG9nZmRXSjQ0aVh3Y3JWclBBRjBTTEkta2dhQm5FVUxkblJ4WmRxd3Y4NG9sa1ZpU3NWQXo0ejR4T3BrTm5vWi14dklaMlNWakh6MU1nNnZsdXZjd0p0LTNDbXZSZS1OMFNHT29UVjFNTFN1NkZzSEtnWTh3anhCWEN0WWk1YzNZVkFWeXYteXIxQQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-a2f1215b6cbd1050",
-      "time": "2026-12-07T22:28:52+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "body": "MarketWatch. Single report until confirmed by a filing or a second outlet.",
-      "source": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzBUaDNkYTdfN3MtVGVjN0VPX2MwdXJvM3d1YUVra0wtUjdXVWM2RnFlT01WQm9lcmluRnpINFdlQXV1VjJDbkFoZTJ4RnZyTVhyQTl6SHh3eWNWU21uMFZCdU9NQmRLWFd0OFVjWGc5VzkwWXhXMGRRWjNUX1lZQ1U4aXdQTFFKTVo5bFZjdDZsekJ0YUdwR2RkY0tEajBHMExiZUtNeDNlUVRyWlpKYUZn?oc=5",
       "priority": 2
     }
   ]
