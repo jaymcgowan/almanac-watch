@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-31T12:17:04+00:00",
+  "updated": "2027-01-01T08:43:14+00:00",
   "items": [
+    {
+      "id": "news-f8ebe6eb58dd9ff8",
+      "time": "2027-01-01T08:43:14+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "body": "Reuters. Single report until confirmed by a filing or a second outlet.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "priority": 2
+    },
     {
       "id": "news-c74369f2d01abc39",
       "time": "2026-12-31T12:17:03+00:00",
@@ -2188,17 +2199,6 @@
       "body": "AP News. Single report until confirmed by a filing or a second outlet.",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
-      "priority": 2
-    },
-    {
-      "id": "news-85facba58d291d33",
-      "time": "2026-12-08T07:51:13+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-      "body": "CNBC. Single report until confirmed by a filing or a second outlet.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVNPaXF5b3pFVlU5dFQzR2JSTDV6dXZ6S0tMZm8xSUU1NEFHb25tQWU1ZklGUkFLTXNpeDFsVmFIcG4yRU9PT0F4ZkJ1M19hM3p3UXlTaER2TzJJSzFsZFFpVjBhTWdVNWluT3ZDcExoblQ4T01vNFFhQ1B6YmtqRzYzYW3SAYoBQVVfeXFMUEk4RlNNQm1ITU1YSlE4cURVbHFHVXdOQkt2cThrMXMzOFVmRlc1MVp2OXYxRWlqbll4LWpkeTRJRHNWUVdpRC1tR1lyenNDODlRRW1xR1NGRnR4MUI4UGdBa3Uwbm00dTRQd3B2MzVXWERLZlo3bjlWTHVKd1JUdWplVUlEZ3d0MlZB?oc=5",
       "priority": 2
     }
   ]
