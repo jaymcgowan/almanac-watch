@@ -1,6 +1,17 @@
 {
-  "updated": "2027-01-01T08:43:14+00:00",
+  "updated": "2027-01-01T16:57:05+00:00",
   "items": [
+    {
+      "id": "news-62f25ce28c13d529",
+      "time": "2027-01-01T16:57:04+00:00",
+      "kind": "headline",
+      "badge": "Headline",
+      "title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year",
+      "body": "Bloomberg.com. Single report until confirmed by a filing or a second outlet.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
+      "priority": 4
+    },
     {
       "id": "news-f8ebe6eb58dd9ff8",
       "time": "2027-01-01T08:43:14+00:00",
@@ -2189,17 +2200,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
       "priority": 4
-    },
-    {
-      "id": "news-573c840d903c7b41",
-      "time": "2026-12-08T07:51:13+00:00",
-      "kind": "headline",
-      "badge": "Headline",
-      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-      "body": "AP News. Single report until confirmed by a filing or a second outlet.",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
-      "priority": 2
     }
   ]
 }
